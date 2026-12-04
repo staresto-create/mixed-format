@@ -11321,6 +11321,867 @@
           }
         ]
       }
+    },
+    {
+      "id": "MXS-frog-47",
+      "clue": [
+        {
+          "b": -1,
+          "t": "The wood frog and the Arctic ground squirrel, two small North American species, have developed surprisingly different ways of coping.",
+          "k": [
+            "different"
+          ]
+        }
+      ],
+      "passageId": "MXS-frog",
+      "year": 2026,
+      "number": "47",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出最適當的單詞（word）填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞（word）。",
+      "prompt": "In winter, the wood frog and the Arctic ground squirrel deal with the cold very ___47___ from each other. Much of the water in the frog's body turns to ice, and the frog comes back to life only after it has ___48___ out, while the squirrel spends most of the winter hibernating.",
+      "promptEmphasis": [],
+      "answers": [
+        "differently"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "空格前有 very，後面是 from each other，要把導言的形容詞 different 改成副詞 differently。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "空格前面是 deal with the cold very，後面是 from each other。很多人到導言和右欄找字，想填 surprisingly 或 unique，但這兩個字放進去，後面都接不上 from each other。",
+          "也有人把導言的 different 直接抄上去。different 是形容詞，空格要說明 deal with the cold 這個動作「怎麼」做，需要副詞才接得起來。"
+        ],
+        "cue": [
+          "先切塊：In winter, [ the wood frog and the Arctic ground squirrel ] [ deal with the cold ] very [ ___(47)___ ] from each other。",
+          "deal with the cold 已經是完整的動作，very ___ from each other 是在說兩種動物應付寒冷的方式怎麼各自不同。空格說明這個動作「怎麼」做，所以要填副詞，very 再修飾這個副詞。",
+          "文章裡的線索在導言：have developed surprisingly different ways of coping。導言的 different 是形容詞，改成副詞就是 differently。"
+        ],
+        "scoring": [
+          "參考答案是 differently，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 different、differ、difference，是選對了字但字形錯，得 1 分；寫 surprisingly、uniquely 等其他單詞，得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，例如連 very 一起寫上去，本題庫建議算 0 分（三場統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "different（形）→ differently（副）",
+            "t": "形容詞加 -ly 變成副詞。The two animals cope with the cold differently.（這兩種動物應付寒冷的方式不同。）"
+          },
+          {
+            "h": "differently from each other",
+            "t": "彼此不同地。from each other 說明是誰和誰不同，所以空格要填副詞。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-frog-48",
+      "clue": [
+        {
+          "b": 0,
+          "t": "When spring arrives, it thaws from the inside out: the heart starts to beat first, and the legs move last.",
+          "k": [
+            "thaws"
+          ]
+        }
+      ],
+      "passageId": "MXS-frog",
+      "year": 2026,
+      "number": "48",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出最適當的單詞（word）填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞（word）。",
+      "prompt": "In winter, the wood frog and the Arctic ground squirrel deal with the cold very ___47___ from each other. Much of the water in the frog's body turns to ice, and the frog comes back to life only after it has ___48___ out, while the squirrel spends most of the winter hibernating.",
+      "promptEmphasis": [],
+      "answers": [
+        "thawed"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "has 後面接過去分詞，與 out 合成 thaw out（解凍）。左欄的 thaws 要改成過去分詞 thawed。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "空格前有 has，後面是 out，要補的是過去分詞。有人想到 melt，因為右欄有 the snow melts；有人想到 crawl，因為左欄有 crawls under a thick layer of dead leaves。",
+          "has melted out 和 has crawled out 在文法上都放得進去，但題幹前一句說青蛙體內的水結成冰，接著要說的是結冰以後的事：身體解凍。雪融了、爬出來，都不是青蛙自己身體的變化。"
+        ],
+        "cue": [
+          "先切塊：[ the frog ] comes back to life only after [ it has ___(48)___ out ]。",
+          "has 後面接過去分詞，構成現在完成式；out 是副詞，和空格的動詞合成片語動詞。",
+          "答案在左欄：When spring arrives, it thaws from the inside out。後面接著說 the heart starts to beat first，可以看出 thaw 是「解凍」。thaws 是現在式第三人稱單數，題幹要的是完成式，所以改成過去分詞 thawed。"
+        ],
+        "scoring": [
+          "參考答案是 thawed，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 thaw、thaws、thawing，是選對了字但字形錯，得 1 分；寫 melted、crawled，是答案錯誤，得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，例如寫 thawed out，本題庫建議算 0 分；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "thaw out",
+            "t": "解凍、融化。冷凍的東西或結冰的身體恢復原狀，都可以用。"
+          },
+          {
+            "h": "only after + 完成式",
+            "t": "comes back to life only after it has thawed out，要等到解凍之後才甦醒。only after 後面接的事先發生，主句的事後發生。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-frog-49",
+      "clue": [
+        {
+          "b": 0,
+          "t": "Locked in ice and motionless, the frog eats nothing for months.",
+          "k": [
+            "eats nothing"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 1,
+          "t": "They hole up in underground burrows for up to eight months a year and hibernate, consuming no food at all.",
+          "k": [
+            "consuming no food"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 0,
+          "t": "When spring arrives, it thaws from the inside out: the heart starts to beat first, and the legs move last.",
+          "k": [
+            "When spring arrives"
+          ],
+          "o": "E"
+        },
+        {
+          "b": 1,
+          "t": "When the snow melts in spring, the surviving squirrels emerge from their burrows and resume normal activity.",
+          "k": [
+            "resume normal activity"
+          ],
+          "o": "E"
+        }
+      ],
+      "passageId": "MXS-frog",
+      "year": 2026,
+      "number": "49",
+      "answerType": "multi",
+      "points": 4,
+      "instruction": "多選題",
+      "prompt": "From (A) to (F) below, choose the ONES that are true for both the wood frog and the Arctic ground squirrel.",
+      "promptEmphasis": [],
+      "answers": null,
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": null,
+      "options": [
+        {
+          "label": "A",
+          "text": "They travel to warmer places before winter begins."
+        },
+        {
+          "label": "B",
+          "text": "They go without food for months."
+        },
+        {
+          "label": "C",
+          "text": "They keep breathing throughout the winter."
+        },
+        {
+          "label": "D",
+          "text": "Ice forms in their body fluids."
+        },
+        {
+          "label": "E",
+          "text": "They become active again in spring."
+        },
+        {
+          "label": "F",
+          "text": "They wake up every few weeks."
+        }
+      ],
+      "optionCount": 6,
+      "answerKey": [
+        "B",
+        "E"
+      ],
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "題目問的是「兩種動物都成立」，所以每個選項都要放回左欄和右欄各檢查一次，只讀一欄就勾，最容易失分。",
+          "最容易勾錯的是 C、D、F：三個選項在其中一欄成立，另一欄不成立，只對一半。A 也容易勾，因為導言說有些動物會遷往較溫暖的地方，但這兩種動物都沒有。"
+        ],
+        "distractors": [
+          {
+            "h": "(A) 遷往較溫暖的地方",
+            "t": "導言說 Some of them travel to warmer places，接著說 many others stay where they are。左欄的林蛙爬到枯葉底下，右欄的松鼠躲進地底的洞穴，兩種都留在原地過冬，所以兩欄都不成立。"
+          },
+          {
+            "h": "(C) 整個冬天持續呼吸",
+            "t": "右欄松鼠冬眠時 breathes about once a minute，沒有停；左欄林蛙結冰時 it no longer breathes。只適用右欄。"
+          },
+          {
+            "h": "(D) 體液中形成冰",
+            "t": "左欄 Ice crystals gradually form under its skin and around its vital organs，體內超過一半的水結成冰；右欄 ice never forms in their bodies，體液保持液態。只適用左欄。"
+          },
+          {
+            "h": "(F) 每隔幾週醒來",
+            "t": "右欄 Every two or three weeks, however, it wakes up for up to a day；左欄的林蛙從秋天一路凍到春天才解凍，中間不會醒。只適用右欄。"
+          }
+        ],
+        "scoring": [
+          "這一題要選出所有符合條件的選項，所以劃記 B、E。先劃哪一個都不影響判定。",
+          "多選題怎麼計分，比照大考中心試卷首頁「作答注意事項」：每題 n 個選項，各選項獨立判定；所有選項均答對者，得該題全部之分數；答錯 k 個選項者，得該題 (n−2k)／n 之分數；得分低於零分或所有選項均未作答者，以零分計算。",
+          "這一題有 6 個選項、4 分：全對得 4 分；錯 1 個約得 2.67 分；錯 2 個約得 1.33 分；錯 3 個以上是 0 分。少劃一個和多劃一個，扣的分一樣。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-frog-50",
+      "clue": [
+        {
+          "b": 1,
+          "t": "They hole up in underground burrows for up to eight months a year and hibernate, consuming no food at all.",
+          "k": [
+            "hole up"
+          ]
+        }
+      ],
+      "passageId": "MXS-frog",
+      "year": 2026,
+      "number": "50",
+      "answerType": "short",
+      "points": 2,
+      "instruction": "簡答題",
+      "prompt": "Which phrase in the Arctic ground squirrel column means “to take shelter somewhere and stay there for a long time”?",
+      "promptEmphasis": [],
+      "answers": [
+        "hole up"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "右欄第二句 They hole up in underground burrows 的 hole up。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "題目給的是解釋：to take shelter somewhere and stay there for a long time。右欄同一句後面有 hibernate，有人先想到它。hibernate 是「冬眠」，說的是身體進入休眠狀態，不是「找地方棲身」。",
+          "也有人只寫 hole 或 burrows，或連 in underground burrows 一起抄。答案是文章裡的一個片語，hole 和 up 缺一不可，後面的地點也不屬於這個片語。"
+        ],
+        "cue": [
+          "題目限定 Arctic ground squirrel column，只在右欄找。解釋以 to 開頭，要找的是動詞片語。",
+          "右欄第二句：They hole up in underground burrows for up to eight months a year and hibernate。上下文有 underground burrows（地底洞穴）和 for up to eight months（長達八個月），可以推出 hole up 是躲在洞裡、待很長一段時間。"
+        ],
+        "scoring": [
+          "參考答案是 hole up，只有這一種寫法。",
+          "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 holes up、holed up、holing up，是選對了片語但字形錯，得 1 分；寫 hibernate、hide、burrows，是答案錯誤，得 0 分。",
+          "只寫 hole 或 up，或連 in underground burrows 一起抄，本題庫建議算 0 分；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "hole up",
+            "t": "躲起來、窩著不出門。主詞通常是動物或人，後面可接地點：hole up in a cabin（窩在小木屋裡）。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-pier9-47",
+      "clue": [
+        {
+          "b": 1,
+          "t": "Mei Chen creatively transforms old sails from retired sailboats into sturdy shoulder bags and backpacks.",
+          "k": [
+            "creatively"
+          ]
+        },
+        {
+          "b": 3,
+          "t": "Every morning, owner Lily Kao visits the harbor next door and plans the day’s creative menu around whatever the small boats catch.",
+          "k": [
+            "creative menu"
+          ]
+        },
+        {
+          "b": 4,
+          "t": "Rows of herbs and tiny cacti grow in old buckets and cut-open plastic bottles at this stall, a creative way to reuse everyday containers.",
+          "k": [
+            "creative"
+          ]
+        },
+        {
+          "b": -1,
+          "t": "Visitors come for the scenic sea views, but many stay for the stalls, whose owners give old things a second life.",
+          "k": [
+            "a second life"
+          ]
+        }
+      ],
+      "passageId": "MXS-pier9",
+      "year": 2026,
+      "number": "47",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞（word）。",
+      "prompt": "Pier 9, once part of a busy cargo port, is now a weekend market where old things get a second life. The ___47___ of its stall owners turns waste into treasure, and materials that would otherwise be thrown away are carefully ___48___ from the harbor and made into products that people love.",
+      "promptEmphasis": [],
+      "answers": [
+        "creativity",
+        "creativeness"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "空格前有 The，後面是 of its stall owners，要填名詞。D 攤位的 creative 要改成名詞 creativity。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "空格前面是 The，後面是 of its stall owners，要補的是名詞。有人往各攤位的話裡找：Jason Hsu 說 a little patience，Hank Wu 的攤位有 Many designs。patience 是種花要有的耐心，designs 是印刷品的設計，都不是「把廢棄物變成寶物」的力量。",
+          "摘要句說的是攤主共同的特質，不是某一個攤位的某一句話。"
+        ],
+        "cue": [
+          "先切塊：The [ ___(47)___ ] of its stall owners [ turns waste into treasure ]，and [ materials that would otherwise be thrown away ] are carefully [ ___(48)___ ] from the harbor and made into products that people love。",
+          "The 後面接空格、空格後面是 of，所以要填名詞。整句的主詞就是它，說的是攤主的某種特質，能讓廢棄物變成寶物。",
+          "導言說攤主讓老東西有第二次生命：舊腳踏車重新組裝、舊帆布做成包包、舊水桶種香草。文章裡好幾個攤位都用到 creative：Mei Chen creatively transforms old sails、Lily Kao 規劃 creative menu、Jason Hsu 用舊容器種菜是 a creative way。這些攤主共同的特質，就是 creativity。文章裡的 creative、creatively 都不是名詞，改成名詞即可。"
+        ],
+        "scoring": [
+          "參考答案是 creativity。creativeness 也是 creative 的名詞形，Merriam-Webster 有收，同樣算對。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 creative、creatively，是選對了字但字形錯，得 1 分；寫 patience、design、service 等其他單詞，得 0 分。",
+          "題目規定每格限填一個單詞。多填單詞，本題庫建議算 0 分（三場統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "creative（形）／create（動）／creativity（名）",
+            "t": "Her creative menu changes with the tide.（她的創意菜單隨潮水改變。）名詞 creativity 指的是創造力、創意。"
+          },
+          {
+            "h": "turn A into B",
+            "t": "把 A 變成 B。turns waste into treasure 就是把廢棄物變成寶物。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-pier9-48",
+      "clue": [
+        {
+          "b": 0,
+          "t": "Former shipyard worker Ken Lo rebuilds abandoned bicycles with parts he salvages from the port, and every bike goes through two inspections before it is sold.",
+          "k": [
+            "salvages"
+          ]
+        }
+      ],
+      "passageId": "MXS-pier9",
+      "year": 2026,
+      "number": "48",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞（word）。",
+      "prompt": "Pier 9, once part of a busy cargo port, is now a weekend market where old things get a second life. The ___47___ of its stall owners turns waste into treasure, and materials that would otherwise be thrown away are carefully ___48___ from the harbor and made into products that people love.",
+      "promptEmphasis": [],
+      "answers": [
+        "salvaged"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "are 後面接過去分詞，構成被動。A 攤位的 salvages 要改成過去分詞 salvaged。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "空格前面是 are carefully，後面是 from the harbor，要補的是被動的過去分詞。文章裡看起來像的字不少：rebuilt、retired、abandoned、restored，放進去文法都沒有問題。",
+          "可是題幹說的是「物料從港邊被怎麼樣」。rebuild、restore 是整修，abandoned 是被丟棄，retired 是退役，沒有一個是「把還能用的東西從港邊找回來」。"
+        ],
+        "cue": [
+          "先切塊：[ materials that would otherwise be thrown away ] are carefully [ ___(48)___ ] from the harbor and made into products。",
+          "are 後面接過去分詞，構成被動；from the harbor 說明東西是從哪裡來的。空格的動作，是把原本要被丟掉的材料從港邊救回來再利用。",
+          "答案在 Second Wind 那一則：Ken Lo rebuilds abandoned bicycles with parts he salvages from the port。salvages 的主詞是 he，是現在式；題幹是被動，所以改成過去分詞 salvaged。"
+        ],
+        "scoring": [
+          "參考答案是 salvaged，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 salvage、salvages、salvaging，是選對了字但字形錯，得 1 分；寫 rebuilt、retired、abandoned、brought、carried、restored 等其他單詞，得 0 分。",
+          "題目規定每格限填一個單詞。多填單詞，本題庫建議算 0 分（三場統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "salvage（動）",
+            "t": "把還能用的東西從廢棄物、殘骸中救出來。salvage parts from an old ship（從舊船上拆回可用的零件）。這個字在大考中心高中英文參考詞彙表列為第 6 級，是這一組裡比較難的字。"
+          },
+          {
+            "h": "would otherwise + 原形動詞",
+            "t": "materials that would otherwise be thrown away，否則就會被丟掉的材料。otherwise 帶出「如果不是這樣」的結果。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-pier9-49",
+      "clue": [
+        {
+          "b": 2,
+          "t": "Many designs come from maps and photos in the port’s archives.",
+          "k": [
+            "maps and photos"
+          ],
+          "o": "C"
+        },
+        {
+          "b": 2,
+          "t": "“People often feel nostalgic when they see their own neighborhood on paper,” says owner Hank Wu.",
+          "k": [
+            "nostalgic"
+          ],
+          "o": "C"
+        },
+        {
+          "b": 1,
+          "t": "Mei Chen creatively transforms old sails from retired sailboats into sturdy shoulder bags and backpacks.",
+          "k": [
+            "shoulder bags and backpacks"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 1,
+          "t": "No two bags look alike, because each shows the faded colors and patches of the boat it came from.",
+          "k": [
+            "No two bags look alike"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 4,
+          "t": "Owner Jason Hsu teaches beginners how to set up a balcony garden on a small budget.",
+          "k": [
+            "balcony garden"
+          ],
+          "o": "E"
+        },
+        {
+          "b": 4,
+          "t": "Starter kits with seeds and a small pot are sold in paper boxes.",
+          "k": [
+            "Starter kits"
+          ],
+          "o": "E"
+        }
+      ],
+      "passageId": "MXS-pier9",
+      "year": 2026,
+      "number": "49",
+      "answerType": "multi",
+      "points": 4,
+      "instruction": "請選出攤位名稱前的英文大寫字母（如 A、B、C 等）。每樣東西各找一個攤位，攤位不會重複，所以答案可能不是剛好三個。",
+      "prompt": "While visiting Pier 9, Anna decides to buy the following items:\n(1) a picture of the harbor area as it looked decades ago, to hang on her wall\n(2) a one-of-a-kind bag for carrying her school things\n(3) a present for a friend living in a city apartment who wants to grow some plants\nWhich stalls should she go to for these items?",
+      "promptEmphasis": [],
+      "answers": null,
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": null,
+      "options": "blocks",
+      "optionCount": 6,
+      "answerKey": [
+        "B",
+        "C",
+        "E"
+      ],
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "三樣東西各有一個條件：(1) 幾十年前的港區圖片，要掛在牆上；(2) 裝學校用品，而且別人不會有；(3) 送給住在公寓、想種植物的朋友。要把條件一項一項對回六個攤位。",
+          "最容易勾錯的是 D：Tide Table Café 的牆上掛著港口老照片，很像 (1)，但文章接著說 though none are for sale。(2) 要找的是包包，Ink & Anchor 雖然印筆記本，卻不是用來裝東西的。"
+        ],
+        "distractors": [
+          {
+            "h": "(A) Second Wind",
+            "t": "賣的是翻新的腳踏車，三樣東西裡沒有腳踏車。"
+          },
+          {
+            "h": "(D) Tide Table Café",
+            "t": "牆上的港口老照片只是裝飾，none are for sale，買不到，對不上 (1)。"
+          },
+          {
+            "h": "(F) Rewind",
+            "t": "賣黑膠唱片、卡式錄音帶和音樂播放器，三樣東西裡沒有音樂用品。"
+          }
+        ],
+        "scoring": [
+          "這一題要選出所有符合條件的選項，所以劃記 B、C、E。先劃哪一個都不影響判定。",
+          "多選題怎麼計分，比照大考中心試卷首頁「作答注意事項」：每題 n 個選項，各選項獨立判定；所有選項均答對者，得該題全部之分數；答錯 k 個選項者，得該題 (n−2k)／n 之分數；得分低於零分或所有選項均未作答者，以零分計算。",
+          "這一題有 6 個選項、4 分：全對得 4 分；錯 1 個約得 2.67 分；錯 2 個約得 1.33 分；錯 3 個以上是 0 分。少劃一個和多劃一個，扣的分一樣。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-pier9-50",
+      "clue": [
+        {
+          "b": 5,
+          "t": "“Some old things simply refuse to die,” she says.",
+          "k": [
+            "refuse to die"
+          ]
+        }
+      ],
+      "passageId": "MXS-pier9",
+      "year": 2026,
+      "number": "50",
+      "answerType": "short",
+      "points": 2,
+      "instruction": "簡答題",
+      "prompt": "Which phrase does Amy Lin use to say that some old objects keep working for a very long time?",
+      "promptEmphasis": [],
+      "answers": [
+        "refuse to die"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "Amy Lin（Rewind 攤位）說：Some old things simply refuse to die。simply 不屬於片語。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "題目問的是 Amy Lin 說的話，範圍只在 Rewind 那一則。有人從別的攤位找意思相近的說法：Mei Chen 說 built to last，Ken Lo 說 serve its next owner，意思接近，但不是 Amy Lin 說的。",
+          "也有人把整句 Some old things simply refuse to die 抄上去，或寫成 simply refuse to die。題目要的是片語，simply 只是加強語氣的副詞，不屬於這個片語。"
+        ],
+        "cue": [
+          "題目限定 Amy Lin，只看 Rewind 那一則。她說：Some old things simply refuse to die。",
+          "refuse to die 的字面是「拒絕死去」，主詞是 old things，意思是老東西怎麼用都不壞。這一則前面有 restores broken turntables 和 a 1970s record player，上下文都在說老東西修一修還能用。"
+        ],
+        "scoring": [
+          "參考答案是 refuse to die，只有這一種寫法。",
+          "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 refuses to die，是選對了片語但字形錯，得 1 分；寫 simply refuse to die，因 simply 不屬於題目所問的片語，多抄前後的字，本題庫建議算 0 分（三場統一）；只寫 refuse 或 die，或寫 are built to last、survived storms 等，得 0 分。"
+        ],
+        "patterns": [
+          {
+            "h": "refuse to + 原形動詞",
+            "t": "拒絕做某件事。主詞是東西時，是擬人的說法：Some old things refuse to die.（有些老東西就是不肯壞。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-bees-47",
+      "clue": [
+        {
+          "b": 0,
+          "t": "Honeybees can travel several kilometers to find flowers, so they pollinate the trees and gardens of the entire neighborhood.",
+          "k": [
+            "pollinate"
+          ]
+        }
+      ],
+      "passageId": "MXS-bees",
+      "year": 2026,
+      "number": "47",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞（word）。",
+      "prompt": "Rooftop beekeeping has both supporters and opponents. Supporters point to the ___47___ that bees provide for the plants in local gardens and parks. Some residents, on the other hand, raise safety concerns and worry about a ___48___ in the number of wild bee species.",
+      "promptEmphasis": [],
+      "answers": [
+        "pollination"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "空格前有 the，後面有 that bees provide，要填名詞。Mina 的 pollinate 要改成名詞 pollination。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "空格前面是 the，後面是 that bees provide for the plants in local gardens and parks，要補的是名詞，說的是蜜蜂為植物提供的東西。",
+          "有人想到 protection，因為 provide protection 很常見，Dr. Patel 的話裡又有 protect。可是支持者那一邊，Mina 說的是蜜蜂幫樹木和花園授粉，貼文裡沒有人說蜜蜂保護植物。",
+          "也有人寫 pollen。貼文裡沒有這個字，也不是由貼文裡的字變化而來。"
+        ],
+        "cue": [
+          "先切塊：Supporters point to [ the ___(47)___ ] [ that bees provide for the plants in local gardens and parks ]。",
+          "the 後面接空格，空格後面是 that 引導的子句，用來說明這個名詞是什麼，所以填名詞。貼文裡的 honey、flowers、hives 放進去，都不是蜜蜂為植物提供的東西，語意不通。",
+          "支持者的說法在 Mina 的第二句：they pollinate the trees and gardens of the entire neighborhood。pollinate（授粉）是動詞，改成名詞就是 pollination。"
+        ],
+        "scoring": [
+          "參考答案是 pollination，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 pollinate、pollinating、pollinator、pollinations 或拼錯成 pollinaton，是選對了字但字形或拼字有錯，得 1 分；寫 protection（文意不符）、pollen（不是由貼文裡的字變化而來）或空白，得 0 分。"
+        ],
+        "patterns": [
+          {
+            "h": "pollinate（動）→ pollination（名）",
+            "t": "授粉。名詞 pollination 指授粉這件事；pollinator 是幫忙授粉的昆蟲或動物。"
+          },
+          {
+            "h": "provide A for B",
+            "t": "為 B 提供 A。that bees provide for the plants，就是蜜蜂為植物提供的東西。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-bees-48",
+      "clue": [
+        {
+          "b": 2,
+          "t": "Studies in some cities suggest that the number of wild bee species has declined in areas with many hives.",
+          "k": [
+            "declined"
+          ]
+        }
+      ],
+      "passageId": "MXS-bees",
+      "year": 2026,
+      "number": "48",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞（word）。",
+      "prompt": "Rooftop beekeeping has both supporters and opponents. Supporters point to the ___47___ that bees provide for the plants in local gardens and parks. Some residents, on the other hand, raise safety concerns and worry about a ___48___ in the number of wild bee species.",
+      "promptEmphasis": [],
+      "answers": [
+        "decline"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "空格前有 a，後面是 in the number of，要填單數名詞。Dr. Patel 的 declined 要改成名詞 decline。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "空格前面是 a，後面是 in the number of wild bee species，要填單數名詞。很多人直接抄 Dr. Patel 那一句的 declined，但 declined 是動詞，a 後面接不上。",
+          "貼文裡的 species、number、hives、flowers、disease 等名詞，放進去意思都不通。"
+        ],
+        "cue": [
+          "先切塊：Some residents, on the other hand, [ raise safety concerns ] and [ worry about [ a ___(48)___ in the number of wild bee species ] ]。",
+          "a 是冠詞，後面接空格，再接 in the number of……，要填單數名詞，意思是「……數量的減少」。",
+          "擔心野蜂減少的說法，在 Dr. Patel 的第二句：the number of wild bee species has declined in areas with many hives。declined 是動詞，改成名詞就是 decline。"
+        ],
+        "scoring": [
+          "參考答案是 decline，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 declined、declining，或拼錯成 delcine，是選對了字但字形或拼字有錯，得 1 分；空白或寫其他單詞，得 0 分。"
+        ],
+        "patterns": [
+          {
+            "h": "a decline in + 名詞",
+            "t": "……的減少、下降。a decline in the number of wild bee species，野蜂種類數量的減少。decline 當動詞、名詞，都有「減少、下降」的意思。"
+          },
+          {
+            "h": "on the other hand",
+            "t": "另一方面。前一句說支持者，這一句說有疑慮的居民，用它標示兩邊立場相反。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-bees-49",
+      "clue": [
+        {
+          "b": 1,
+          "t": "My daughter is allergic to bee stings, and I can't relax knowing that a swarm might settle on our balcony.",
+          "k": [
+            "allergic"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 1,
+          "t": "If the council allows rooftop hives, I'd want strict rules, such as a minimum distance between hives and neighbors' windows and regular safety inspections.",
+          "k": [
+            "safety inspections"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 5,
+          "t": "The hive sits at the far end of the roof, so people are unlikely to get stung.",
+          "k": [
+            "unlikely to get stung"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 5,
+          "t": "If the city funded more shared hives, more people could take part safely.",
+          "k": [
+            "safely"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 2,
+          "t": "Planting more flowers, rather than installing more hives, would do more to protect biodiversity.",
+          "k": [
+            "rather than installing more hives"
+          ],
+          "o": "D"
+        },
+        {
+          "b": 3,
+          "t": "Still, getting a permit took months because the paperwork was so confusing.",
+          "k": [
+            "permit"
+          ],
+          "o": "F"
+        },
+        {
+          "b": 4,
+          "t": "Anyone who wants a hive should have to take a short course before getting a license.",
+          "k": [
+            "license"
+          ],
+          "o": "F"
+        }
+      ],
+      "passageId": "MXS-bees",
+      "year": 2026,
+      "number": "49",
+      "answerType": "multi",
+      "points": 4,
+      "instruction": "多選題",
+      "prompt": "Which of the following statements are true according to the forum? Select ALL the correct ones.",
+      "promptEmphasis": [],
+      "answers": null,
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": null,
+      "options": [
+        {
+          "label": "A",
+          "text": "Both Greg and Tom want rooftop beekeeping to be banned."
+        },
+        {
+          "label": "B",
+          "text": "Both Greg and Ana think about safety when they talk about hives."
+        },
+        {
+          "label": "C",
+          "text": "Greg's daughter was stung by a bee when a swarm landed on their balcony."
+        },
+        {
+          "label": "D",
+          "text": "Dr. Patel suggests an action other than keeping more hives."
+        },
+        {
+          "label": "E",
+          "text": "Tom believes that every beginner who buys a hive will let the bees get sick."
+        },
+        {
+          "label": "F",
+          "text": "Lucy and Tom both refer to official approval for keeping hives."
+        }
+      ],
+      "optionCount": 6,
+      "answerKey": [
+        "B",
+        "D",
+        "F"
+      ],
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "這一題不是找關鍵字，是比較每個人的立場，要把兩個人的話放在一起讀。",
+          "最容易勾錯的是 A：Greg 要求嚴格的規定，Tom 要求先上課才能領執照，兩人都在設條件，讀起來像反對，但沒有任何一個人說要禁止。C 和 E 也容易勾，一個把「過敏」說成「被螫傷」，一個把「很多新手」說成「每一個新手」。"
+        ],
+        "cue": [
+          "(B) 對：Greg 說女兒對蜂螫過敏，也要求定期做安全檢查；Ana 說蜂箱放在屋頂最遠的那一頭，人們不太可能被螫到，又說更多人可以安全地參與。兩人談到蜂箱時，都想到安全。",
+          "(D) 對：Dr. Patel 說多種花，而不是多裝蜂箱，對保護生物多樣性的幫助更大。Dr. Patel 建議的做法不是再多裝蜂箱。",
+          "(F) 對：Lucy 說申請許可（permit）花了好幾個月；Tom 說想養蜂的人要先上短期課程才能領執照（license）。兩人都提到要取得官方核准。"
+        ],
+        "distractors": [
+          {
+            "h": "(A) Greg 和 Tom 都希望禁止",
+            "t": "Greg 說的是若開放就要有嚴格的規定，Tom 說的是想養蜂要先上課才領執照，兩人都沒有主張禁止。原文裡沒有這件事（無中生有）。"
+          },
+          {
+            "h": "(C) Greg 的女兒被螫傷",
+            "t": "Greg 只說女兒對蜂螫過敏，沒有說她被螫過。原文裡沒有這件事（無中生有）。"
+          },
+          {
+            "h": "(E) 每一個新手都會讓蜜蜂生病",
+            "t": "Tom 說的是 Many beginners，而且是 neglected colonies often get sick，是「很多」和「常常」，不是每一個新手都會。這個說法太過武斷。"
+          }
+        ],
+        "scoring": [
+          "這一題要選出所有符合條件的選項，所以劃記 B、D、F。先劃哪一個都不影響判定。",
+          "多選題怎麼計分，比照大考中心試卷首頁「作答注意事項」：每題 n 個選項，各選項獨立判定；所有選項均答對者，得該題全部之分數；答錯 k 個選項者，得該題 (n−2k)／n 之分數；得分低於零分或所有選項均未作答者，以零分計算。",
+          "這一題有 6 個選項、4 分：全對得 4 分；錯 1 個約得 2.67 分；錯 2 個約得 1.33 分；錯 3 個以上是 0 分。少劃一個和多劃一個，扣的分一樣。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-bees-50",
+      "clue": [
+        {
+          "b": 5,
+          "t": "Maybe we can meet halfway?",
+          "k": [
+            "meet halfway"
+          ]
+        }
+      ],
+      "passageId": "MXS-bees",
+      "year": 2026,
+      "number": "50",
+      "answerType": "short",
+      "points": 2,
+      "instruction": "簡答題",
+      "prompt": "Which two-word phrase in the forum is used to suggest that the two sides should each give up something to reach an agreement? Write it exactly as it appears in the forum.",
+      "promptEmphasis": [],
+      "answers": [
+        "meet halfway"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "Ana 的第一句 Maybe we can meet halfway? 的 meet halfway。標點符號不計。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "題目的說明是 give up something to reach an agreement，有人想到 No offense（Tom 的第一句），因為它也是兩個字的片語。No offense 是「我無意冒犯」，是客套話，不是各讓一步。",
+          "也有人寫 shared hive。那是 Ana 提出的做法（共用蜂箱），不是「各讓一步」這個說法本身。"
+        ],
+        "cue": [
+          "題目限定兩個單字，意思是雙方各自放棄一些東西，好達成共識。Ana 的第一句：Maybe we can meet halfway?",
+          "meet halfway 的字面是「在半路上碰面」，用來說雙方各讓一步。她接著提出共用蜂箱的折衷辦法，上下文也支持這個意思。"
+        ],
+        "scoring": [
+          "參考答案是 meet halfway，只有這一種寫法。",
+          "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 meet half way、meets halfway，是選對了片語但字形或拼寫有錯，得 1 分；空白、答錯或多抄前後的字，得 0 分（三場統一，多抄前後的字是本題庫建議）。標點符號（如句尾問號）不計。"
+        ],
+        "patterns": [
+          {
+            "h": "meet (someone) halfway",
+            "t": "各讓一步、折衷。We can meet you halfway on the price.（價錢方面，我們可以各讓一步。）"
+          }
+        ]
+      }
     }
   ]
 }

@@ -146,7 +146,7 @@
   /* 練習區 */
   .pTitle{font-family:'Noto Serif TC',serif; font-weight:700; font-size:17px; margin-bottom:6px;}
   .tagRow{display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px;}
-  .catTag{font-family:'IBM Plex Mono','Noto Sans TC',monospace; font-size:11px; border:1px solid var(--ad-vrule-border); border-radius:3px; padding:3px 8px; color:var(--ad-vinksoft-fg); background:var(--ad-xfff-bg);}
+  .catTag{font-family:'IBM Plex Mono','Noto Sans TC',monospace; font-size:12.5px; border:1px solid var(--ad-vrule-border); border-radius:3px; padding:3px 8px; color:var(--ad-vinksoft-fg); background:var(--ad-xfff-bg);}
   .catTag.primary{border-color:var(--crimson); color:var(--ad-vcrimson-fg);}
   .flagNote{font-size:12.5px; line-height:1.75; color:var(--ad-vinksoft-fg); background:var(--ad-xFFFBEA-bg); border-left:3px solid var(--gold); padding:9px 12px; border-radius:2px; margin-bottom:14px;}
   .twinNote{font-size:12.5px; line-height:1.8; color:var(--ad-vinksoft-fg); background:var(--ad-xF5FAFD-bg); border-left:3px solid var(--ad-vblue-border); padding:9px 12px; border-radius:2px; margin-bottom:14px;}
@@ -162,6 +162,12 @@
   .postRow .ltr{font-family:'Times New Roman',Times,'Liberation Serif','Noto Serif','Noto Sans TC',sans-serif; font-weight:600; color:var(--ad-vcrimson-fg); flex-shrink:0; padding-top:1px;}
   .postRow .who{font-family:'Times New Roman',Times,'Liberation Serif','Noto Serif','Noto Sans TC',sans-serif; font-weight:700; font-size:14px; display:block; margin-bottom:2px;}
   .postRow .txt{font-size:14.5px; line-height:1.9;}
+  .mapFig{border:1px solid var(--ad-vrule-border); border-radius:4px; background:var(--ad-xfff-bg); padding:10px 14px 12px; margin:0 0 16px;}
+  .mapFig .mapTitle{font-style:italic; text-align:center; font-size:14.5px; margin-bottom:8px;}
+  .mapFig .mapNote{text-align:center; font-size:12.5px; color:var(--ad-vinksoft-fg); margin:-4px 0 8px;}
+  .mapFig .mapGrid{display:grid; grid-template-columns:repeat(3,1fr); gap:8px;}
+  .mapFig .mapGrid span{border:1px dashed var(--ad-vrule-border); border-radius:3px; cursor:default; padding:6px 4px; text-align:center; font-weight:700; font-size:14px; line-height:1.4;}
+  @media (max-width:560px){ .mapFig .mapGrid{grid-template-columns:repeat(2,1fr);} }
   .cardRow{border:1px solid var(--ad-vrule-border); border-radius:4px; background:var(--ad-xfff-bg); padding:12px 14px; margin-bottom:8px;}
   .cardRow .who{font-family:'Times New Roman',Times,'Liberation Serif','Noto Serif','Noto Sans TC',sans-serif; font-weight:700; font-size:15px; margin-bottom:5px;}
   .cardRow .who .ltr{font-family:'Times New Roman',Times,'Liberation Serif','Noto Serif','Noto Sans TC',sans-serif; color:var(--ad-vcrimson-fg); margin-right:6px;}
@@ -212,7 +218,7 @@
   /* 題組 */
   .qBox{border:1px solid var(--ad-vrule-border); border-radius:4px; background:var(--ad-xfff-bg); padding:15px 17px; margin-bottom:13px;}
   .qHead{display:flex; flex-wrap:wrap; align-items:baseline; gap:8px; font-family:'Noto Serif TC',serif; font-weight:700; font-size:15.5px; margin-bottom:9px; padding-bottom:8px; border-bottom:1px dashed var(--ad-vrule-border);}
-  .qHead .pt{font-family:'IBM Plex Mono','Noto Sans TC',monospace; font-size:11.5px; font-weight:500; color:var(--ad-vinksoft-fg);}
+  .qHead .pt{font-family:'IBM Plex Mono','Noto Sans TC',monospace; font-size:12.5px; font-weight:500; color:var(--ad-vinksoft-fg);}
   .qInstr{font-size:13px; line-height:1.85; color:var(--ad-vinksoft-fg); background:var(--ad-xFBF9F2-bg); border-radius:2px; padding:7px 11px; margin-bottom:11px;}
   .qStem{font-family:'Times New Roman',Times,'Liberation Serif','Noto Serif','Noto Sans TC',sans-serif; font-size:15px; line-height:2.05; margin-bottom:11px;}
   .pblank{display:inline-block; min-width:52px; text-align:center; border-bottom:2px solid var(--crimson); background:var(--ad-vyellow-bg); font-family:'Times New Roman',Times,'Liberation Serif','Noto Serif','Noto Sans TC',sans-serif; font-size:13px; font-weight:600; padding:1px 8px; margin:0 2px; border-radius:2px 2px 0 0;}
@@ -233,7 +239,7 @@
     padding:9px 11px; color:var(--ad-vink-fg); min-height:74px; resize:vertical;
   }
   input.blk:focus, textarea.blk:focus{outline:none; border-color:var(--crimson);}
-  .inHint{font-size:11.5px; color:var(--ad-vinksoft-fg); margin-top:5px; font-family:'IBM Plex Mono','Noto Sans TC',monospace;}
+  .inHint{font-size:12.5px; color:var(--ad-vinksoft-fg); margin-top:5px; font-family:'IBM Plex Mono','Noto Sans TC',monospace;}
 
   .optRow{display:flex; gap:10px; align-items:flex-start; padding:9px 11px; border:1px solid var(--ad-vrule-border); border-radius:4px; background:var(--ad-xfff-bg); margin-bottom:7px; font-family:'Times New Roman',Times,'Liberation Serif','Noto Serif','Noto Sans TC',sans-serif; font-size:14px; line-height:1.75; cursor:pointer;}
   .optRow:hover{border-color:var(--ad-vink-border);}
@@ -242,7 +248,7 @@
   .optRow.ok{border-color:var(--ad-vsage-border); background:var(--ad-xF0F7EE-bg);}
   .optRow.ng{border-color:var(--crimson); background:var(--ad-xFCF2F0-bg);}
   .optRow.miss{border-color:var(--gold); background:var(--ad-xFFFBEA-bg);}
-  .optNote{font-size:11.5px; color:var(--ad-vinksoft-fg); margin:-2px 0 8px; font-family:'IBM Plex Mono','Noto Sans TC',monospace;}
+  .optNote{font-size:12.5px; color:var(--ad-vinksoft-fg); margin:-2px 0 8px; font-family:'IBM Plex Mono','Noto Sans TC',monospace;}
 
   .prog{display:flex; justify-content:space-between; font-family:'IBM Plex Mono','Noto Sans TC',monospace; font-size:12px; color:var(--ad-vinksoft-fg); margin-bottom:6px;}
   .bar{height:4px; background:var(--ad-vrule-bg); border-radius:2px; overflow:hidden; margin-bottom:16px;}
@@ -294,7 +300,7 @@
   .selfEx .mkTag{max-width:100%; line-height:1.5; padding:1px 8px;}
   .selfEx .mkOpt{margin:0 0 12px; padding-bottom:10px; border-bottom:1px dashed var(--ad-vrule-border);}
   .selfEx .mkDef{display:block;}
-  .selfEx>summary{list-style:none; cursor:pointer; font-weight:700; min-height:30px; color:var(--ad-vink-fg);}
+  .selfEx>summary{padding-right:84px; list-style:none; cursor:pointer; font-weight:700; min-height:30px; color:var(--ad-vink-fg);}
   .selfEx>summary::-webkit-details-marker{display:none}
   .selfEx .exSumMain::after{content:" ▾"; color:var(--ad-vinksoft-fg);}
   .selfEx[open] .exSumMain::after{content:" ▴";}
@@ -338,7 +344,7 @@
     .tblQ td{display:block; border:none; border-bottom:1px dashed var(--ad-vrule-border);}
     .tblQ tr td:last-child{border-bottom:none;}
     .tblQ td.c{width:auto; text-align:left;}
-    .tblQ td::before{content:attr(data-lb); display:block; font-size:11.5px; color:var(--ad-vinksoft-fg); line-height:1.5; margin-bottom:2px;}
+    .tblQ td::before{content:attr(data-lb); display:block; font-size:12.5px; color:var(--ad-vinksoft-fg); line-height:1.5; margin-bottom:2px;}
     .passage{font-size:15px;}
     .qBox{padding:14px 14px;}
     input.inl{width:130px;}
@@ -648,7 +654,7 @@ details[open]:not(.sh) > summary::after{content:"－ 收合" !important;}
       <div class="cat-grid" id="kindGrid"></div>
 
       <div class="sec-title" id="u-layout">篩選文章版面<span class="sec-note">（選填，可複選）</span></div>
-      <div class="topic-note">混合題的選文有三種常見版面：<b>論壇貼文</b>（一串網友發言）、<b>雙欄對照</b>（左右兩欄各談一個對象）、<b>卡片介紹</b>（幾張卡片各介紹一項）。下表是這三種版面在歷屆正式學測，以及本題庫改編練習中各有幾場、幾組。</div>
+      <div class="topic-note">混合題的選文有三種常見版面：<b>論壇貼文</b>（一串網友發言）、<b>雙欄對照</b>（左右兩欄各談一個對象）、<b>卡片介紹</b>（幾張卡片各介紹一項）。下表是這三種版面在歷屆正式學測，以及本題庫改編練習、自編練習中各有幾場、幾組。</div>
       <div id="layoutStats"></div>
       <div class="cat-grid" id="layoutGrid"></div>
 
@@ -677,6 +683,7 @@ details[open]:not(.sh) > summary::after{content:"－ 收合" !important;}
       <span class="srcLine">本題庫<b style="font-size:12.5px;">不提供逐篇原始出處</b>。大考中心對正式學測只公告取材類別，沒有公告每一篇的出處，自己去猜出處等於杜撰；參考試卷的試題解析雖然附有資料出處，但為了八場寫法一致，本題庫一律不列。</span>
       <span class="srcLine">參考試卷、試辦考試與考試說明示範題屬非正式施測，場次名稱旁會標明。</span>
       <span class="srcLine"><b style="font-size:12.5px;">改編練習</b>是本題庫自己改編的題目：文章改編自歷屆學測、指考閱讀測驗，另有兩組改寫自 VOA Learning English 的公有領域報導，題目照 113 到 115 學測混合題的版面和題型出題，參考答案與解析都由本題庫撰寫。它們不是大考中心的試題，不算進八場、33 格、80 分。</span>
+      <span class="srcLine"><b style="font-size:12.5px;">自編練習</b>是本題庫自己編寫的混合題：選文、題目、參考答案與解析都由本題庫撰寫，版面與題型照 112 到 115 學測，選文裡的事實都經過查證，交卷後附上來源。它們同樣不是大考中心的試題，也不算進八場、33 格、80 分。</span>
       <span class="srcLine"><b style="font-size:12.5px;">錯誤仍然可能存在</b>，發現任何問題歡迎回報，我會逐筆核對更正。本題庫完全免費、不用註冊、沒有廣告，歡迎自由分享。</span>
     </div>
   </div>
@@ -758,7 +765,7 @@ details[open]:not(.sh) > summary::after{content:"－ 收合" !important;}
 
   <footer>
     <div style="font-family:'Noto Sans TC',sans-serif; font-size:13px; line-height:2; margin-bottom:12px;"><a href="https://staresto-create.github.io/JCEE-vocab-questions/" style="color:var(--ad-x9C2C1E-fg); font-weight:700; text-decoration:underline; text-underline-offset:2px; white-space:nowrap;">← 回題庫首頁</a><span style="padding:0 8px; opacity:.5;">·</span><a href="https://staresto-create.github.io/JCEE-vocab-questions/#rules" style="color:var(--ad-x9C2C1E-fg); font-weight:700; text-decoration:underline; text-underline-offset:2px; white-space:nowrap;">🧩 五個詞：拼圖的規則</a></div>
-    資料來源：學測英文混合題（110 年試辦考試至 115 年）、111 學年度起適用的考試說明、86 至 92 學年度簡答題試卷（大考中心公布）；改編練習的文章改編自歷屆學測、指考閱讀測驗，以及 VOA Learning English 的報導<br>
+    資料來源：學測英文混合題（110 年試辦考試至 115 年）、111 學年度起適用的考試說明、86 至 92 學年度簡答題試卷（大考中心公布）；改編練習的文章改編自歷屆學測、指考閱讀測驗，以及 VOA Learning English 的報導；自編練習的選文與題目由本題庫自編<br>
     © 2026 staresto-create ZZSH · 免費、無廣告的非營利自學題庫 · <a href="https://staresto-create.github.io/JCEE-vocab-questions/#terms" style="color:var(--ad-x9C2C1E-fg); font-weight:700; text-decoration:underline; text-underline-offset:2px; white-space:nowrap;">📖 使用與著作權</a><br>
     <a class="report-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd6P1s7HqjvOmGqOzNDWcBQQ3F539SifSNiAfXvi6NqD2YP-Q/viewform?usp=pp_url&entry.1257494378=%E6%B7%B7%E5%90%88%E9%A1%8C" target="_blank" rel="noopener">🐛 回報錯誤</a>
   <p class="cc-note">本題庫自己寫的部分（解析、中譯、分類、標註與編排）採用 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant" target="_blank" rel="license noopener">CC BY-NC 4.0</a>（姓名標示─非商業性）授權：可以分享，但須註明出處，不得用於商業用途。試題來源與完整說明請見<a href="https://staresto-create.github.io/JCEE-vocab-questions/#terms">使用與著作權</a>。</p>
@@ -780,7 +787,7 @@ function saveWrongIds(w){ try{ localStorage.setItem(WRONG_KEY, JSON.stringify(w)
 function isTestMode(){ const el=document.getElementById('testModeToggle'); return !!(el && el.checked); }
 
 /* 場次順序：新到舊。不依 year 欄位排序，避免沿用試題的場次排錯位置 */
-const ORDER = ['MX115','MX115R','MX114','MX113','MX112','MX111','MX111R','MX111G','MX110T','MXA95','MXA103','MXA-z108p3','MXA-z101p1','MXA-g91bp4','MXA-z100p2','MXA-g110tp3','MXA-z107p4','MXA-g99p3','MXA-g92p3','MXA-g109p3','MXA-g95p2','MXA-g114p2','MXA-g112p2','MXA-g97p4','MXA-g108p4','MXA-z98p3','MXA-g105p1','MXA-z103p4','MXA-g108p2','MXA-z94p3','MXA-g107p4','MXA-z109bp4','MXA-g99rp2','MXA-z96p3','MXA-g102p3','MXA-g99rp4','MXA-z109bp2','MXA-z103p3','MXA-g93p4','MXA-g97p3','MXA-g111p3','MXA-voa-dst','MXA-voa-eng15'];
+const ORDER = ['MX115','MX115R','MX114','MX113','MX112','MX111','MX111R','MX111G','MX110T','MXS-frog','MXS-pier9','MXS-bees','MXA95','MXA103','MXA-z108p3','MXA-z101p1','MXA-g91bp4','MXA-z100p2','MXA-g110tp3','MXA-z107p4','MXA-g99p3','MXA-g92p3','MXA-g109p3','MXA-g95p2','MXA-g114p2','MXA-g112p2','MXA-g97p4','MXA-g108p4','MXA-z98p3','MXA-g105p1','MXA-z103p4','MXA-g108p2','MXA-z94p3','MXA-g107p4','MXA-z109bp4','MXA-g99rp2','MXA-z96p3','MXA-g102p3','MXA-g99rp4','MXA-z109bp2','MXA-z103p3','MXA-g93p4','MXA-g97p3','MXA-g111p3','MXA-voa-dst','MXA-voa-eng15'];
 const TYPE_NAME = {
   fill:'填充', short:'簡答', multi:'多選', singleChoice:'單選',
   sentenceNumber:'句子編號', longAnswer:'長句填空', tableFill:'表格填空'
@@ -936,7 +943,7 @@ function isDerived(it){ return it.answerSource === 'derived'; }
 function buildLayoutGrid(){
   const all = Object.values(PASSAGES), g = document.getElementById('layoutGrid'); if(!g) return;
   const cols = ['posts','two-column','cards'];
-  const official = all.filter(p => kindOf(p) === '正式考試'), adapt = all.filter(p => kindOf(p) === '改編練習');
+  const official = all.filter(p => kindOf(p) === '正式考試'), adapt = all.filter(p => kindOf(p) === '改編練習'), selfm = all.filter(p => kindOf(p) === '自編練習');
   const cell = (ps, lay, unit, years) => {
     const m = ps.filter(p => p.layout === lay);
     const yr = years && m.length ? `<span class="yr">${m.map(p => p.year).sort((a,b) => a-b).join('、')}</span>` : '';
@@ -945,9 +952,10 @@ function buildLayoutGrid(){
   const head = cols.map(c => `<th>${LAYOUT_LABEL[c]}</th>`).join('');
   const r1 = `<tr><td class="rh">歷屆正式學測<span class="yr">共 ${official.length} 場（年度如下）</span></td>${cols.map(c => cell(official, c, '場', true)).join('')}</tr>`;
   const r2 = `<tr><td class="rh">本題庫改編練習<span class="yr">共 ${adapt.length} 組</span></td>${cols.map(c => cell(adapt, c, '組', false)).join('')}</tr>`;
-  const rest = all.length - official.length - adapt.length;
+  const r3 = selfm.length ? `<tr><td class="rh">本題庫自編練習<span class="yr">共 ${selfm.length} 組</span></td>${cols.map(c => cell(selfm, c, '組', false)).join('')}</tr>` : '';
+  const rest = all.length - official.length - adapt.length - selfm.length;
   document.getElementById('layoutStats').innerHTML =
-    `<table class="lyTbl"><thead><tr><th></th>${head}</tr></thead><tbody>${r1}${r2}</tbody></table>`
+    `<table class="lyTbl"><thead><tr><th></th>${head}</tr></thead><tbody>${r1}${r2}${r3}</tbody></table>`
     + (rest ? `<div class="topic-note">另有試辦考試、參考試卷與考試說明示範題共 ${rest} 場，不在上表內，仍可在下方場次清單找到。</div>` : '');
   g.innerHTML = '';
   LAYOUT_ORDER.forEach(l => {
@@ -1332,7 +1340,7 @@ function evClues(it){ return Array.isArray(it.clue) ? it.clue : []; }
 function evMarks(){
   if(!graded) return null;
   const m = [];
-  curItems.forEach(it => evClues(it).forEach(c => m.push({ b: c.b, t: c.t, k: c.k || [], q: it.id, n: it.number })));
+  curItems.forEach(it => evClues(it).forEach(c => m.push({ b: c.b, t: c.t, k: c.k || [], q: it.id, n: it.number + (c.o ? '-' + c.o : '') })));
   return m.length ? m : null;
 }
 /* 把一段文字（text）裡屬於區塊 bi 的證據句標出來；回傳 HTML */
@@ -1367,11 +1375,11 @@ function evCard(p, it){
   const cl = evClues(it); if(!cl.length) return '';
   const rows = cl.map(c => {
     const blk = p.blocks[c.b] || {};
-    let who = '';
-    if(c.b === -1) who = '<span class="evwho">前言</span>';
+    let who = c.o ? `<span class="evwho">選項 ${esc(c.o)}</span>` : '';
+    if(c.b === -1) who += '<span class="evwho">前言</span>';
     else if(p.layout === 'posts' || p.layout === 'cards' || p.layout === 'ads')
-      who = `<span class="evwho">(${esc(blk.label || '')})${blk.speaker ? ' ' + esc(blk.speaker) : ''}</span>`;
-    else if(p.layout === 'two-column' && blk.label) who = `<span class="evwho">${esc(blk.label)}</span>`;
+      who += `<span class="evwho">${blk.label ? '(' + esc(blk.label) + ')' : ''}${blk.speaker ? (blk.label ? ' ' : '') + esc(blk.speaker) : ''}</span>`;
+    else if(p.layout === 'two-column' && blk.label) who += `<span class="evwho">${esc(blk.label)}</span>`;
     return `<div class="evRow">${who}<span class="evSent">${evText(c.t, c.b, [{ b: c.b, t: c.t, k: c.k || [], q: it.id, n: it.number }]).replace(/<sup class="evb"[^>]*>[^<]*<\/sup>/g, '')}</span></div>`;
   }).join('');
   return `<div class="evCard"><span class="lb">這一格的依據句</span>${rows}` +
@@ -1385,7 +1393,7 @@ function evGo(q){
   if(sp){ sp.classList.remove('evFlash'); void sp.offsetWidth; sp.classList.add('evFlash'); }
 }
 function evLegend(marks){
-  return marks ? `<div class="evLegend"><span class="ev">黃色底</span>是各格的依據句，句首的小數字是格號；<span class="ev evk">粗體加綠色底線</span>是其中最關鍵的字詞。</div>` : '';
+  return marks ? `<div class="evLegend"><span class="ev">黃色底</span>是各格的依據句，句首的小數字是格號（多選題會加上選項字母，如 49-B）；<span class="ev evk">粗體加綠色底線</span>是其中最關鍵的字詞。</div>` : '';
 }
 
 function renderPassage(p){
@@ -1399,7 +1407,7 @@ function renderPassage(p){
       paras(b.text).map(x => `<p>${E(x, bi)}</p>`).join('') + `</div>`).join('') + `</div>`;
   }else if(p.layout === 'posts'){
     body = p.blocks.map((b, bi) =>
-      `<div class="postRow"><span class="ltr">(${esc(b.label)})</span><span>` +
+      `<div class="postRow">${b.label ? `<span class="ltr">(${esc(b.label)})</span>` : ''}<span>` +
       (b.speaker ? `<span class="who">${esc(b.speaker)}</span>` : '') +
       `<span class="txt">${E(b.text, bi)}</span></span></div>`).join('');
   }else if(p.layout === 'ads'){
@@ -1413,9 +1421,14 @@ function renderPassage(p){
   }else{
     body = p.blocks.map((b, bi) => paras(b.text).map(x => `<p>${E(x, bi)}</p>`).join('')).join('');
   }
-  return `<div class="passage">${evLegend(marks)}${intro}${body}</div>`;
+  return `<div class="passage">${evLegend(marks)}${intro}${figureHtml(p)}${body}</div>`;
 }
 
+/* 卡片介紹的店名圖（自編練習用）：像 115 學測那張街區圖，只列出各攤位的名稱，不標位置、不洩漏內容 */
+function figureHtml(p){
+  const f = p.figure; if(!f) return '';
+  return `<div class="mapFig"><div class="mapTitle">${esc(f.title)}</div><div class="mapNote">攤位名單示意，不能點選</div><div class="mapGrid">${f.names.map(n => `<span>${esc(n)}</span>`).join('')}</div></div>`;
+}
 /* 徵才廣告的一行：p 段落、li 條列、sub 粗體小標；i 為原卷斜體的字串 */
 function adPart(x, bi, marks){
   const ital = t => { let h = esc(t); (x.i || []).forEach(s => { h = h.split(esc(s)).join('<i>' + esc(s) + '</i>'); }); return h; };
@@ -1443,7 +1456,7 @@ function inputFor(it, inline){
   if(it.answerType === 'longAnswer')
     return `<textarea class="blk" oninput="setResp('${it.id}', this.value)" placeholder="把整句寫完整">${v}</textarea>`;
   if(inline)
-    return `<input class="inl" type="text" value="${v}" oninput="setResp('${it.id}', this.value)" aria-label="第 ${esc(it.number)} 格">`;
+    return `<input class="inl" type="text" value="${v}" oninput="setResp('${it.id}', this.value)" placeholder="${esc(it.number)}" aria-label="第 ${esc(it.number)} 格">`;
   return `<input class="blk" type="text" value="${v}" oninput="setResp('${it.id}', this.value)" aria-label="第 ${esc(it.number)} 格">`;
 }
 function stemHtml(g){
@@ -1462,7 +1475,7 @@ function tableHtml(g){
     `</tbody></table>`;
 }
 function blanksHtml(g, raw){
-  if(!/___[^_]+___/.test(raw)) return emph(raw, g.items[0].promptEmphasis);
+  if(!/___[^_]+___/.test(raw)) return emph(raw, g.items[0].promptEmphasis).replace(/\n/g, '<br>');
   return raw.split(/___([^_]+)___/).map((seg, i) => {
     if(i % 2 === 0) return emph(seg, g.items[0].promptEmphasis);
     const it = g.items.find(x => markerOf(x) === seg);
@@ -1526,8 +1539,8 @@ function renderOptions(p, it){
     let tail = '';
     if(graded){
       const isKey = (it.answerKey || []).indexOf(o.label) >= 0;
-      if(isKey && on)        tail = `　<span style="color:var(--ad-vsage-fg); font-weight:700;">✓ 參考答案・你選對了</span>`;
-      else if(isKey && !on)  tail = `　<span style="color:var(--ad-vcrimson-fg); font-weight:700;">✓ 參考答案・你漏選了這個</span>`;
+      if(isKey && on)        tail = `　<span style="color:var(--ad-vsage-fg); font-weight:700; white-space:nowrap;">✓ 參考答案・你選對了</span>`;
+      else if(isKey && !on)  tail = `　<span style="color:var(--ad-vcrimson-fg); font-weight:700; white-space:nowrap;">✓ 參考答案・你漏選了這個</span>`;
       else if(!isKey && on)  tail = `　<span style="color:var(--ad-vcrimson-fg); font-weight:700;">✗ 你選了，但這不是答案</span>`;
     }
     return `<div class="${cls}"${click}><span class="ltr">(${esc(o.label)})</span>
@@ -1770,7 +1783,8 @@ const MK_TAGS = {
   '先後不符':'事情發生的先後，和原文不一樣。',
   '條件不符':'這一則不符合題目設定的條件。',
   '態度不符':'這一則表達的態度，不是題目問的態度。',
-  '商品不符':'這家店賣的，不是題目列出的紀念品。'
+  '商品不符':'這家店賣的，不是題目列出的紀念品。',
+  '說法太過武斷':'原文留有餘地，選項卻把話說死。'
 };
 const MK_ABIL = {
   '摘要文意（關鍵字詞）':'讀完文章後，找出能概括重點的字詞。',
@@ -1798,7 +1812,7 @@ function renderMarkSec(it){
     h += m.opts.map(o => {
       const base = o.tag ? o.tag.split('：')[0] : '';
       if(base && used.indexOf(base) < 0) used.push(base);
-      const head = `(${esc(o.label)})　${o.ok ? '<span class="mkOk">對</span>' : '<span class="mkNo">錯</span>'}` + (o.tag ? `<span class="mkTag">${esc(o.tag)}</span>` : '');
+      const head = `(${esc(o.label)})　${o.ok ? '<span class="mkOk">對</span>' : '<span class="mkNo">錯</span>'}` + (o.tag ? `<span class="mkTag">類型：${esc(o.tag)}</span>` : '');
       const body = o.basis.length ? mkHits(o.basis) : '<span class="mkHit">這個選項的內容，原文裡找不到對應的句子。</span>';
       return `<p class="exP mkOpt"><span class="h">${head}</span>${body}</p>`;
     }).join('');
@@ -1807,7 +1821,8 @@ function renderMarkSec(it){
   }
   h += `<p class="exP mkSrc">${m.official
     ? '評量能力的名稱依據大考中心命題研習資料；名稱下面的說明是本題庫加的。'
-    : '大考中心沒有公布這一年各題的評量能力，這裡的名稱是本題庫依同類題型歸類的。'}</p>`;
+    : (m.self ? '這一題是本題庫自編的，評量能力的名稱是本題庫依 111 到 115 學測同類題型歸類的。'
+              : '大考中心沒有公布這一年各題的評量能力，這裡的名稱是本題庫依同類題型歸類的。')}</p>`;
   return `<div class="exSec"><span class="lb">【這題考什麼、作答依據在哪】</span>${h}</div>`;
 }
 function exBlocks(arr, key){
@@ -1881,10 +1896,10 @@ async function openLegacySet(id){
 function renderClosing(){
   return `<div class="closeBox">
     <div class="ct">寫完一場，帶走這四個問題</div>
-    <p>混合題不是要你把字塞進洞裡，是要你證明這一篇讀懂了。下次拿到一篇，先問這四件事：</p>
+    <p>混合題不是只要把字填進空格，是要你證明這一篇讀懂了。下次拿到一篇，先問這四件事：</p>
     <ol>
       <li><b>這篇在講誰、發生什麼、為什麼、後來怎麼了</b><br>一句話說得出來，主旨就抓到了。填充題問的多半就是這一句。</li>
-      <li><b>題目問的是哪一段</b><br>作答說明常常直接告訴你範圍——「從第一段中選出」「在 Popole Misenga 的故事裡」。範圍給了就別跑到別段去找。</li>
+      <li><b>題目問的是哪一段</b><br>作答說明常常直接告訴你範圍——「從第一段中選出」「只看某一位發言者的貼文」。範圍給了就別跑到別處去找。</li>
       <li><b>那個字進到句子裡要變成什麼形式</b><br>找到字只做完一半。介系詞後面要動名詞、被動要過去分詞、複數要加 s——字對了形錯了，就是那 1 分的差別。</li>
       <li><b>抄下來的字要跟原文一模一樣</b><br>簡答題答的是文章裡現成的詞或片語，不必改寫、不必造句。多寫反而容易錯。</li>
     </ol>
@@ -1892,6 +1907,21 @@ function renderClosing(){
   </div>`;
 }
 
+/* 中文翻譯（自編練習）：選文與題目的中譯會洩漏填空答案，所以只在交卷後出現，列印也不印 */
+function renderZh(p){
+  const z = p.zhTranslation; if(!z) return '';
+  const blk = (z.blocks || []).map(b => `<p class="exP"><span class="h">${esc(b.h)}\u3000</span>${esc(b.t)}</p>`).join('');
+  const q = (z.q || []).map(x => `<p class="exP"><span class="h">${esc(x.h)}\u3000</span>${esc(x.t).replace(/\n/g, '<br>')}</p>`).join('');
+  return `<details class="selfEx noPrint" style="margin-bottom:12px;"><summary class="exSum"><span class="exSumMain">中文翻譯</span><span class="exSumSub">導言、選文、題目與選項</span></summary>` +
+    `<div class="exSec"><span class="lb">【導言與選文】</span><p class="exP">${esc(z.intro)}</p>${blk}</div>` +
+    `<div class="exSec"><span class="lb">【題目與選項】</span>${q}</div></details>`;
+}
+/* 事實查證來源（自編練習）：選文裡的事實是本題庫查證過的，列出來讓讀者自己核對 */
+function renderSources(p){
+  if(!p.sources || !p.sources.length) return '';
+  const li = p.sources.map(x => `<p class="exP"><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a>${x.n ? '\u3000' + esc(x.n) : ''}</p>`).join('');
+  return `<details class="selfEx noPrint" style="margin-bottom:12px;"><summary class="exSum"><span class="exSumMain">選文的事實查證來源</span><span class="exSumSub">${p.sources.length} 筆</span></summary><div class="exSec">${li}</div></details>`;
+}
 function renderResult(p){
   const total = ptsOf(p.id);
   const pend = curItems.filter(it => scores[it.id] === null || scores[it.id] === undefined).length;
@@ -1902,9 +1932,10 @@ function renderResult(p){
   return `<div class="card">
     <div class="result">
       <div class="big">${gotTxt} / ${total}</div>
-      <div class="lbl">本場得分（依你自己按的分數計算）</div>
+      <div class="lbl">本場得分（依你自己按的分數計算；多選題答對一部分，會給部分分數，所以可能有小數）</div>
       ${pendTxt}
     </div>
+    ${renderZh(p)}${renderSources(p)}
     ${p.sameItemSetAs ? renderTwin(p) : ''}
     ${p.related ? renderRelated(p) : ''}
     ${renderClosing()}

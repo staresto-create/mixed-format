@@ -955,6 +955,395 @@
     }
    ],
    "note": "這份參考試卷的混合題和 111 學測混合題是同一個題組，所以評量能力和依據句都沿用 111 學測的標示。"
+  },
+  "MXS-frog-47": {
+   "ability": "摘要全文文意（關鍵字詞）",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "導言",
+     "text": "The wood frog and the Arctic ground squirrel, two small North American species, have developed surprisingly different ways of coping."
+    }
+   ],
+   "note": "空格前的 very 與後面的 from each other 鎖定副詞，導言的形容詞 different 要改成 differently，只有一個答案。"
+  },
+  "MXS-frog-48": {
+   "ability": "摘要文意（關鍵字詞）",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "左欄（林蛙）",
+     "text": "When spring arrives, it thaws from the inside out: the heart starts to beat first, and the legs move last."
+    }
+   ],
+   "note": "依據句同時也是第 49 題 (E) 的依據。空格前的 has 和後面的 out 鎖定過去分詞 thawed。"
+  },
+  "MXS-frog-49": {
+   "ability": "整合比較",
+   "official": false,
+   "self": true,
+   "opts": [
+    {
+     "label": "A",
+     "ok": false,
+     "tag": "張冠李戴：導言說的是「有些動物」，不是這兩種",
+     "basis": [
+      {
+       "loc": "導言",
+       "text": "Some of them travel to warmer places, but many others stay where they are and must find a way to endure months of freezing weather."
+      },
+      {
+       "loc": "左欄（林蛙）",
+       "text": "In autumn, a wood frog crawls under a thick layer of dead leaves and lets the cold take over."
+      },
+      {
+       "loc": "右欄（北極地松鼠）",
+       "text": "They hole up in underground burrows for up to eight months a year and hibernate, consuming no food at all."
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "左欄（林蛙）",
+       "text": "Locked in ice and motionless, the frog eats nothing for months."
+      },
+      {
+       "loc": "右欄（北極地松鼠）",
+       "text": "They hole up in underground burrows for up to eight months a year and hibernate, consuming no food at all."
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "ok": false,
+     "tag": "以偏概全：只適用右欄",
+     "basis": [
+      {
+       "loc": "左欄（林蛙）",
+       "text": "Its blood stops circulating, its heart stops beating, and it no longer breathes."
+      },
+      {
+       "loc": "右欄（北極地松鼠）",
+       "text": "During hibernation, the squirrel's heart beats only a few times a minute, and the animal breathes about once a minute."
+      }
+     ]
+    },
+    {
+     "label": "D",
+     "ok": false,
+     "tag": "以偏概全：只適用左欄",
+     "basis": [
+      {
+       "loc": "左欄（林蛙）",
+       "text": "Ice crystals gradually form under its skin and around its vital organs, until more than half of the water in its body has become ice."
+      },
+      {
+       "loc": "右欄（北極地松鼠）",
+       "text": "Arctic ground squirrels live in the far north of North America, yet ice never forms in their bodies."
+      }
+     ]
+    },
+    {
+     "label": "E",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "左欄（林蛙）",
+       "text": "When spring arrives, it thaws from the inside out: the heart starts to beat first, and the legs move last."
+      },
+      {
+       "loc": "右欄（北極地松鼠）",
+       "text": "When the snow melts in spring, the surviving squirrels emerge from their burrows and resume normal activity."
+      }
+     ]
+    },
+    {
+     "label": "F",
+     "ok": false,
+     "tag": "以偏概全：只適用右欄",
+     "basis": [
+      {
+       "loc": "左欄（林蛙）",
+       "text": "Locked in ice and motionless, the frog eats nothing for months."
+      },
+      {
+       "loc": "右欄（北極地松鼠）",
+       "text": "Every two or three weeks, however, it wakes up for up to a day, shivering until its temperature returns to normal, and then falls asleep again."
+      }
+     ]
+    }
+   ]
+  },
+  "MXS-frog-50": {
+   "ability": "推敲詞義",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "右欄（北極地松鼠）",
+     "text": "They hole up in underground burrows for up to eight months a year and hibernate, consuming no food at all."
+    }
+   ],
+   "note": "這一格的依據句同時也是第 49 題 (B) 在右欄的依據句。"
+  },
+  "MXS-pier9-47": {
+   "ability": "摘要全文文意（關鍵字詞）",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "導言",
+     "text": "Visitors come for the scenic sea views, but many stay for the stalls, whose owners give old things a second life."
+    },
+    {
+     "loc": "(B) Sail & Stitch",
+     "text": "Mei Chen creatively transforms old sails from retired sailboats into sturdy shoulder bags and backpacks."
+    },
+    {
+     "loc": "(D) Tide Table Café",
+     "text": "Every morning, owner Lily Kao visits the harbor next door and plans the day’s creative menu around whatever the small boats catch."
+    },
+    {
+     "loc": "(E) Green Deck",
+     "text": "Rows of herbs and tiny cacti grow in old buckets and cut-open plastic bottles at this stall, a creative way to reuse everyday containers."
+    }
+   ],
+   "note": "空格前的 The 和後面的 of 鎖定名詞；文章裡 B、D、E 三個攤位都用到 creative 的不同詞形，要靠導言和這些攤位的共同特質判斷，再改成名詞。"
+  },
+  "MXS-pier9-48": {
+   "ability": "摘要文意（關鍵字詞）",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "(A) Second Wind",
+     "text": "Former shipyard worker Ken Lo rebuilds abandoned bicycles with parts he salvages from the port, and every bike goes through two inspections before it is sold."
+    }
+   ],
+   "note": "空格前的 are 鎖定被動的過去分詞；A 攤位的 salvages 是現在式，要改成 salvaged。"
+  },
+  "MXS-pier9-49": {
+   "ability": "整合分類",
+   "official": false,
+   "self": true,
+   "opts": [
+    {
+     "label": "A",
+     "ok": false,
+     "tag": "條件不符：賣翻新的腳踏車",
+     "basis": [
+      {
+       "loc": "(A) Second Wind",
+       "text": "Former shipyard worker Ken Lo rebuilds abandoned bicycles with parts he salvages from the port, and every bike goes through two inspections before it is sold."
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "(B) Sail & Stitch",
+       "text": "Mei Chen creatively transforms old sails from retired sailboats into sturdy shoulder bags and backpacks."
+      },
+      {
+       "loc": "(B) Sail & Stitch",
+       "text": "No two bags look alike, because each shows the faded colors and patches of the boat it came from."
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "(C) Ink & Anchor",
+       "text": "This tiny print studio uses a manual press more than a century old to make posters, postcards, and notebooks."
+      },
+      {
+       "loc": "(C) Ink & Anchor",
+       "text": "Many designs come from maps and photos in the port’s archives."
+      }
+     ]
+    },
+    {
+     "label": "D",
+     "ok": false,
+     "tag": "條件不符：港口老照片只掛在牆上，不賣",
+     "basis": [
+      {
+       "loc": "(D) Tide Table Café",
+       "text": "Old photos of the harbor decorate its walls, though none are for sale."
+      }
+     ]
+    },
+    {
+     "label": "E",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "(E) Green Deck",
+       "text": "Owner Jason Hsu teaches beginners how to set up a balcony garden on a small budget."
+      },
+      {
+       "loc": "(E) Green Deck",
+       "text": "Starter kits with seeds and a small pot are sold in paper boxes."
+      }
+     ]
+    },
+    {
+     "label": "F",
+     "ok": false,
+     "tag": "條件不符：賣黑膠唱片、卡帶和播放器",
+     "basis": [
+      {
+       "loc": "(F) Rewind",
+       "text": "Collectors and curious teenagers browse vintage vinyl records, cassette tapes, and music players from past decades at this shop."
+      }
+     ]
+    }
+   ]
+  },
+  "MXS-pier9-50": {
+   "ability": "推敲詞義",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "(F) Rewind",
+     "text": "“Some old things simply refuse to die,” she says."
+    }
+   ]
+  },
+  "MXS-bees-47": {
+   "ability": "摘要全文文意（關鍵字詞）",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "貼文 Mina",
+     "text": "Honeybees can travel several kilometers to find flowers, so they pollinate the trees and gardens of the entire neighborhood."
+    }
+   ],
+   "note": "空格前的 the 與後面的 that bees provide 鎖定名詞；文章裡的 pollinate 是動詞，要改成 pollination。"
+  },
+  "MXS-bees-48": {
+   "ability": "摘要文意（關鍵字詞）",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "貼文 Dr. Patel",
+     "text": "Studies in some cities suggest that the number of wild bee species has declined in areas with many hives."
+    }
+   ],
+   "note": "空格前的 a 與後面的 in the number of 鎖定單數名詞；文章裡的 declined 要改成 decline。"
+  },
+  "MXS-bees-49": {
+   "ability": "整合比較",
+   "official": false,
+   "self": true,
+   "opts": [
+    {
+     "label": "A",
+     "ok": false,
+     "tag": "無中生有：兩人都只談條件，沒有人主張禁止",
+     "basis": [
+      {
+       "loc": "貼文 Greg",
+       "text": "If the council allows rooftop hives, I'd want strict rules, such as a minimum distance between hives and neighbors' windows and regular safety inspections."
+      },
+      {
+       "loc": "貼文 Tom",
+       "text": "Anyone who wants a hive should have to take a short course before getting a license."
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "貼文 Greg",
+       "text": "My daughter is allergic to bee stings, and I can't relax knowing that a swarm might settle on our balcony."
+      },
+      {
+       "loc": "貼文 Greg",
+       "text": "If the council allows rooftop hives, I'd want strict rules, such as a minimum distance between hives and neighbors' windows and regular safety inspections."
+      },
+      {
+       "loc": "貼文 Ana",
+       "text": "The hive sits at the far end of the roof, so people are unlikely to get stung."
+      },
+      {
+       "loc": "貼文 Ana",
+       "text": "If the city funded more shared hives, more people could take part safely."
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "ok": false,
+     "tag": "無中生有",
+     "basis": [
+      {
+       "loc": "貼文 Greg",
+       "text": "My daughter is allergic to bee stings, and I can't relax knowing that a swarm might settle on our balcony."
+      }
+     ]
+    },
+    {
+     "label": "D",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "貼文 Dr. Patel",
+       "text": "Planting more flowers, rather than installing more hives, would do more to protect biodiversity."
+      }
+     ]
+    },
+    {
+     "label": "E",
+     "ok": false,
+     "tag": "說法太過武斷",
+     "basis": [
+      {
+       "loc": "貼文 Tom",
+       "text": "Many beginners buy hives without knowing how to look after them, and neglected colonies often get sick and spread disease to nearby hives."
+      }
+     ]
+    },
+    {
+     "label": "F",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "貼文 Lucy",
+       "text": "Still, getting a permit took months because the paperwork was so confusing."
+      },
+      {
+       "loc": "貼文 Tom",
+       "text": "Anyone who wants a hive should have to take a short course before getting a license."
+      }
+     ]
+    }
+   ]
+  },
+  "MXS-bees-50": {
+   "ability": "推敲詞義",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "貼文 Ana",
+     "text": "Maybe we can meet halfway?"
+    }
+   ]
   }
  }
 }

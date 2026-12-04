@@ -2234,6 +2234,328 @@
         "https://learningenglish.voanews.com/a/study-looks-at-how-15-year-olds-learn-english/7514595.html"
       ],
       "internalNote": "第三百七十三場建檔。改寫自 VOA Learning English 公有領域報導；兩欄版面；第 50 格為新題型（指涉題，比照 112 學測閱讀第 46 題）。原報導的「課堂以文法為主」只是學生的感受，已改成「報告認為學生可能覺得」。經盲測、命題審稿後修訂：刪去原文沒有的加料、兩個 they 改成明確主詞。"
+    },
+    {
+      "id": "MXS-frog",
+      "theme": "科學與自然",
+      "theme2": "",
+      "themeSub": "",
+      "tw": false,
+      "year": 2026,
+      "examLabel": "自編練習",
+      "sessionName": "自編練習（一）",
+      "title": "林蛙與北極地松鼠的過冬方式",
+      "topic": "林蛙結冰、北極地松鼠冬眠：兩種動物熬過寒冬的不同辦法",
+      "layout": "two-column",
+      "points": 10,
+      "itemCount": 4,
+      "notCounted": true,
+      "intro": "Winter is a harsh season for animals that live in cold regions. Some of them travel to warmer places, but many others stay where they are and must find a way to endure months of freezing weather. The wood frog and the Arctic ground squirrel, two small North American species, have developed surprisingly different ways of coping.",
+      "introEmphasis": [],
+      "blocks": [
+        {
+          "label": "Wood frogs",
+          "speaker": null,
+          "text": "Wood frogs live in forests, some of them as far north as Alaska. In autumn, a wood frog crawls under a thick layer of dead leaves and lets the cold take over. Ice crystals gradually form under its skin and around its vital organs, until more than half of the water in its body has become ice. Its blood stops circulating, its heart stops beating, and it no longer breathes. Most animals would suffer fatal damage in such a condition, but the frog survives because its liver releases a large amount of glucose, a kind of sugar, into the body. Like the antifreeze used in cars, this sugar helps preserve the cells by keeping ice from forming inside them. Locked in ice and motionless, the frog eats nothing for months. When spring arrives, it thaws from the inside out: the heart starts to beat first, and the legs move last. Soon it is hopping around again, ready to mate."
+        },
+        {
+          "label": "Arctic ground squirrels",
+          "speaker": null,
+          "text": "Arctic ground squirrels live in the far north of North America, yet ice never forms in their bodies. They hole up in underground burrows for up to eight months a year and hibernate, consuming no food at all. What makes the squirrel unique is its body temperature, which can fall to about minus three degrees Celsius while its body fluids stay liquid. This condition, known as supercooling, has been found in no other mammal. During hibernation, the squirrel's heart beats only a few times a minute, and the animal breathes about once a minute. Every two or three weeks, however, it wakes up for up to a day, shivering until its temperature returns to normal, and then falls asleep again. Researchers are still unsure why these short waking periods are essential, but a squirrel that never wakes up will not survive. When the snow melts in spring, the surviving squirrels emerge from their burrows and resume normal activity."
+        }
+      ],
+      "demoNote": "這一組是本題庫自己編的題目，不是大考中心的試題。選文、題目、參考答案和解析都由本題庫撰寫，版面、題型、配分和評分方式照 113 學測雙欄對照那一組，共四題、10 分，不算進本題庫的八場、33 格、80 分。文章裡的動物資料，來源在交卷後附上。",
+      "zhTranslation": {
+        "intro": "對生活在寒冷地區的動物來說，冬天是個嚴酷的季節。有些動物會遷往較溫暖的地方，但也有許多動物留在原地，必須設法熬過長達數月的酷寒天氣。林蛙與北極地松鼠是北美洲的兩種小型動物，發展出的因應方式卻出奇地不同。",
+        "blocks": [
+          {
+            "h": "左欄",
+            "t": "林蛙棲息在森林裡，分布範圍最北可達阿拉斯加。到了秋天，林蛙會爬到厚厚一層枯葉底下，任由寒冷支配身體。冰晶逐漸在皮膚下與重要器官周圍形成，直到體內超過一半的水分結成冰。林蛙的血液停止循環，心臟停止跳動，也不再呼吸。大多數動物在這種狀態下會受到致命的傷害，但林蛙能夠存活，因為牠的肝臟會把大量葡萄糖（一種糖）釋放到體內。就像汽車使用的防凍劑一樣，這種糖能避免冰在細胞內形成，藉此保護細胞。林蛙全身冰封、一動也不動，好幾個月都不進食。春天來臨時，林蛙由內而外解凍：心臟先開始跳動，腿最後才動起來。不久之後，林蛙又蹦蹦跳跳，準備交配了。"
+          },
+          {
+            "h": "右欄",
+            "t": "北極地松鼠棲息在北美洲的極北地區，牠們體內卻從不結冰。松鼠一年中最長有八個月躲在地底洞穴裡冬眠，完全不進食。這種松鼠的特別之處在於體溫：體溫可以降到約攝氏零下三度，體液卻仍保持液態。這種現象稱為過冷（supercooling），目前在其他哺乳類動物身上都還沒有發現過。冬眠期間，松鼠的心臟一分鐘只跳幾下，每分鐘也只呼吸一次左右。然而每隔兩、三週，松鼠就會醒來一次，最長一天，身體不停顫抖，直到體溫恢復正常，然後又睡著。研究人員還不清楚松鼠為什麼非得這樣短暫醒來，但要是一直不醒，松鼠就活不下去。春天雪融時，存活下來的松鼠會爬出洞穴，恢復正常活動。"
+          }
+        ],
+        "q": [
+          {
+            "h": "第 47、48 題",
+            "t": "下列簡短敘述摘記上方文章重點。請從文章中找出最適當的單詞填入空格，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。\n冬天時，林蛙與北極地松鼠因應寒冷的方式非常（47）不同。林蛙體內大部分的水結成冰，要等到（48）解凍之後才會甦醒，松鼠則是冬天大部分時間都在冬眠。"
+          },
+          {
+            "h": "第 49 題",
+            "t": "從 (A) 到 (F) 中，選出同時適用於林蛙與北極地松鼠的選項。\n(A) 牠們在冬天來臨前會遷往較溫暖的地方。\n(B) 牠們好幾個月都不進食。\n(C) 牠們整個冬天都持續呼吸。\n(D) 冰會在牠們的體液中形成。\n(E) 牠們在春天會恢復活動。\n(F) 牠們每隔幾週就會醒來。"
+          },
+          {
+            "h": "第 50 題",
+            "t": "北極地松鼠那一欄中，哪個片語的意思是「找個地方棲身，並在那裡待很長一段時間」？"
+          }
+        ]
+      },
+      "source": null,
+      "internalNote": "2026-12-04 建檔。自編選文與題組，經編輯、工程師、審題老師、高中生、命題專家、統計專家審查後定稿。",
+      "sources": [
+        {
+          "t": "National Park Service：Wood Frog（Biological Miracle）",
+          "u": "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm",
+          "n": "林蛙整個冬天結冰；肝臟製造大量葡萄糖，使細胞不結冰。"
+        },
+        {
+          "t": "National Park Service：Amphibians of Denali",
+          "u": "https://www.nps.gov/dena/learn/nature/amphibians.htm",
+          "n": "林蛙躲進落葉層，凍結訊號促使肝臟把肝醣轉成葡萄糖。"
+        },
+        {
+          "t": "National Park Service：Arctic Ground Squirrel",
+          "u": "https://www.nps.gov/articles/000/arctic-ground-squirrel.htm",
+          "n": "冬眠 7 至 8 個月，體溫降到冰點以下（過冷）；每兩、三週醒來發抖約 12 至 15 小時。"
+        },
+        {
+          "t": "University of Alaska Fairbanks：Arctic ground squirrels are supercooled",
+          "u": "https://uaf.edu/centennial/uaf100/ideas/frozen-squirrels.php",
+          "n": "北極地松鼠是已知唯一能承受冰點以下體溫的溫血動物；不定期醒來，否則會死亡。"
+        },
+        {
+          "t": "University of Illinois Veterinary Medicine：Frogs that can't freeze? The wood frog",
+          "u": "https://vetmed.illinois.edu/vetmed-wildlife-blog/frogs-that-cant-freeze-the-wood-frog/",
+          "n": "林蛙體內最多約 65% 的水會結成冰。"
+        },
+        {
+          "t": "Science News：Arctic ground squirrels recycle proteins to survive hibernation",
+          "u": "https://www.sciencenews.org/article/arctic-squirrels-recycle-proteins-hibernation-survive-winter",
+          "n": "冬眠時心跳約每分鐘 5 下、呼吸約每分鐘一次；每次醒來 12 至 24 小時。"
+        },
+        {
+          "t": "University of Alaska：Arctic ground squirrel 30 years of research",
+          "u": "https://www.alaska.edu/news/did-you-know/2024-did-you-know-arctic-ground-squirrel-30-years-research.php",
+          "n": "冬眠時心跳降到接近每分鐘一下，體溫低於冰點。"
+        },
+        {
+          "t": "Guinness World Records：Lowest body temperature recorded in a mammal",
+          "u": "https://www.guinnessworldrecords.com/world-records/79891-lowest-body-temperature-recorded-in-a-mammal",
+          "n": "北極地松鼠體溫最低約零下 2.9 度（Barnes, 1989）。"
+        }
+      ]
+    },
+    {
+      "id": "MXS-pier9",
+      "theme": "商業、經濟與職場",
+      "theme2": "環境與災害",
+      "themeSub": "",
+      "tw": true,
+      "year": 2026,
+      "examLabel": "自編練習",
+      "sessionName": "自編練習（二）",
+      "title": "Pier 9 週末市集的六個攤位",
+      "topic": "台灣北部舊港口改成的週末市集：六個攤位",
+      "layout": "cards",
+      "points": 10,
+      "itemCount": 4,
+      "notCounted": true,
+      "intro": "Once part of a busy cargo port in northern Taiwan, Pier 9 has turned its old warehouses into a weekend market. Visitors come for the scenic sea views, but many stay for the stalls, whose owners give old things a second life. The six stalls below are examples of what you can find there.",
+      "introEmphasis": [],
+      "blocks": [
+        {
+          "label": "A",
+          "speaker": "Second Wind",
+          "text": "Former shipyard worker Ken Lo rebuilds abandoned bicycles with parts he salvages from the port, and every bike goes through two inspections before it is sold. Each one comes with a one-year repair guarantee. “A frame that has already traveled for twenty years can easily serve its next owner for twenty more,” he says."
+        },
+        {
+          "label": "B",
+          "speaker": "Sail & Stitch",
+          "text": "Mei Chen creatively transforms old sails from retired sailboats into sturdy shoulder bags and backpacks. “Sailcloth has already survived storms at sea, so my bags are built to last,” she says. No two bags look alike, because each shows the faded colors and patches of the boat it came from."
+        },
+        {
+          "label": "C",
+          "speaker": "Ink & Anchor",
+          "text": "This tiny print studio uses a manual press more than a century old to make posters, postcards, and notebooks. Many designs come from maps and photos in the port’s archives. “People often feel nostalgic when they see their own neighborhood on paper,” says owner Hank Wu. Customers can also have their names printed on any of these items."
+        },
+        {
+          "label": "D",
+          "speaker": "Tide Table Café",
+          "text": "Every morning, owner Lily Kao visits the harbor next door and plans the day’s creative menu around whatever the small boats catch. Any surplus goes into the café’s fish soup, so almost nothing goes to waste. Old photos of the harbor decorate its walls, though none are for sale. “Our menu changes with the tide,” she explains with a smile."
+        },
+        {
+          "label": "E",
+          "speaker": "Green Deck",
+          "text": "Rows of herbs and tiny cacti grow in old buckets and cut-open plastic bottles at this stall, a creative way to reuse everyday containers. Owner Jason Hsu teaches beginners how to set up a balcony garden on a small budget. “A sunny corner and a little patience are enough,” he says. Starter kits with seeds and a small pot are sold in paper boxes."
+        },
+        {
+          "label": "F",
+          "speaker": "Rewind",
+          "text": "Collectors and curious teenagers browse vintage vinyl records, cassette tapes, and music players from past decades at this shop. Owner Amy Lin also restores broken turntables on the spot. Her favorite is a 1970s record player that someone left at the harbor’s lost-and-found office. “Some old things simply refuse to die,” she says."
+        }
+      ],
+      "demoNote": "這一組是本題庫自己編的題目，不是大考中心的試題。選文、題目、參考答案和解析都由本題庫撰寫，版面、題型、配分和評分方式照 115 學測卡片介紹那一組，共四題、10 分，不算進本題庫的八場、33 格、80 分。Pier 9、各攤位和人名都是虛構的。",
+      "zhTranslation": {
+        "intro": "Pier 9 曾是台灣北部一座繁忙貨運港的一部分，如今把老舊的倉庫改造成週末市集。遊客是為了美麗的海景而來，但許多人是為了攤位而留下來，攤主讓老東西有了第二次生命。下面六個攤位，是在這裡能找到的幾個例子。",
+        "blocks": [
+          {
+            "h": "(A) Second Wind",
+            "t": "前造船廠工人 Ken Lo 用從港區回收的零件，重新組裝被丟棄的腳踏車，每輛車賣出前都要經過兩次檢查，並附一年的維修保固。「一個已經跑了二十年的車架，輕輕鬆鬆就能再服務下一位車主二十年，」他說。"
+          },
+          {
+            "h": "(B) Sail & Stitch",
+            "t": "Mei Chen 發揮創意，把退役帆船的舊船帆改製成堅固耐用的肩背包和後背包。「帆布早就在海上熬過風暴，所以我做的包包很耐用，」她說。沒有兩個包包長得一樣，因為每一個都看得到原來那艘船褪了色的布面和補丁。"
+          },
+          {
+            "h": "(C) Ink & Anchor",
+            "t": "這家小小的印刷工作室，用一台超過一百年歷史的手動印刷機製作海報、明信片和筆記本。許多設計取材自港口檔案館裡的地圖和照片。「人們看到自己住的街區印在紙上，常常會覺得懷念，」店主 Hank Wu 說。顧客也可以請店家把名字印在上述任何一樣物品上。"
+          },
+          {
+            "h": "(D) Tide Table Café",
+            "t": "店主 Lily Kao 每天早上都會到隔壁的港口看看，再依小船當天的漁獲，規劃當天的創意菜單。多出來的漁獲會做成店裡的魚湯，所以幾乎沒有什麼浪費。牆上掛著港口的老照片，不過都不賣。「我們的菜單隨潮水改變，」她笑著說。"
+          },
+          {
+            "h": "(E) Green Deck",
+            "t": "這個攤位上，成排的香草和小型仙人掌種在舊水桶和剖開的塑膠瓶裡，是重複利用日常容器的創意做法。攤主 Jason Hsu 教初學者如何用少少的預算，布置一座陽台花園。「一個曬得到太陽的角落，加上一點耐心就夠了，」他說。種子加小花盆的入門種植組合，裝在紙盒裡販售。"
+          },
+          {
+            "h": "(F) Rewind",
+            "t": "收藏家和好奇的青少年，來這家店挑選過去年代的黑膠唱片、卡式錄音帶和音樂播放器。店主 Amy Lin 也會當場修復壞掉的唱盤。她最愛的是一台 1970 年代的唱機，是有人遺留在港口失物招領處的。「有些老東西就是不肯壞，」她說。"
+          }
+        ],
+        "q": [
+          {
+            "h": "第 47、48 題",
+            "t": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。\nPier 9 曾是繁忙貨運港的一部分，如今是個週末市集，老東西在這裡獲得第二次生命。攤主的（47）創意把廢棄物變成寶物，原本會被丟棄的物料，也從港邊被仔細（48）回收，做成大家喜歡的商品。"
+          },
+          {
+            "h": "第 49 題",
+            "t": "Anna 逛 Pier 9 時，打算買下列幾樣東西：\n(1) 一張幾十年前港區模樣的圖片，掛在牆上\n(2) 一個獨一無二、用來裝學校用品的包包\n(3) 送給住在都市公寓、想種些植物的朋友的禮物\n她應該去哪幾個攤位買這些東西？\n請選出攤位名稱前的英文大寫字母（如 A、B、C 等）。每樣東西各找一個攤位，攤位不會重複，所以答案可能不是剛好三個。"
+          },
+          {
+            "h": "第 50 題",
+            "t": "Amy Lin 用哪一個片語，說明有些老物品可以持續運作很長一段時間？"
+          }
+        ]
+      },
+      "source": null,
+      "internalNote": "2026-12-04 建檔。自編選文與題組，經編輯、工程師、審題老師、高中生、命題專家、統計專家審查後定稿。",
+      "figure": {
+        "title": "Pier 9 Weekend Market",
+        "names": [
+          "Tide Table Café",
+          "Ink & Anchor",
+          "Rewind",
+          "Green Deck",
+          "Sail & Stitch",
+          "Second Wind"
+        ]
+      }
+    },
+    {
+      "id": "MXS-bees",
+      "theme": "環境與災害",
+      "theme2": "科學與自然",
+      "themeSub": "",
+      "tw": false,
+      "year": 2026,
+      "examLabel": "自編練習",
+      "sessionName": "自編練習（三）",
+      "title": "屋頂養蜂的論壇討論",
+      "topic": "市議會討論是否開放屋頂養蜂：六則論壇貼文",
+      "layout": "posts",
+      "points": 10,
+      "itemCount": 4,
+      "notCounted": true,
+      "intro": "The city council is deciding whether residents and businesses may keep beehives on rooftops. Below are posts from an online community forum.",
+      "introEmphasis": [],
+      "blocks": [
+        {
+          "label": null,
+          "speaker": "Mina",
+          "text": "I've kept two hives on my roof for three years, and I've never regretted it. Honeybees can travel several kilometers to find flowers, so they pollinate the trees and gardens of the entire neighborhood. The park near our building has never looked so colorful, and I harvest roughly thirty jars of honey every summer. Neighbors even ask me in the elevator when the next jar is ready."
+        },
+        {
+          "label": null,
+          "speaker": "Greg",
+          "text": "Honey sounds lovely, but let's be realistic. My daughter is allergic to bee stings, and I can't relax knowing that a swarm might settle on our balcony. If the council allows rooftop hives, I'd want strict rules, such as a minimum distance between hives and neighbors' windows and regular safety inspections."
+        },
+        {
+          "label": null,
+          "speaker": "Dr. Patel",
+          "text": "Here's something people often overlook: honeybees are not native to this region, and they compete with wild bees for the same flowers. Studies in some cities suggest that the number of wild bee species has declined in areas with many hives. Planting more flowers, rather than installing more hives, would do more to protect biodiversity."
+        },
+        {
+          "label": null,
+          "speaker": "Lucy",
+          "text": "We installed three hives on our café's roof last year. Customers love watching the bees through a glass wall, and the honey goes into our desserts. Still, getting a permit took months because the paperwork was so confusing. A simpler application process would encourage more people to give it a try."
+        },
+        {
+          "label": null,
+          "speaker": "Tom",
+          "text": "No offense to anyone, but I think this is just a passing trend. Many beginners buy hives without knowing how to look after them, and neglected colonies often get sick and spread disease to nearby hives. Bees are living animals, not houseplants you can forget about for a week. Anyone who wants a hive should have to take a short course before getting a license."
+        },
+        {
+          "label": null,
+          "speaker": "Ana",
+          "text": "Maybe we can meet halfway? Our building has a rooftop community garden with a shared hive, run by two trained volunteers. Everyone gets some honey, and nobody has to do all the work alone. The hive sits at the far end of the roof, so people are unlikely to get stung. If the city funded more shared hives, more people could take part safely."
+        }
+      ],
+      "demoNote": "這一組是本題庫自己編的題目，不是大考中心的試題。選文、題目、參考答案和解析都由本題庫撰寫，版面、題型、配分和評分方式照 112、114 學測論壇貼文那兩組（第 49 題是多選題，沒有貼文代號），共四題、10 分，不算進本題庫的八場、33 格、80 分。貼文裡的人名是虛構的；研究與養蜂的事實依據，來源在交卷後附上。",
+      "zhTranslation": {
+        "intro": "市議會正在討論，是否讓住戶和店家在屋頂設置蜂箱。以下是網路社區論壇上的貼文。",
+        "blocks": [
+          {
+            "h": "Mina",
+            "t": "我在屋頂養兩箱蜜蜂已經三年了，從來沒有後悔過。蜜蜂可以飛好幾公里去找花，所以整個社區的樹木和花園都有蜜蜂幫忙授粉。我們大樓附近的公園從來沒有這麼繽紛過，我每年夏天還能採收大約三十罐蜂蜜。鄰居甚至會在電梯裡問我，下一罐什麼時候好。"
+          },
+          {
+            "h": "Greg",
+            "t": "蜂蜜聽起來很棒，不過我們還是務實一點。我女兒對蜂螫過敏，一想到蜂群可能停在我們家陽台，我就沒辦法放鬆。如果市議會同意在屋頂設蜂箱，我希望有嚴格的規定，例如蜂箱與鄰居的窗戶至少要相隔一定的距離，以及定期做安全檢查。"
+          },
+          {
+            "h": "Dr. Patel",
+            "t": "有一件事大家常常忽略：蜜蜂並不是這個地區原生的物種，而且蜜蜂會和野蜂搶同樣的花。有些研究指出，在一些城市裡，蜂箱很多的地區，野蜂的種類已經變少。與其再多裝蜂箱，多種一些花，對保護生物多樣性的幫助會更大。"
+          },
+          {
+            "h": "Lucy",
+            "t": "去年我們在咖啡廳的屋頂裝了三個蜂箱。客人很喜歡隔著玻璃牆看蜜蜂，蜂蜜也用在我們的甜點裡。不過，申請許可花了好幾個月，因為文件實在太複雜，讓人看不懂。如果申請流程簡單一點，會有更多人願意試試看。"
+          },
+          {
+            "h": "Tom",
+            "t": "我無意冒犯大家，不過我覺得這只是一時的流行。很多新手買了蜂箱，卻不知道怎麼照顧，疏於照料的蜂群常常生病，還會把疾病傳給附近的蜂箱。蜜蜂是活生生的動物，不是放著一個星期不管也沒關係的盆栽。想養蜂的人應該要先上一個短期課程，才能領到執照。"
+          },
+          {
+            "h": "Ana",
+            "t": "也許我們可以各讓一步？我們大樓屋頂有一座社區花園，裡面有一個大家共用的蜂箱，由兩位受過訓練的志工負責。每個人都分得到一些蜂蜜，也不必一個人負責所有工作。蜂箱放在屋頂最遠的那一頭，所以大家不太會被螫到。如果市政府多出資設置共用蜂箱，更多人就能安全地參與。"
+          }
+        ],
+        "q": [
+          {
+            "h": "第 47、48 題",
+            "t": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。\n在屋頂養蜂這件事，有人支持，也有人反對。支持者指出，蜜蜂為當地花園和公園裡的植物提供了（47）授粉。另一方面，有些居民提出安全方面的疑慮，也擔心野蜂的種類數量會（48）減少。"
+          },
+          {
+            "h": "第 49 題",
+            "t": "根據論壇內容，下列哪些敘述正確？（選出所有正確的敘述）\n(A) Greg 和 Tom 都希望禁止在屋頂養蜂。\n(B) Greg 和 Ana 談到蜂箱時，都想到安全問題。\n(C) Greg 的女兒在蜂群停到陽台時被蜜蜂螫傷。\n(D) Dr. Patel 建議的做法不是再多裝蜂箱。\n(E) Tom 認為每一個買蜂箱的新手都會讓蜜蜂生病。\n(F) Lucy 和 Tom 都提到和養蜂有關的官方核准。"
+          },
+          {
+            "h": "第 50 題",
+            "t": "論壇中哪一個由兩個單字組成的片語，表示雙方應該各自讓步以達成共識？請照論壇中的寫法作答。"
+          }
+        ]
+      },
+      "source": null,
+      "internalNote": "2026-12-04 建檔。自編選文與題組，經編輯、工程師、審題老師、高中生、命題專家、統計專家審查後定稿。",
+      "sources": [
+        {
+          "t": "MacInnis, Normandin & Ziter (2023), PeerJ：Decline in wild bee species richness associated with honey bee abundance in an urban ecosystem",
+          "u": "https://peerj.com/articles/14699",
+          "n": "蜜蜂數量多的城市地點，野生蜂種類較少。"
+        },
+        {
+          "t": "MacKell, Elsayed & Colla (2023), Urban Ecosystems：Assessing the impacts of urban beehives on wild bees",
+          "u": "https://doi.org/10.1007/s11252-023-01374-4",
+          "n": "多倫多地區研究：蜜蜂越多，野生蜂種類與功能多樣性越低。"
+        },
+        {
+          "t": "Ontario：Abandoned bee yards",
+          "u": "https://ontario.ca/page/abandoned-bee-yards",
+          "n": "疏於照顧的蜂場容易引來盜蜜，病蟲害在蜂場之間傳開。"
+        }
+      ]
     }
   ]
 }
