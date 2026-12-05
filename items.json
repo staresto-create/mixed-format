@@ -12182,6 +12182,1602 @@
           }
         ]
       }
+    },
+    {
+      "id": "MXS-turtle-47",
+      "clue": [
+        {
+          "b": -1,
+          "t": "Few animals find their way back to the place where they were born with such great accuracy as the loggerhead sea turtle and the Pacific salmon.",
+          "k": [
+            "accuracy"
+          ]
+        }
+      ],
+      "passageId": "MXS-turtle",
+      "year": 2026,
+      "number": "47",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "Loggerhead sea turtles and Pacific salmon can both find the place where they were born very ___47___. The main ___48___ between the two lies in the kind of clue each one follows.",
+      "promptEmphasis": [],
+      "answers": [
+        "accurately"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "導言 with such great accuracy。空格前有 very，句子是 find ... very ___，要填副詞。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。導言 with such great accuracy。空格前有 very，句子是 find ... very ___，要填副詞。",
+          "為什麼別的字不行：文章裡其他副詞（straight、somehow、soon、then、slightly）放進 find the place ... very ___ 語意都不通或與文章不符；very soon 文法可行，但文章沒有說牠們很快就找到。"
+        ],
+        "cue": [
+          "答案是 accurately。字形變化：accuracy（名詞）→ accurately（副詞）。",
+          "依據句在導言：Few animals find their way back to the place where they were born with such great accuracy as the loggerhead sea turtle and the Pacific salmon."
+        ],
+        "scoring": [
+          "參考答案是 accurately，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 accuracy、accurate、acurately（拼錯），得 1 分；寫 remarkably、precisely 等其他副詞，或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "accuracy（名詞）→ accurately（副詞）",
+            "t": "文章裡是 accuracy（名詞），這個空格要用 accurately（副詞），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-turtle-48",
+      "clue": [
+        {
+          "b": -1,
+          "t": "Scientists have discovered, however, that the two rely on very different clues to make the journey.",
+          "k": [
+            "different"
+          ]
+        }
+      ],
+      "passageId": "MXS-turtle",
+      "year": 2026,
+      "number": "48",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "Loggerhead sea turtles and Pacific salmon can both find the place where they were born very ___47___. The main ___48___ between the two lies in the kind of clue each one follows.",
+      "promptEmphasis": [],
+      "answers": [
+        "difference"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "導言 two rely on very different clues。空格前有 The main，後面有 between the two，要填名詞。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。導言 two rely on very different clues。空格前有 The main，後面有 between the two，要填名詞。",
+          "為什麼別的字不行：文章裡的名詞（answer、clue、combination、strength、angle）放進 The main ___ between the two 都不通；沒有 contrast、gap 這類字。"
+        ],
+        "cue": [
+          "答案是 difference。字形變化：different（形容詞）→ difference（名詞）。",
+          "依據句在導言：Scientists have discovered, however, that the two rely on very different clues to make the journey."
+        ],
+        "scoring": [
+          "參考答案是 difference，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 different、differ、diference（拼錯），得 1 分；寫 contrast、gap 等其他名詞，或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "different（形容詞）→ difference（名詞）",
+            "t": "文章裡是 different（形容詞），這個空格要用 difference（名詞），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-turtle-49",
+      "clue": [
+        {
+          "b": 0,
+          "t": "For years it drifts and feeds across an entire ocean, thousands of kilometers from where it began.",
+          "k": [
+            "drifts and feeds"
+          ],
+          "o": "A"
+        },
+        {
+          "b": 1,
+          "t": "A Pacific salmon begins life in a freshwater stream, but it soon swims downstream to the sea, where it feeds and grows for one to several years.",
+          "k": [
+            "feeds and grows"
+          ],
+          "o": "A"
+        },
+        {
+          "b": 0,
+          "t": "As a hatchling, the turtle seems to memorize the signature of its home beach, and as an adult it follows the magnetic clues back to that area.",
+          "k": [
+            "memorize"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 1,
+          "t": "Before leaving its stream, a young salmon learns the odor of its home water, which is unlike that of any other stream because of the chemicals it carries.",
+          "k": [
+            "learns the odor"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 0,
+          "t": "Once there, a female climbs ashore at night, digs a hole in the sand, and lays her eggs.",
+          "k": [
+            "digs a hole"
+          ],
+          "o": "E"
+        },
+        {
+          "b": 1,
+          "t": "There they dig nests in the gravel, lay their eggs, and then die within a few weeks.",
+          "k": [
+            "dig nests"
+          ],
+          "o": "E"
+        }
+      ],
+      "passageId": "MXS-turtle",
+      "year": 2026,
+      "number": "49",
+      "answerType": "multi",
+      "points": 4,
+      "instruction": "多選題",
+      "prompt": "From (A) to (F) below, choose the ONES that are true for both the loggerhead sea turtle and the Pacific salmon.",
+      "promptEmphasis": [],
+      "answers": null,
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": null,
+      "options": [
+        {
+          "label": "A",
+          "text": "They spend at least a year feeding at sea before heading back to the place where they were born."
+        },
+        {
+          "label": "B",
+          "text": "They appear to learn about their birthplace while they are still young."
+        },
+        {
+          "label": "C",
+          "text": "They recognize their birthplace mainly by smell."
+        },
+        {
+          "label": "D",
+          "text": "They die soon after they lay their eggs."
+        },
+        {
+          "label": "E",
+          "text": "They dig a place in which to lay their eggs."
+        },
+        {
+          "label": "F",
+          "text": "They return to the same place to lay eggs more than once."
+        }
+      ],
+      "optionCount": 6,
+      "answerKey": [
+        "A",
+        "B",
+        "E"
+      ],
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "題目問的是「兩欄都成立」，所以每個選項都要放回兩欄各檢查一次，只讀一欄就勾，最容易失分。",
+          "錯誤選項多半只適用其中一欄，或是文章根本沒有說。"
+        ],
+        "cue": [
+          "(A) 對：海龜：For years it drifts and feeds across an entire ocean；鮭魚：feeds and grows for one to several years（在海裡）。兩者都先在海裡覓食至少一年，才回家。",
+          "(B) 對：海龜：As a hatchling, the turtle seems to memorize the signature of its home beach；鮭魚：Before leaving its stream, a young salmon learns the odor。兩者都在年幼時記下出生地的資訊。",
+          "(E) 對：海龜：digs a hole in the sand；鮭魚：dig nests in the gravel。"
+        ],
+        "distractors": [
+          {
+            "h": "(C) 牠們都主要靠嗅覺辨認出生地。",
+            "t": "錯（以偏概全）。只適用鮭魚。海龜靠的是磁場。"
+          },
+          {
+            "h": "(D) 牠們都會在產卵後不久死亡。",
+            "t": "錯（以偏概全）。只適用鮭魚（then die within a few weeks）。海龜產卵後還可能再回來產卵。"
+          },
+          {
+            "h": "(F) 牠們都會多次回到同一個地方產卵。",
+            "t": "錯（以偏概全）。只適用海龜（She may return to nest again）。鮭魚產卵後幾週內就死亡。"
+          }
+        ],
+        "scoring": [
+          "這一題要選出所有符合條件的選項，所以劃記 A、B、E。先劃哪一個都不影響判定。",
+          "多選題怎麼計分，比照大考中心試卷首頁「作答注意事項」：每題 n 個選項，各選項獨立判定；所有選項均答對者，得該題全部之分數；答錯 k 個選項者，得該題 (n−2k)／n 之分數；得分低於零分或所有選項均未作答者，以零分計算。",
+          "這一題有 6 個選項、4 分：全對得 4 分；錯 1 個約得 2.67 分；錯 2 個約得 1.33 分；錯 3 個以上是 0 分。少劃一個和多劃一個，扣的分一樣。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-turtle-50",
+      "clue": [
+        {
+          "b": 1,
+          "t": "Those that make it past rapids, waterfalls, and hungry bears reach their birthplace against all odds.",
+          "k": [
+            "against all odds"
+          ]
+        }
+      ],
+      "passageId": "MXS-turtle",
+      "year": 2026,
+      "number": "50",
+      "answerType": "short",
+      "points": 2,
+      "instruction": "簡答題",
+      "prompt": "Which three-word phrase in the Pacific salmon column means “in spite of great difficulty or a very small chance of success”?",
+      "promptEmphasis": [],
+      "answers": [
+        "against all odds"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "鮭魚欄：Those that make it past rapids, waterfalls, and hungry bears reach their birthplace against all odds。上文有急流、瀑布、熊，可推出 against all odds 是「儘管困難重重」。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "題目給的是一個意思，要回文章裡找出表達這個意思的片語，照原文寫，不用改字形。",
+          "常見的錯誤，是只抄片語的一半，或連前後的字一起抄。"
+        ],
+        "cue": [
+          "鮭魚欄：Those that make it past rapids, waterfalls, and hungry bears reach their birthplace against all odds。上文有急流、瀑布、熊，可推出 against all odds 是「儘管困難重重」。"
+        ],
+        "scoring": [
+          "參考答案是 against all odds，只有這一種寫法。",
+          "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，字形或拼字有錯，或漏寫 all 但意思仍完整，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-stars-47",
+      "clue": [
+        {
+          "b": 1,
+          "t": "However, users depend entirely on a working network of satellites, and the signals can be blocked by tunnels, tall buildings, or thick forest.",
+          "k": [
+            "depend"
+          ]
+        }
+      ],
+      "passageId": "MXS-stars",
+      "year": 2026,
+      "number": "47",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "A wayfinder learns from a teacher and reads natural signs, whereas a GPS user has become ___47___ on a network of satellites. The extreme ___48___ of the satellites' atomic clocks makes it possible to measure distance by timing signals.",
+      "promptEmphasis": [],
+      "answers": [
+        "dependent"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "GPS 欄 users depend entirely on a working network of satellites。空格前有 has become，後有 on，要填形容詞。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。GPS 欄 users depend entirely on a working network of satellites。空格前有 has become，後有 on，要填形容詞。",
+          "為什麼別的字不行：文章裡沒有 based、reliant 等字；depended、depending 放進 has become ___ on 文法不通，因為 has become 後面要接形容詞。"
+        ],
+        "cue": [
+          "答案是 dependent。字形變化：depend（動詞）→ dependent（形容詞）。",
+          "依據句在 GPS 欄：However, users depend entirely on a working network of satellites, and the signals can be blocked by tunnels, tall buildings, or thick forest."
+        ],
+        "scoring": [
+          "參考答案是 dependent，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 depend、depends、depending，得 1 分；寫 reliant、based 等文章裡沒有的字，或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "depend（動詞）→ dependent（形容詞）",
+            "t": "文章裡是 depend（動詞），這個空格要用 dependent（形容詞），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-stars-48",
+      "clue": [
+        {
+          "b": 1,
+          "t": "About thirty satellites circle the Earth at a height of roughly 20,200 kilometers, and each one carries atomic clocks that keep extremely precise time.",
+          "k": [
+            "precise"
+          ]
+        }
+      ],
+      "passageId": "MXS-stars",
+      "year": 2026,
+      "number": "48",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "A wayfinder learns from a teacher and reads natural signs, whereas a GPS user has become ___47___ on a network of satellites. The extreme ___48___ of the satellites' atomic clocks makes it possible to measure distance by timing signals.",
+      "promptEmphasis": [],
+      "answers": [
+        "precision"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "GPS 欄 atomic clocks that keep extremely precise time。空格前有 The extreme，後有 of，要填名詞。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。GPS 欄 atomic clocks that keep extremely precise time。空格前有 The extreme，後有 of，要填名詞。",
+          "為什麼別的字不行：文章裡的名詞（time、speed、signals、delay、height、use）放進 The extreme ___ of the satellites' atomic clocks 語意都不通。"
+        ],
+        "cue": [
+          "答案是 precision。字形變化：precise（形容詞）→ precision（名詞）。",
+          "依據句在 GPS 欄：About thirty satellites circle the Earth at a height of roughly 20,200 kilometers, and each one carries atomic clocks that keep extremely precise time."
+        ],
+        "scoring": [
+          "參考答案是 precision，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 precise、precisely、presision（拼錯），得 1 分；寫 accuracy、exactness 等文章裡沒有的字，或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "precise（形容詞）→ precision（名詞）",
+            "t": "文章裡是 precise（形容詞），這個空格要用 precision（名詞），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-stars-49",
+      "clue": [
+        {
+          "b": 0,
+          "t": "Rather than trusting a single clue, he combined several.",
+          "k": [
+            "combined several"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 1,
+          "t": "With signals from at least four satellites, the receiver combines the information to calculate its location, its height, and the time.",
+          "k": [
+            "combines"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 0,
+          "t": "When clouds covered the sky, he read the pattern of ocean swells instead.",
+          "k": [
+            "clouds covered the sky"
+          ],
+          "o": "E"
+        },
+        {
+          "b": 1,
+          "t": "However, users depend entirely on a working network of satellites, and the signals can be blocked by tunnels, tall buildings, or thick forest.",
+          "k": [
+            "blocked"
+          ],
+          "o": "E"
+        }
+      ],
+      "passageId": "MXS-stars",
+      "year": 2026,
+      "number": "49",
+      "answerType": "multi",
+      "points": 4,
+      "instruction": "多選題",
+      "prompt": "From (A) to (F) below, choose the ONES that are true for both traditional wayfinding and GPS.",
+      "promptEmphasis": [],
+      "answers": null,
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": null,
+      "options": [
+        {
+          "label": "A",
+          "text": "They need many years of training."
+        },
+        {
+          "label": "B",
+          "text": "They combine several pieces of information to work out a position."
+        },
+        {
+          "label": "C",
+          "text": "They need extremely exact timekeeping."
+        },
+        {
+          "label": "D",
+          "text": "They use birds to tell when land is near."
+        },
+        {
+          "label": "E",
+          "text": "Something in the environment can block one of the sources of information they use."
+        },
+        {
+          "label": "F",
+          "text": "They work without any special equipment."
+        }
+      ],
+      "optionCount": 6,
+      "answerKey": [
+        "B",
+        "E"
+      ],
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "題目問的是「兩欄都成立」，所以每個選項都要放回兩欄各檢查一次，只讀一欄就勾，最容易失分。",
+          "錯誤選項多半只適用其中一欄，或是文章根本沒有說。"
+        ],
+        "cue": [
+          "(B) 對：領航：Rather than trusting a single clue, he combined several；GPS：the receiver combines the information。",
+          "(E) 對：領航：雲層遮住天空，看不到星星，只好改看海浪；GPS：訊號被隧道、高樓或森林擋住。"
+        ],
+        "distractors": [
+          {
+            "h": "(A) 兩者都需要多年的訓練。",
+            "t": "錯（以偏概全）。只適用傳統領航（Such skills take many years to master）。GPS 欄說 Users need no training at all。"
+          },
+          {
+            "h": "(C) 兩者都需要極為精準的計時。",
+            "t": "錯（以偏概全）。只適用 GPS（atomic clocks）。領航時沒有使用任何儀器。"
+          },
+          {
+            "h": "(D) 兩者都靠鳥類判斷陸地是否接近。",
+            "t": "錯（以偏概全）。只適用傳統領航（seabirds showed him that an island was close）。"
+          },
+          {
+            "h": "(F) 兩者都不需要任何特殊設備就能使用。",
+            "t": "錯（以偏概全）。領航欄說不使用任何儀器，但 GPS 欄說任何人要有接收器才能使用，所以並非兩者都不需要設備。"
+          }
+        ],
+        "scoring": [
+          "這一題要選出所有符合條件的選項，所以劃記 B、E。先劃哪一個都不影響判定。",
+          "多選題怎麼計分，比照大考中心試卷首頁「作答注意事項」：每題 n 個選項，各選項獨立判定；所有選項均答對者，得該題全部之分數；答錯 k 個選項者，得該題 (n−2k)／n 之分數；得分低於零分或所有選項均未作答者，以零分計算。",
+          "這一題有 6 個選項、4 分：全對得 4 分；錯 1 個約得 2.67 分；錯 2 個約得 1.33 分；錯 3 個以上是 0 分。少劃一個和多劃一個，扣的分一樣。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-stars-50",
+      "clue": [
+        {
+          "b": 0,
+          "t": "None of this knowledge is written down; it is traditionally passed down by word of mouth, and each learner needs a teacher.",
+          "k": [
+            "by word of mouth"
+          ]
+        }
+      ],
+      "passageId": "MXS-stars",
+      "year": 2026,
+      "number": "50",
+      "answerType": "short",
+      "points": 2,
+      "instruction": "簡答題",
+      "prompt": "Which four-word phrase in the traditional wayfinding column means “through people talking to one another”?",
+      "promptEmphasis": [],
+      "answers": [
+        "by word of mouth"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "領航欄：None of this knowledge is written down; it is traditionally passed down by word of mouth, and each learner needs a teacher。上文說知識沒有寫下來、每個學習者要有老師，可推出 by word of mouth 是「口耳相傳」。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "題目給的是一個意思，要回文章裡找出表達這個意思的片語，照原文寫，不用改字形。",
+          "常見的錯誤，是只抄片語的一半，或連前後的字一起抄。"
+        ],
+        "cue": [
+          "領航欄：None of this knowledge is written down; it is traditionally passed down by word of mouth, and each learner needs a teacher。上文說知識沒有寫下來、每個學習者要有老師，可推出 by word of mouth 是「口耳相傳」。"
+        ],
+        "scoring": [
+          "參考答案是 by word of mouth，只有這一種寫法。",
+          "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，字形或拼字有錯，或漏寫 by 但意思仍完整，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-greenhill-47",
+      "clue": [
+        {
+          "b": 0,
+          "t": "Participants shape their own loaves from flour ground at a nearby mill.",
+          "k": [
+            "Participants"
+          ]
+        }
+      ],
+      "passageId": "MXS-greenhill",
+      "year": 2026,
+      "number": "47",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "At Greenhill Nature Center, visitors do more than look at the forest. By ___47___ in hands-on activities led by local people, they gain a better ___48___ of how nature and human life are connected.",
+      "promptEmphasis": [],
+      "answers": [
+        "participating",
+        "participation"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "A 活動 Participants shape their own loaves。空格前有 By，後有 in，要填動名詞（participation 名詞文法也通，一樣得 2 分）。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。A 活動 Participants shape their own loaves。空格前有 By，後有 in，要填動名詞（participation 名詞文法也通，一樣得 2 分）。",
+          "為什麼別的字不行：文章裡其他動詞改成 -ing 放進 By ___ in hands-on activities：wading in 語意不通；helping、learning 文法上可以放，但意思是「靠幫忙、靠學習」，不是這句要說的「參與動手體驗」，所以不算答案；也沒有 joining、taking part 這類字。"
+        ],
+        "cue": [
+          "答案是 participating。字形變化：participants（名詞）→ participating（動名詞）。另外 participation 也算對（文法也通順）。",
+          "依據句在 (A) Stone Oven Kitchen：Participants shape their own loaves from flour ground at a nearby mill."
+        ],
+        "scoring": [
+          "參考答案是 participating；participation 也算對（文法也通順）。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 participate、participants、participating 拼錯，得 1 分；寫 join、attending 等文章裡沒有的字，或 helping、learning（意思不符），或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "participants（名詞）→ participating（動名詞）",
+            "t": "文章裡是 participants（名詞），這個空格要用 participating（動名詞），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-greenhill-48",
+      "clue": [
+        {
+          "b": -1,
+          "t": "All of them are meant to help visitors understand how people have long lived alongside the forest, and how they now work to protect it.",
+          "k": [
+            "understand"
+          ]
+        }
+      ],
+      "passageId": "MXS-greenhill",
+      "year": 2026,
+      "number": "48",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "At Greenhill Nature Center, visitors do more than look at the forest. By ___47___ in hands-on activities led by local people, they gain a better ___48___ of how nature and human life are connected.",
+      "promptEmphasis": [],
+      "answers": [
+        "understanding"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "導言 help visitors understand how people have long lived alongside the forest。空格前有 a better，後有 of，要填名詞。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。導言 help visitors understand how people have long lived alongside the forest。空格前有 a better，後有 of，要填名詞。",
+          "為什麼別的字不行：文章裡的名詞（survey、generations、constellations）放進 a better ___ of how nature and human life are connected 都不通；沒有 knowledge、awareness 等字。"
+        ],
+        "cue": [
+          "答案是 understanding。字形變化：understand（動詞）→ understanding（名詞）。",
+          "依據句在導言：All of them are meant to help visitors understand how people have long lived alongside the forest, and how they now work to protect it."
+        ],
+        "scoring": [
+          "參考答案是 understanding，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 understand、understood（字形錯誤），或 understandng（拼錯），得 1 分；寫 knowledge、awareness 等文章裡沒有的字，或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "understand（動詞）→ understanding（名詞）",
+            "t": "文章裡是 understand（動詞），這個空格要用 understanding（名詞），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-greenhill-49",
+      "clue": [
+        {
+          "b": 1,
+          "t": "She teaches beginners to recognize forest birds by their songs alone, so the walk is mostly about listening rather than looking.",
+          "k": [
+            "songs alone"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 2,
+          "t": "They search for crabs, shrimp, and small fish, and every animal they count is recorded in a yearly survey of the stream's health.",
+          "k": [
+            "yearly survey"
+          ],
+          "o": "C"
+        },
+        {
+          "b": 3,
+          "t": "Visitors pick fresh leaves, help roast them over a charcoal fire, and then pack a small bag of their own tea to take home.",
+          "k": [
+            "own tea"
+          ],
+          "o": "D"
+        }
+      ],
+      "passageId": "MXS-greenhill",
+      "year": 2026,
+      "number": "49",
+      "answerType": "multi",
+      "points": 4,
+      "instruction": "請選出活動名稱前的英文大寫字母（如 A、B、C 等）。每個願望各找一個活動，活動不會重複。",
+      "prompt": "Hannah is visiting Greenhill. She has three wishes:\n(1) She wants to learn how to tell different animals apart by their sounds.\n(2) She wants to take home something to eat or drink that she has helped to make.\n(3) She wants to help collect information that people use to check the health of nature.\nWhich activities should she choose?",
+      "promptEmphasis": [],
+      "answers": null,
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": null,
+      "options": "blocks",
+      "optionCount": 6,
+      "answerKey": [
+        "B",
+        "C",
+        "D"
+      ],
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "三個願望各有一個條件，要把條件一項一項對回六個活動，每個願望只能選一個活動。",
+          "最容易勾錯的是 A：烤麵包是自己動手做的，很像願望 (2)，但文章說 nothing can be packed to go，不能帶回家。",
+          "對應：願望 (1) 對 B，願望 (2) 對 D，願望 (3) 對 C。"
+        ],
+        "cue": [
+          "(B) 對：Dawn Chorus：recognize forest birds by their songs alone。",
+          "(C) 對：River Trace：every animal they count is recorded in a yearly survey of the stream's health。",
+          "(D) 對：Tea Terrace：pack a small bag of their own tea to take home。Stone Oven Kitchen 的麵包要當場吃完，Forest Quiet 的茶是當場喝的。"
+        ],
+        "distractors": [
+          {
+            "h": "(A) Stone Oven Kitchen",
+            "t": "錯。烤麵包，沒有分辨聲音、自己做好帶回家、或協助調查的內容；而且 nothing can be packed to go。"
+          },
+          {
+            "h": "(E) Night Sky Walk",
+            "t": "錯。看星座、聽農人以前怎麼靠星星決定播種時間，沒有聲音、做好帶回家的東西或調查。"
+          },
+          {
+            "h": "(F) Forest Quiet",
+            "t": "錯。安靜地走、聞空氣，最後喝一杯香草茶，但不是自己做的。"
+          }
+        ],
+        "scoring": [
+          "這一題要選出所有符合條件的選項，所以劃記 B、C、D。先劃哪一個都不影響判定。",
+          "多選題怎麼計分，比照大考中心試卷首頁「作答注意事項」：每題 n 個選項，各選項獨立判定；所有選項均答對者，得該題全部之分數；答錯 k 個選項者，得該題 (n−2k)／n 之分數；得分低於零分或所有選項均未作答者，以零分計算。",
+          "這一題有 6 個選項、4 分：全對得 4 分；錯 1 個約得 2.67 分；錯 2 個約得 1.33 分；錯 3 個以上是 0 分。少劃一個和多劃一個，扣的分一樣。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-greenhill-50",
+      "clue": [
+        {
+          "b": 5,
+          "t": "Mr. Kuo leads a slow, silent walk along a trail off the beaten track, where visitors are unlikely to meet anyone else.",
+          "k": [
+            "off the beaten track"
+          ]
+        }
+      ],
+      "passageId": "MXS-greenhill",
+      "year": 2026,
+      "number": "50",
+      "answerType": "short",
+      "points": 2,
+      "instruction": "簡答題",
+      "prompt": "Which four-word phrase in the descriptions means “in a place that few people visit”?",
+      "promptEmphasis": [],
+      "answers": [
+        "off the beaten track"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "Forest Quiet：a trail off the beaten track, where visitors are unlikely to meet anyone else。後半句說很少遇到別人，可推出 off the beaten track 是「偏僻、少人去」。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "題目給的是一個意思，要回文章裡找出表達這個意思的片語，照原文寫，不用改字形。",
+          "常見的錯誤，是只抄片語的一半，或連前後的字一起抄。"
+        ],
+        "cue": [
+          "Forest Quiet：a trail off the beaten track, where visitors are unlikely to meet anyone else。後半句說很少遇到別人，可推出 off the beaten track 是「偏僻、少人去」。"
+        ],
+        "scoring": [
+          "參考答案是 off the beaten track，只有這一種寫法。",
+          "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，字形或拼字有錯，或漏寫 the 但意思仍完整，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-inventors-47",
+      "clue": [
+        {
+          "b": 0,
+          "t": "A month-long test in their school dormitory showed that it reduces water use by about one fifth.",
+          "k": [
+            "reduces"
+          ]
+        }
+      ],
+      "passageId": "MXS-inventors",
+      "year": 2026,
+      "number": "47",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "The projects at the fair solve everyday problems with simple, low-cost ideas. In a month-long test, one ___47___ the amount of water used in a dormitory by about one fifth, and another gives older people who may lose their balance better ___48___ from serious falls.",
+      "promptEmphasis": [],
+      "answers": [
+        "reduced"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "Drip Alert：it reduces water use by about one fifth。空格前是 In a month-long test, one，後有 the amount of water used，測試已經做完，要用過去式。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。Drip Alert：it reduces water use by about one fifth。空格前是 In a month-long test, one，後有 the amount of water used，測試已經做完，要用過去式。",
+          "為什麼別的字不行：文章裡沒有 cut、saved 這類字，也沒有 save 的任何變化。"
+        ],
+        "cue": [
+          "答案是 reduced。字形變化：reduces（現在式）→ reduced（過去式）。",
+          "依據句在 (A) Drip Alert：A month-long test in their school dormitory showed that it reduces water use by about one fifth."
+        ],
+        "scoring": [
+          "參考答案是 reduced，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 reduce、reduces、reducing，得 1 分；寫 cut、lowered 等文章裡沒有的字，或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "reduces（現在式）→ reduced（過去式）",
+            "t": "文章裡是 reduces（現在式），這個空格要用 reduced（過去式），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-inventors-48",
+      "clue": [
+        {
+          "b": 1,
+          "t": "The insert helps protect users by getting help quickly, but only if the phone's Bluetooth is turned on and the phone stays within ten meters.",
+          "k": [
+            "protect"
+          ]
+        }
+      ],
+      "passageId": "MXS-inventors",
+      "year": 2026,
+      "number": "48",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "The projects at the fair solve everyday problems with simple, low-cost ideas. In a month-long test, one ___47___ the amount of water used in a dormitory by about one fifth, and another gives older people who may lose their balance better ___48___ from serious falls.",
+      "promptEmphasis": [],
+      "answers": [
+        "protection"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "Safe Step：The insert helps protect users by getting help quickly。空格前有 better，後有 from serious falls，要填名詞（protect 變 protection）。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。Safe Step：The insert helps protect users by getting help quickly。空格前有 better，後有 from serious falls，要填名詞（protect 變 protection）。",
+          "為什麼別的字不行：文章裡的名詞（message、equipment、device、insert、privacy）放進 better ___ from serious falls 都不通；沒有 support、warning 等字；help（getting help）放進 better ___ from serious falls 語意不通。"
+        ],
+        "cue": [
+          "答案是 protection。字形變化：protect（動詞）→ protection（名詞）。",
+          "依據句在 (B) Safe Step：The insert helps protect users by getting help quickly, but only if the phone's Bluetooth is turned on and the phone stays within ten meters."
+        ],
+        "scoring": [
+          "參考答案是 protection，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 protect、protects、protecting，得 1 分；寫 support、safety 等文章裡沒有的字，或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "protect（動詞）→ protection（名詞）",
+            "t": "文章裡是 protect（動詞），這個空格要用 protection（名詞），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-inventors-49",
+      "clue": [
+        {
+          "b": 0,
+          "t": "It glows green while water use is moderate and turns red when it becomes excessive.",
+          "k": [
+            "turns red"
+          ],
+          "o": "A"
+        },
+        {
+          "b": 4,
+          "t": "Placed on a library table, this small device changes color as the noise level rises, turning red when the room becomes too loud.",
+          "k": [
+            "turning red"
+          ],
+          "o": "A"
+        },
+        {
+          "b": 1,
+          "t": "The insert helps protect users by getting help quickly, but only if the phone's Bluetooth is turned on and the phone stays within ten meters.",
+          "k": [
+            "Bluetooth"
+          ],
+          "o": "D"
+        },
+        {
+          "b": 5,
+          "t": "This free phone app helps blind passengers by announcing through their earphones which bus is arriving.",
+          "k": [
+            "phone app"
+          ],
+          "o": "D"
+        },
+        {
+          "b": 1,
+          "t": "Eleventh-grader Mia designed a shoe insert that detects when an older person who has trouble with balance starts to fall and sends a message to a family member through the wearer's phone.",
+          "k": [
+            "trouble with balance"
+          ],
+          "o": "F"
+        },
+        {
+          "b": 5,
+          "t": "This free phone app helps blind passengers by announcing through their earphones which bus is arriving.",
+          "k": [
+            "blind passengers"
+          ],
+          "o": "F"
+        }
+      ],
+      "passageId": "MXS-inventors",
+      "year": 2026,
+      "number": "49",
+      "answerType": "multi",
+      "points": 4,
+      "instruction": "多選題",
+      "prompt": "Which of the following statements are true according to the descriptions? Select ALL the correct ones.",
+      "promptEmphasis": [],
+      "answers": null,
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": null,
+      "options": [
+        {
+          "label": "A",
+          "text": "Drip Alert and Hush Light both use changing colors to tell users when a level is too high."
+        },
+        {
+          "label": "B",
+          "text": "Pocket Sun can be used in any indoor space."
+        },
+        {
+          "label": "C",
+          "text": "Hush Light records the noise so that librarians can check it later."
+        },
+        {
+          "label": "D",
+          "text": "Two of the projects need a phone in order to work."
+        },
+        {
+          "label": "E",
+          "text": "Safe Step and Pocket Sun were both tested by relatives of their inventors."
+        },
+        {
+          "label": "F",
+          "text": "Two of the projects are designed to help people who have a physical difficulty."
+        }
+      ],
+      "optionCount": 6,
+      "answerKey": [
+        "A",
+        "D",
+        "F"
+      ],
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "每個選項都要回到它提到的那幾張卡片逐一核對，只讀一張就勾，最容易失分。",
+          "錯誤選項多半只符合其中一張卡片，或是文章根本沒有說。"
+        ],
+        "cue": [
+          "(A) 對：Drip Alert：turns red when it becomes excessive；Hush Light：turning red when the room becomes too loud。",
+          "(D) 對：Safe Step 要手機藍牙開著；Bus Buddy 是手機應用程式。Pocket Sun 充的是行動電源，不需要手機。",
+          "(F) 對：Safe Step 為平衡不好的老人設計；Bus Buddy 為視障乘客設計。"
+        ],
+        "distractors": [
+          {
+            "h": "(B) Pocket Sun 在任何室內空間都能用。",
+            "t": "錯（與原文相反）。Pocket Sun 寫的是 It does not work indoors，不能在室內用。"
+          },
+          {
+            "h": "(C) Hush Light 會錄下噪音，讓圖書館員之後能查看。",
+            "t": "錯（無中生有）。Hush Light does not record any sound。"
+          },
+          {
+            "h": "(E) Safe Step 和 Pocket Sun 都由發明人的親人試用過。",
+            "t": "錯（無中生有）。Safe Step 找奶奶的社團試用；Pocket Sun 沒提到有人試用。"
+          }
+        ],
+        "scoring": [
+          "這一題要選出所有符合條件的選項，所以劃記 A、D、F。先劃哪一個都不影響判定。",
+          "多選題怎麼計分，比照大考中心試卷首頁「作答注意事項」：每題 n 個選項，各選項獨立判定；所有選項均答對者，得該題全部之分數；答錯 k 個選項者，得該題 (n−2k)／n 之分數；得分低於零分或所有選項均未作答者，以零分計算。",
+          "這一題有 6 個選項、4 分：全對得 4 分；錯 1 個約得 2.67 分；錯 2 個約得 1.33 分；錯 3 個以上是 0 分。少劃一個和多劃一個，扣的分一樣。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-inventors-50",
+      "clue": [
+        {
+          "b": 0,
+          "t": "“What one family does may look like a drop in the bucket,” Amy says, “but thousands of homes add up.”",
+          "k": [
+            "a drop in the bucket"
+          ]
+        }
+      ],
+      "passageId": "MXS-inventors",
+      "year": 2026,
+      "number": "50",
+      "answerType": "short",
+      "points": 2,
+      "instruction": "簡答題",
+      "prompt": "Which five-word phrase in the descriptions means “a very small amount compared with what is needed”?",
+      "promptEmphasis": [],
+      "answers": [
+        "a drop in the bucket"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "Drip Alert：“What one family does may look like a drop in the bucket, but thousands of homes add up.” 接著用 but 轉折，說成千上萬個家庭加起來很多，可推出 a drop in the bucket 是「很少的量」。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "題目給的是一個意思，要回文章裡找出表達這個意思的片語，照原文寫，不用改字形。",
+          "常見的錯誤，是只抄片語的一半，或連前後的字一起抄。"
+        ],
+        "cue": [
+          "Drip Alert：“What one family does may look like a drop in the bucket, but thousands of homes add up.” 接著用 but 轉折，說成千上萬個家庭加起來很多，可推出 a drop in the bucket 是「很少的量」。"
+        ],
+        "scoring": [
+          "參考答案是 a drop in the bucket，只有這一種寫法。",
+          "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，字形或拼字有錯，或漏寫 a 但意思仍完整，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-trail-47",
+      "clue": [
+        {
+          "b": 1,
+          "t": "As an ecologist, I walk this trail every month, and the crowds are damaging it.",
+          "k": [
+            "damaging"
+          ]
+        }
+      ],
+      "passageId": "MXS-trail",
+      "year": 2026,
+      "number": "47",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從貼文中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "Supporters of a fee say it would limit the ___47___ that the crowds do to the trail, while its ___48___ worry that it would hurt local businesses and visitors with little money.",
+      "promptEmphasis": [],
+      "answers": [
+        "damage"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "Dr. Cheng：the crowds are damaging it。空格前有 the，後面有 that the crowds do to the trail，要填名詞。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。Dr. Cheng：the crowds are damaging it。空格前有 the，後面有 that the crowds do to the trail，要填名詞。",
+          "為什麼別的字不行：文章裡的其他字（washes、turned）放進 limit the ___ that the crowds do to the trail 語意不通；文章裡只有 damaging，沒有名詞 damage，也沒有 erosion。"
+        ],
+        "cue": [
+          "答案是 damage。字形變化：damaging（現在分詞）→ damage（名詞）。",
+          "依據句在貼文 Dr. Cheng：As an ecologist, I walk this trail every month, and the crowds are damaging it."
+        ],
+        "scoring": [
+          "參考答案是 damage，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 damaging、damaged、damages，得 1 分；寫 erosion 等文章裡沒有的字，或 washes 等文意不符的字，或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "damaging（現在分詞）→ damage（名詞）",
+            "t": "文章裡是 damaging（現在分詞），這個空格要用 damage（名詞），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-trail-48",
+      "clue": [
+        {
+          "b": 0,
+          "t": "Tourism is the lifeblood of this town, so I strongly oppose a fee.",
+          "k": [
+            "oppose"
+          ]
+        }
+      ],
+      "passageId": "MXS-trail",
+      "year": 2026,
+      "number": "48",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從貼文中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "Supporters of a fee say it would limit the ___47___ that the crowds do to the trail, while its ___48___ worry that it would hurt local businesses and visitors with little money.",
+      "promptEmphasis": [],
+      "answers": [
+        "opponents",
+        "opposers"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "Ray：I strongly oppose a fee。空格後 worry 是複數動詞、前面是 supporters，要填複數名詞 opponents。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。Ray：I strongly oppose a fee。空格後 worry 是複數動詞、前面是 supporters，要填複數名詞 opponents。",
+          "為什麼別的字不行：文章裡的複數名詞 locals（在地人 Mei 是有條件支持者，不能代表反對的一方）、hikers、students、visitors，以及 Tom 貼文裡的 observers，放進 ___ worry that it would hurt local businesses 都與文意不符（提出這個擔心的是反對者）。"
+        ],
+        "cue": [
+          "答案是 opponents。字形變化：oppose（動詞）→ opponents（名詞）。另外 opposers 也算對（文法也通順）。",
+          "依據句在貼文 Ray：Tourism is the lifeblood of this town, so I strongly oppose a fee."
+        ],
+        "scoring": [
+          "參考答案是 opponents；opposers 也算對（文法也通順）。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 opponent（少了複數）、opponants（拼錯），或 opposed、opposing、opposition（字形或詞性錯誤），得 1 分；寫 critics、protesters 等文章裡沒有的字，或 hikers、locals 等文意不符的字，或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "oppose（動詞）→ opponents（名詞）",
+            "t": "文章裡是 oppose（動詞），這個空格要用 opponents（名詞），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-trail-49",
+      "clue": [
+        {
+          "b": 1,
+          "t": "A fee protects what people come to see.",
+          "k": [
+            "A fee protects"
+          ],
+          "o": "A"
+        },
+        {
+          "b": 3,
+          "t": "I would support a fee if locals could use the trail for free and the money were spent only on repairing the path and building more parking spaces.",
+          "k": [
+            "would support a fee"
+          ],
+          "o": "A"
+        },
+        {
+          "b": 2,
+          "t": "If the council insists on a fee, please make the trail free for students.",
+          "k": [
+            "free for students"
+          ],
+          "o": "C"
+        },
+        {
+          "b": 3,
+          "t": "I would support a fee if locals could use the trail for free and the money were spent only on repairing the path and building more parking spaces.",
+          "k": [
+            "locals could use the trail for free"
+          ],
+          "o": "C"
+        },
+        {
+          "b": 4,
+          "t": "If the crowds are still too large, we can talk about a fee then.",
+          "k": [
+            "we can talk about a fee then"
+          ],
+          "o": "E"
+        },
+        {
+          "b": 5,
+          "t": "Still, I agree with Tom that the town should not make a permanent decision straight away.",
+          "k": [
+            "permanent decision"
+          ],
+          "o": "E"
+        }
+      ],
+      "passageId": "MXS-trail",
+      "year": 2026,
+      "number": "49",
+      "answerType": "multi",
+      "points": 4,
+      "instruction": "多選題",
+      "prompt": "Which of the following statements are true according to the forum? Select ALL the correct ones.",
+      "promptEmphasis": [],
+      "answers": null,
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": null,
+      "options": [
+        {
+          "label": "A",
+          "text": "Both Dr. Cheng and Mei would support charging visitors."
+        },
+        {
+          "label": "B",
+          "text": "Ray and Jun are against a fee for the same reason."
+        },
+        {
+          "label": "C",
+          "text": "Both Jun and Mei want some people to be able to use the trail for free."
+        },
+        {
+          "label": "D",
+          "text": "Both Dr. Cheng and Tom use Venice's experience to support a fee."
+        },
+        {
+          "label": "E",
+          "text": "Both Tom and Lia think the town should not rush into a permanent decision."
+        },
+        {
+          "label": "F",
+          "text": "Both Mei and Lia live at the foot of the mountain."
+        }
+      ],
+      "optionCount": 6,
+      "answerKey": [
+        "A",
+        "C",
+        "E"
+      ],
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "這一題不是找關鍵字，是比較每個人的立場，要把兩個人的話放在一起讀。",
+          "最容易勾錯的是「兩個人都提到同一件事，就以為立場相同」，例如引用同一個案例，結論卻可能相反。"
+        ],
+        "cue": [
+          "(A) 對：Dr. Cheng：A fee protects what people come to see；Mei：I would support a fee if locals could use the trail for free。",
+          "(C) 對：Jun：please make the trail free for students；Mei：if locals could use the trail for free。",
+          "(E) 對：Tom：先試預約制，之後再談收費；Lia：the town should not make a permanent decision straight away。"
+        ],
+        "distractors": [
+          {
+            "h": "(B) Ray 和 Jun 反對收費的理由相同。",
+            "t": "錯（張冠李戴）。Ray 擔心生意；Jun 擔心學生和年輕家庭負擔不起，理由不同。"
+          },
+          {
+            "h": "(D) Dr. Cheng 和 Tom 都用威尼斯的經驗來支持收費。",
+            "t": "錯（張冠李戴）。Dr. Cheng 用威尼斯的試辦支持收費；Tom 用同一個試辦，說有些觀察者認為人潮沒有變少，質疑收費。"
+          },
+          {
+            "h": "(F) Mei 和 Lia 都住在山腳下。",
+            "t": "錯（張冠李戴）。Mei 住在山腳下；Lia 說自己是從別的城市來的。"
+          }
+        ],
+        "scoring": [
+          "這一題要選出所有符合條件的選項，所以劃記 A、C、E。先劃哪一個都不影響判定。",
+          "多選題怎麼計分，比照大考中心試卷首頁「作答注意事項」：每題 n 個選項，各選項獨立判定；所有選項均答對者，得該題全部之分數；答錯 k 個選項者，得該題 (n−2k)／n 之分數；得分低於零分或所有選項均未作答者，以零分計算。",
+          "這一題有 6 個選項、4 分：全對得 4 分；錯 1 個約得 2.67 分；錯 2 個約得 1.33 分；錯 3 個以上是 0 分。少劃一個和多劃一個，扣的分一樣。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-trail-50",
+      "clue": [
+        {
+          "b": 2,
+          "t": "A fee would price out students and young families, who need contact with nature most.",
+          "k": [
+            "price out"
+          ]
+        }
+      ],
+      "passageId": "MXS-trail",
+      "year": 2026,
+      "number": "50",
+      "answerType": "short",
+      "points": 2,
+      "instruction": "簡答題",
+      "prompt": "Which two-word phrase does Jun use to say that a fee would make the trail too expensive for some people?",
+      "promptEmphasis": [],
+      "answers": [
+        "price out"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "Jun：A fee would price out students and young families。上文說每週付錢會累積，下文說最需要親近大自然的人，可推出 price out 是「讓人付不起」。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "題目指定了說話的人和意思，要到那個人的貼文裡找出這個片語，照原文寫，不用改字形。",
+          "常見的錯誤，是只抄片語的一半，或連前後的字一起抄。"
+        ],
+        "cue": [
+          "Jun：A fee would price out students and young families。上文說每週付錢會累積，下文說最需要親近大自然的人，可推出 price out 是「讓人付不起」。"
+        ],
+        "scoring": [
+          "參考答案是 price out，只有這一種寫法。",
+          "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，字形或拼字有錯，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-crossing-47",
+      "clue": [
+        {
+          "b": 0,
+          "t": "Animals that are isolated in a small area end up breeding with their relatives, and each generation is less healthy than the last.",
+          "k": [
+            "isolated"
+          ]
+        }
+      ],
+      "passageId": "MXS-crossing",
+      "year": 2026,
+      "number": "47",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從貼文中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "Supporters say wildlife bridges can help reduce the ___47___ of animal populations that are cut off by highways, while critics say that building them is too ___48___.",
+      "promptEmphasis": [],
+      "answers": [
+        "isolation"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "Beth：Animals that are isolated in a small area。空格前有 the，後有 of animal populations，要填名詞。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。Beth：Animals that are isolated in a small area。空格前有 the，後有 of animal populations，要填名詞。",
+          "為什麼別的字不行：文章裡的 breeding 放進 help reduce the ___ of animal populations 文法可行，但「減少繁殖」與文意相反；health 放進去會變成「減少健康」，與文意相反。"
+        ],
+        "cue": [
+          "答案是 isolation。字形變化：isolated（形容詞）→ isolation（名詞）。",
+          "依據句在貼文 Beth：Animals that are isolated in a small area end up breeding with their relatives, and each generation is less healthy than the last."
+        ],
+        "scoring": [
+          "參考答案是 isolation，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 isolated、isolate、isolating，得 1 分；寫 breeding、health 等文意不符的字，或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "isolated（形容詞）→ isolation（名詞）",
+            "t": "文章裡是 isolated（形容詞），這個空格要用 isolation（名詞），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-crossing-48",
+      "clue": [
+        {
+          "b": 2,
+          "t": "Animals matter, but the expense of this bridge is far too high.",
+          "k": [
+            "expense"
+          ]
+        }
+      ],
+      "passageId": "MXS-crossing",
+      "year": 2026,
+      "number": "48",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從貼文中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "Supporters say wildlife bridges can help reduce the ___47___ of animal populations that are cut off by highways, while critics say that building them is too ___48___.",
+      "promptEmphasis": [],
+      "answers": [
+        "expensive"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "Ms. Dunn：the expense of this bridge is far too high。空格前有 too，後面沒有名詞，要填形容詞。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。Ms. Dunn：the expense of this bridge is far too high。空格前有 too，後面沒有名詞，要填形容詞。",
+          "為什麼別的字不行：文章裡沒有 costly、pricey 等形容詞（文章裡的 budgeted、bill 都不是形容詞）；huge、high 放進 building them is too ___ 語意不通。"
+        ],
+        "cue": [
+          "答案是 expensive。字形變化：expense（名詞）→ expensive（形容詞）。",
+          "依據句在貼文 Ms. Dunn：Animals matter, but the expense of this bridge is far too high."
+        ],
+        "scoring": [
+          "參考答案是 expensive，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 expense、expensiv（拼錯）、expensively，得 1 分；寫 costly、pricey 等文章裡沒有的字，或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "expense（名詞）→ expensive（形容詞）",
+            "t": "文章裡是 expense（名詞），這個空格要用 expensive（形容詞），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-crossing-49",
+      "clue": [
+        {
+          "b": 0,
+          "t": "Animals that are isolated in a small area end up breeding with their relatives, and each generation is less healthy than the last.",
+          "k": [
+            "isolated"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 1,
+          "t": "A bridge keeps animals off the road, and that protects drivers too.",
+          "k": [
+            "protects drivers"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 3,
+          "t": "We should measure how many animals actually use each type of structure, and then choose.",
+          "k": [
+            "measure how many animals"
+          ],
+          "o": "D"
+        },
+        {
+          "b": 4,
+          "t": "Let's wait for a few years of data before we promise more bridges.",
+          "k": [
+            "a few years of data"
+          ],
+          "o": "D"
+        },
+        {
+          "b": 1,
+          "t": "I drive a highway like that every day, and I hit a deer two years ago.",
+          "k": [
+            "I drive a highway"
+          ],
+          "o": "F"
+        },
+        {
+          "b": 3,
+          "t": "I design roads for a living, and I like the idea.",
+          "k": [
+            "design roads"
+          ],
+          "o": "F"
+        }
+      ],
+      "passageId": "MXS-crossing",
+      "year": 2026,
+      "number": "49",
+      "answerType": "multi",
+      "points": 4,
+      "instruction": "多選題",
+      "prompt": "Which of the following statements are true according to the forum? Select ALL the correct ones.",
+      "promptEmphasis": [],
+      "answers": null,
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": null,
+      "options": [
+        {
+          "label": "A",
+          "text": "Both Ms. Dunn and Dr. Kim think the state should not build any more crossings."
+        },
+        {
+          "label": "B",
+          "text": "Both Beth and Mr. Garcia support building crossings, but for different reasons."
+        },
+        {
+          "label": "C",
+          "text": "Both Leo and Ms. Dunn want the state to stop building wildlife bridges for good."
+        },
+        {
+          "label": "D",
+          "text": "Both Leo and Dr. Kim want evidence about how well crossings work before more money is spent."
+        },
+        {
+          "label": "E",
+          "text": "Both Ms. Ortiz and Ms. Dunn say that most of the money came from taxes."
+        },
+        {
+          "label": "F",
+          "text": "Both Mr. Garcia and Dr. Kim mention their own connection with roads."
+        }
+      ],
+      "optionCount": 6,
+      "answerKey": [
+        "B",
+        "D",
+        "F"
+      ],
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "這一題不是找關鍵字，是比較每個人的立場，要把兩個人的話放在一起讀。",
+          "最容易勾錯的是「兩個人都提到同一件事，就以為立場相同」，例如引用同一個案例，結論卻可能相反。"
+        ],
+        "cue": [
+          "(B) 對：Beth 的理由是避免近親繁殖；Mr. Garcia 的理由是保護駕駛。",
+          "(D) 對：Dr. Kim：measure how many animals actually use each type；Leo：wait for a few years of data。",
+          "(F) 對：Mr. Garcia 每天開車、撞過鹿；Dr. Kim 以設計道路為業。"
+        ],
+        "distractors": [
+          {
+            "h": "(A) Ms. Dunn 和 Dr. Kim 都認為州政府不該再蓋任何通道。",
+            "t": "錯（張冠李戴）。Dr. Kim 喜歡這個點子，只是想先比較設計。"
+          },
+          {
+            "h": "(C) Leo 和 Ms. Dunn 都希望州政府從此不再蓋動物天橋。",
+            "t": "錯（無中生有）。Leo 說的是先等幾年的資料，Ms. Dunn 說的是先把錢花在自己的道路和學校上；兩人都沒有說 for good（永遠、從此）不再蓋。"
+          },
+          {
+            "h": "(E) Ms. Ortiz 和 Ms. Dunn 都說大部分經費來自稅金。",
+            "t": "錯（張冠李戴）。Ms. Ortiz 說不只來自稅金；Ms. Dunn 沒有談經費來源。"
+          }
+        ],
+        "scoring": [
+          "這一題要選出所有符合條件的選項，所以劃記 B、D、F。先劃哪一個都不影響判定。",
+          "多選題怎麼計分，比照大考中心試卷首頁「作答注意事項」：每題 n 個選項，各選項獨立判定；所有選項均答對者，得該題全部之分數；答錯 k 個選項者，得該題 (n−2k)／n 之分數；得分低於零分或所有選項均未作答者，以零分計算。",
+          "這一題有 6 個選項、4 分：全對得 4 分；錯 1 個約得 2.67 分；錯 2 個約得 1.33 分；錯 3 個以上是 0 分。少劃一個和多劃一個，扣的分一樣。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-crossing-50",
+      "clue": [
+        {
+          "b": 4,
+          "t": "I'm a biology student, and I love the idea, but the jury is still out.",
+          "k": [
+            "the jury is still out"
+          ]
+        }
+      ],
+      "passageId": "MXS-crossing",
+      "year": 2026,
+      "number": "50",
+      "answerType": "short",
+      "points": 2,
+      "instruction": "簡答題",
+      "prompt": "Which five-word phrase does Leo use to say that no one can be sure yet?",
+      "promptEmphasis": [],
+      "answers": [
+        "the jury is still out"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "Leo：I love the idea, but the jury is still out. So far the cameras have shown only a coyote。後面接著問問題、說要等資料，可推出 the jury is still out 是「還不能確定」。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "題目指定了說話的人和意思，要到那個人的貼文裡找出這個片語，照原文寫，不用改字形。",
+          "常見的錯誤，是只抄片語的一半，或連前後的字一起抄。"
+        ],
+        "cue": [
+          "Leo：I love the idea, but the jury is still out. So far the cameras have shown only a coyote。後面接著問問題、說要等資料，可推出 the jury is still out 是「還不能確定」。"
+        ],
+        "scoring": [
+          "參考答案是 the jury is still out，只有這一種寫法。",
+          "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，字形或拼字有錯，或漏寫 the 但意思仍完整，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+        ]
+      }
     }
   ]
 }

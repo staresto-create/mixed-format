@@ -1344,6 +1344,749 @@
      "text": "Maybe we can meet halfway?"
     }
    ]
+  },
+  "MXS-turtle-47": {
+   "ability": "摘要全文文意（關鍵字詞）；名詞變副詞",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "導言",
+     "text": "Few animals find their way back to the place where they were born with such great accuracy as the loggerhead sea turtle and the Pacific salmon."
+    }
+   ],
+   "note": "導言 with such great accuracy。空格前有 very，句子是 find ... very ___，要填副詞。"
+  },
+  "MXS-turtle-48": {
+   "ability": "摘要全文文意（關鍵字詞）；形容詞變名詞",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "導言",
+     "text": "Scientists have discovered, however, that the two rely on very different clues to make the journey."
+    }
+   ],
+   "note": "導言 two rely on very different clues。空格前有 The main，後面有 between the two，要填名詞。"
+  },
+  "MXS-turtle-49": {
+   "ability": "整合比較",
+   "official": false,
+   "self": true,
+   "opts": [
+    {
+     "label": "A",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "海龜欄",
+       "text": "For years it drifts and feeds across an entire ocean, thousands of kilometers from where it began."
+      },
+      {
+       "loc": "鮭魚欄",
+       "text": "A Pacific salmon begins life in a freshwater stream, but it soon swims downstream to the sea, where it feeds and grows for one to several years."
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "海龜欄",
+       "text": "As a hatchling, the turtle seems to memorize the signature of its home beach, and as an adult it follows the magnetic clues back to that area."
+      },
+      {
+       "loc": "鮭魚欄",
+       "text": "Before leaving its stream, a young salmon learns the odor of its home water, which is unlike that of any other stream because of the chemicals it carries."
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "鮭魚欄",
+       "text": "Salmon depend on smell for the final stage of the journey home."
+      },
+      {
+       "loc": "海龜欄",
+       "text": "Researchers believe the answer is magnetism."
+      }
+     ],
+     "tag": "錯（以偏概全）"
+    },
+    {
+     "label": "D",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "鮭魚欄",
+       "text": "There they dig nests in the gravel, lay their eggs, and then die within a few weeks."
+      },
+      {
+       "loc": "海龜欄",
+       "text": "She may return to nest again in later years."
+      }
+     ],
+     "tag": "錯（以偏概全）"
+    },
+    {
+     "label": "E",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "海龜欄",
+       "text": "Once there, a female climbs ashore at night, digs a hole in the sand, and lays her eggs."
+      },
+      {
+       "loc": "鮭魚欄",
+       "text": "There they dig nests in the gravel, lay their eggs, and then die within a few weeks."
+      }
+     ]
+    },
+    {
+     "label": "F",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "海龜欄",
+       "text": "She may return to nest again in later years."
+      },
+      {
+       "loc": "鮭魚欄",
+       "text": "There they dig nests in the gravel, lay their eggs, and then die within a few weeks."
+      }
+     ],
+     "tag": "錯（以偏概全）"
+    }
+   ]
+  },
+  "MXS-turtle-50": {
+   "ability": "推敲片語詞義",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "鮭魚欄",
+     "text": "Those that make it past rapids, waterfalls, and hungry bears reach their birthplace against all odds."
+    }
+   ]
+  },
+  "MXS-stars-47": {
+   "ability": "摘要全文文意（關鍵字詞）；動詞變形容詞",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "GPS 欄",
+     "text": "However, users depend entirely on a working network of satellites, and the signals can be blocked by tunnels, tall buildings, or thick forest."
+    }
+   ],
+   "note": "GPS 欄 users depend entirely on a working network of satellites。空格前有 has become，後有 on，要填形容詞。"
+  },
+  "MXS-stars-48": {
+   "ability": "摘要全文文意（關鍵字詞）；形容詞變名詞",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "GPS 欄",
+     "text": "About thirty satellites circle the Earth at a height of roughly 20,200 kilometers, and each one carries atomic clocks that keep extremely precise time."
+    }
+   ],
+   "note": "GPS 欄 atomic clocks that keep extremely precise time。空格前有 The extreme，後有 of，要填名詞。"
+  },
+  "MXS-stars-49": {
+   "ability": "整合比較",
+   "official": false,
+   "self": true,
+   "opts": [
+    {
+     "label": "A",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "傳統領航欄",
+       "text": "Such skills take many years to master."
+      },
+      {
+       "loc": "GPS 欄",
+       "text": "Users need no training at all, and anyone with a receiver can use the signals for free."
+      }
+     ],
+     "tag": "錯（以偏概全）"
+    },
+    {
+     "label": "B",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "傳統領航欄",
+       "text": "Rather than trusting a single clue, he combined several."
+      },
+      {
+       "loc": "GPS 欄",
+       "text": "With signals from at least four satellites, the receiver combines the information to calculate its location, its height, and the time."
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "GPS 欄",
+       "text": "About thirty satellites circle the Earth at a height of roughly 20,200 kilometers, and each one carries atomic clocks that keep extremely precise time."
+      },
+      {
+       "loc": "傳統領航欄",
+       "text": "In 1976, a double-hulled canoe named Hōkūle‘a sailed from Hawaii to Tahiti, a distance of more than 4,000 kilometers, without using a compass, chart, or any other instrument."
+      }
+     ],
+     "tag": "錯（以偏概全）"
+    },
+    {
+     "label": "D",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "傳統領航欄",
+       "text": "As the canoe neared land, seabirds showed him that an island was close."
+      },
+      {
+       "loc": "GPS 欄",
+       "text": "The receiver measures how long each signal took to arrive."
+      }
+     ],
+     "tag": "錯（以偏概全）"
+    },
+    {
+     "label": "E",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "傳統領航欄",
+       "text": "When clouds covered the sky, he read the pattern of ocean swells instead."
+      },
+      {
+       "loc": "GPS 欄",
+       "text": "However, users depend entirely on a working network of satellites, and the signals can be blocked by tunnels, tall buildings, or thick forest."
+      }
+     ]
+    },
+    {
+     "label": "F",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "傳統領航欄",
+       "text": "In 1976, a double-hulled canoe named Hōkūle‘a sailed from Hawaii to Tahiti, a distance of more than 4,000 kilometers, without using a compass, chart, or any other instrument."
+      },
+      {
+       "loc": "GPS 欄",
+       "text": "Users need no training at all, and anyone with a receiver can use the signals for free."
+      }
+     ],
+     "tag": "錯（以偏概全）"
+    }
+   ]
+  },
+  "MXS-stars-50": {
+   "ability": "推敲片語詞義",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "傳統領航欄",
+     "text": "None of this knowledge is written down; it is traditionally passed down by word of mouth, and each learner needs a teacher."
+    }
+   ]
+  },
+  "MXS-greenhill-47": {
+   "ability": "摘要全文文意（關鍵字詞）；名詞變動名詞",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "(A) Stone Oven Kitchen",
+     "text": "Participants shape their own loaves from flour ground at a nearby mill."
+    }
+   ],
+   "note": "A 活動 Participants shape their own loaves。空格前有 By，後有 in，要填動名詞（participation 名詞文法也通，一樣得 2 分）。"
+  },
+  "MXS-greenhill-48": {
+   "ability": "摘要全文文意（關鍵字詞）；動詞變名詞",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "導言",
+     "text": "All of them are meant to help visitors understand how people have long lived alongside the forest, and how they now work to protect it."
+    }
+   ],
+   "note": "導言 help visitors understand how people have long lived alongside the forest。空格前有 a better，後有 of，要填名詞。"
+  },
+  "MXS-greenhill-49": {
+   "ability": "整合分類（比照 115 學測卡片介紹題）",
+   "official": false,
+   "self": true,
+   "opts": [
+    {
+     "label": "A",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "(A) Stone Oven Kitchen",
+       "text": "Everyone eats the warm bread together before leaving, as nothing can be packed to go."
+      }
+     ],
+     "tag": "錯"
+    },
+    {
+     "label": "B",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "(B) Dawn Chorus",
+       "text": "She teaches beginners to recognize forest birds by their songs alone, so the walk is mostly about listening rather than looking."
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "(C) River Trace",
+       "text": "They search for crabs, shrimp, and small fish, and every animal they count is recorded in a yearly survey of the stream's health."
+      }
+     ]
+    },
+    {
+     "label": "D",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "(D) Tea Terrace",
+       "text": "Visitors pick fresh leaves, help roast them over a charcoal fire, and then pack a small bag of their own tea to take home."
+      }
+     ]
+    },
+    {
+     "label": "E",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "(E) Night Sky Walk",
+       "text": "Visitors learn to find the main constellations and hear how farmers once used stars to decide when to plant."
+      }
+     ],
+     "tag": "錯"
+    },
+    {
+     "label": "F",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "(F) Forest Quiet",
+       "text": "The walk ends with a cup of herbal tea."
+      }
+     ],
+     "tag": "錯"
+    }
+   ]
+  },
+  "MXS-greenhill-50": {
+   "ability": "推敲片語詞義",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "(F) Forest Quiet",
+     "text": "Mr. Kuo leads a slow, silent walk along a trail off the beaten track, where visitors are unlikely to meet anyone else."
+    }
+   ]
+  },
+  "MXS-inventors-47": {
+   "ability": "摘要全文文意（關鍵字詞）；現在式變過去式",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "(A) Drip Alert",
+     "text": "A month-long test in their school dormitory showed that it reduces water use by about one fifth."
+    }
+   ],
+   "note": "Drip Alert：it reduces water use by about one fifth。空格前是 In a month-long test, one，後有 the amount of water used，測試已經做完，要用過去式。"
+  },
+  "MXS-inventors-48": {
+   "ability": "摘要全文文意（關鍵字詞）；動詞變名詞",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "(B) Safe Step",
+     "text": "The insert helps protect users by getting help quickly, but only if the phone's Bluetooth is turned on and the phone stays within ten meters."
+    }
+   ],
+   "note": "Safe Step：The insert helps protect users by getting help quickly。空格前有 better，後有 from serious falls，要填名詞（protect 變 protection）。"
+  },
+  "MXS-inventors-49": {
+   "ability": "整合分類",
+   "official": false,
+   "self": true,
+   "opts": [
+    {
+     "label": "A",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "(A) Drip Alert",
+       "text": "It glows green while water use is moderate and turns red when it becomes excessive."
+      },
+      {
+       "loc": "(E) Hush Light",
+       "text": "Placed on a library table, this small device changes color as the noise level rises, turning red when the room becomes too loud."
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "(C) Pocket Sun",
+       "text": "It does not work indoors, and it is not meant to charge laptops."
+      }
+     ],
+     "tag": "錯（與原文相反）"
+    },
+    {
+     "label": "C",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "(E) Hush Light",
+       "text": "The device measures volume only and does not record any sound, so readers' privacy is not affected."
+      }
+     ],
+     "tag": "錯（無中生有）"
+    },
+    {
+     "label": "D",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "(B) Safe Step",
+       "text": "The insert helps protect users by getting help quickly, but only if the phone's Bluetooth is turned on and the phone stays within ten meters."
+      },
+      {
+       "loc": "(F) Bus Buddy",
+       "text": "This free phone app helps blind passengers by announcing through their earphones which bus is arriving."
+      }
+     ]
+    },
+    {
+     "label": "E",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "(B) Safe Step",
+       "text": "She tested it with her grandmother's walking club."
+      },
+      {
+       "loc": "(C) Pocket Sun",
+       "text": "This foldable solar charger, made by two members of a hiking club, fits easily into a backpack."
+      }
+     ],
+     "tag": "錯（無中生有）"
+    },
+    {
+     "label": "F",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "(B) Safe Step",
+       "text": "Eleventh-grader Mia designed a shoe insert that detects when an older person who has trouble with balance starts to fall and sends a message to a family member through the wearer's phone."
+      },
+      {
+       "loc": "(F) Bus Buddy",
+       "text": "This free phone app helps blind passengers by announcing through their earphones which bus is arriving."
+      }
+     ]
+    }
+   ]
+  },
+  "MXS-inventors-50": {
+   "ability": "推敲片語詞義",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "(A) Drip Alert",
+     "text": "“What one family does may look like a drop in the bucket,” Amy says, “but thousands of homes add up.”"
+    }
+   ]
+  },
+  "MXS-trail-47": {
+   "ability": "摘要全文文意（關鍵字詞）；分詞變名詞",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "貼文 Dr. Cheng",
+     "text": "As an ecologist, I walk this trail every month, and the crowds are damaging it."
+    }
+   ],
+   "note": "Dr. Cheng：the crowds are damaging it。空格前有 the，後面有 that the crowds do to the trail，要填名詞。"
+  },
+  "MXS-trail-48": {
+   "ability": "摘要全文文意（關鍵字詞）；動詞變名詞",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "貼文 Ray",
+     "text": "Tourism is the lifeblood of this town, so I strongly oppose a fee."
+    }
+   ],
+   "note": "Ray：I strongly oppose a fee。空格後 worry 是複數動詞、前面是 supporters，要填複數名詞 opponents。"
+  },
+  "MXS-trail-49": {
+   "ability": "整合比較（立場接近的人）",
+   "official": false,
+   "self": true,
+   "opts": [
+    {
+     "label": "A",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "貼文 Dr. Cheng",
+       "text": "A fee protects what people come to see."
+      },
+      {
+       "loc": "貼文 Mei",
+       "text": "I would support a fee if locals could use the trail for free and the money were spent only on repairing the path and building more parking spaces."
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "貼文 Ray",
+       "text": "Tourism is the lifeblood of this town, so I strongly oppose a fee."
+      },
+      {
+       "loc": "貼文 Jun",
+       "text": "A fee would price out students and young families, who need contact with nature most."
+      }
+     ],
+     "tag": "錯（張冠李戴）"
+    },
+    {
+     "label": "C",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "貼文 Jun",
+       "text": "If the council insists on a fee, please make the trail free for students."
+      },
+      {
+       "loc": "貼文 Mei",
+       "text": "I would support a fee if locals could use the trail for free and the money were spent only on repairing the path and building more parking spaces."
+      }
+     ]
+    },
+    {
+     "label": "D",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "貼文 Dr. Cheng",
+       "text": "Venice tried a five-euro fee for day visitors in 2024, and city officials called the trial a success."
+      },
+      {
+       "loc": "貼文 Tom",
+       "text": "Venice's trial raised about 2.4 million euros, but some observers say the crowds stayed just as large."
+      }
+     ],
+     "tag": "錯（張冠李戴）"
+    },
+    {
+     "label": "E",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "貼文 Tom",
+       "text": "If the crowds are still too large, we can talk about a fee then."
+      },
+      {
+       "loc": "貼文 Lia",
+       "text": "Still, I agree with Tom that the town should not make a permanent decision straight away."
+      }
+     ]
+    },
+    {
+     "label": "F",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "貼文 Mei",
+       "text": "I have lived at the foot of this mountain for forty years, and on weekends I cannot even drive out of my own street."
+      },
+      {
+       "loc": "貼文 Lia",
+       "text": "I come here from another city every month, and I would happily pay a small fee, as I do at national parks elsewhere."
+      }
+     ],
+     "tag": "錯（張冠李戴）"
+    }
+   ]
+  },
+  "MXS-trail-50": {
+   "ability": "推敲片語詞義",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "貼文 Jun",
+     "text": "A fee would price out students and young families, who need contact with nature most."
+    }
+   ]
+  },
+  "MXS-crossing-47": {
+   "ability": "摘要全文文意（關鍵字詞）；形容詞變名詞",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "貼文 Beth",
+     "text": "Animals that are isolated in a small area end up breeding with their relatives, and each generation is less healthy than the last."
+    }
+   ],
+   "note": "Beth：Animals that are isolated in a small area。空格前有 the，後有 of animal populations，要填名詞。"
+  },
+  "MXS-crossing-48": {
+   "ability": "摘要全文文意（關鍵字詞）；名詞變形容詞",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "貼文 Ms. Dunn",
+     "text": "Animals matter, but the expense of this bridge is far too high."
+    }
+   ],
+   "note": "Ms. Dunn：the expense of this bridge is far too high。空格前有 too，後面沒有名詞，要填形容詞。"
+  },
+  "MXS-crossing-49": {
+   "ability": "整合比較（立場接近的人）",
+   "official": false,
+   "self": true,
+   "opts": [
+    {
+     "label": "A",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "貼文 Ms. Dunn",
+       "text": "I cannot support building more of these until we have spent what we already have on people."
+      },
+      {
+       "loc": "貼文 Dr. Kim",
+       "text": "I design roads for a living, and I like the idea."
+      }
+     ],
+     "tag": "錯（張冠李戴）"
+    },
+    {
+     "label": "B",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "貼文 Beth",
+       "text": "Animals that are isolated in a small area end up breeding with their relatives, and each generation is less healthy than the last."
+      },
+      {
+       "loc": "貼文 Mr. Garcia",
+       "text": "A bridge keeps animals off the road, and that protects drivers too."
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "貼文 Leo",
+       "text": "Let's wait for a few years of data before we promise more bridges."
+      },
+      {
+       "loc": "貼文 Ms. Dunn",
+       "text": "I cannot support building more of these until we have spent what we already have on people."
+      }
+     ],
+     "tag": "錯（無中生有）"
+    },
+    {
+     "label": "D",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "貼文 Dr. Kim",
+       "text": "We should measure how many animals actually use each type of structure, and then choose."
+      },
+      {
+       "loc": "貼文 Leo",
+       "text": "Let's wait for a few years of data before we promise more bridges."
+      }
+     ]
+    },
+    {
+     "label": "E",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "貼文 Ms. Ortiz",
+       "text": "Many people forget that this bridge was not paid for by taxes alone."
+      },
+      {
+       "loc": "貼文 Ms. Dunn",
+       "text": "It was budgeted at 92 million dollars, but the final bill was 114 million."
+      }
+     ],
+     "tag": "錯（張冠李戴）"
+    },
+    {
+     "label": "F",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "貼文 Mr. Garcia",
+       "text": "I drive a highway like that every day, and I hit a deer two years ago."
+      },
+      {
+       "loc": "貼文 Dr. Kim",
+       "text": "I design roads for a living, and I like the idea."
+      }
+     ]
+    }
+   ]
+  },
+  "MXS-crossing-50": {
+   "ability": "推敲片語詞義",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "貼文 Leo",
+     "text": "I'm a biology student, and I love the idea, but the jury is still out."
+    }
+   ]
   }
  }
 }

@@ -168,6 +168,8 @@
   .mapFig .mapGrid{display:grid; grid-template-columns:repeat(3,1fr); gap:8px;}
   .mapFig .mapGrid span{border:1px dashed var(--ad-vrule-border); border-radius:3px; cursor:default; padding:6px 4px; text-align:center; font-weight:700; font-size:14px; line-height:1.4;}
   @media (max-width:560px){ .mapFig .mapGrid{grid-template-columns:repeat(2,1fr);} }
+  .mapFig.illus .mapNote{margin:6px 0 0;}
+  @media screen and (prefers-color-scheme:dark){ .mapFig.illus svg{background:#F6F1E4;border-radius:6px;} }
   .cardRow{border:1px solid var(--ad-vrule-border); border-radius:4px; background:var(--ad-xfff-bg); padding:12px 14px; margin-bottom:8px;}
   .cardRow .who{font-family:'Times New Roman',Times,'Liberation Serif','Noto Serif','Noto Sans TC',sans-serif; font-weight:700; font-size:15px; margin-bottom:5px;}
   .cardRow .who .ltr{font-family:'Times New Roman',Times,'Liberation Serif','Noto Serif','Noto Sans TC',sans-serif; color:var(--ad-vcrimson-fg); margin-right:6px;}
@@ -787,7 +789,7 @@ function saveWrongIds(w){ try{ localStorage.setItem(WRONG_KEY, JSON.stringify(w)
 function isTestMode(){ const el=document.getElementById('testModeToggle'); return !!(el && el.checked); }
 
 /* 場次順序：新到舊。不依 year 欄位排序，避免沿用試題的場次排錯位置 */
-const ORDER = ['MX115','MX115R','MX114','MX113','MX112','MX111','MX111R','MX111G','MX110T','MXS-frog','MXS-pier9','MXS-bees','MXA95','MXA103','MXA-z108p3','MXA-z101p1','MXA-g91bp4','MXA-z100p2','MXA-g110tp3','MXA-z107p4','MXA-g99p3','MXA-g92p3','MXA-g109p3','MXA-g95p2','MXA-g114p2','MXA-g112p2','MXA-g97p4','MXA-g108p4','MXA-z98p3','MXA-g105p1','MXA-z103p4','MXA-g108p2','MXA-z94p3','MXA-g107p4','MXA-z109bp4','MXA-g99rp2','MXA-z96p3','MXA-g102p3','MXA-g99rp4','MXA-z109bp2','MXA-z103p3','MXA-g93p4','MXA-g97p3','MXA-g111p3','MXA-voa-dst','MXA-voa-eng15'];
+const ORDER = ['MX115','MX115R','MX114','MX113','MX112','MX111','MX111R','MX111G','MX110T','MXS-frog','MXS-pier9','MXS-bees','MXS-turtle','MXS-stars','MXS-greenhill','MXS-inventors','MXS-trail','MXS-crossing','MXA95','MXA103','MXA-z108p3','MXA-z101p1','MXA-g91bp4','MXA-z100p2','MXA-g110tp3','MXA-z107p4','MXA-g99p3','MXA-g92p3','MXA-g109p3','MXA-g95p2','MXA-g114p2','MXA-g112p2','MXA-g97p4','MXA-g108p4','MXA-z98p3','MXA-g105p1','MXA-z103p4','MXA-g108p2','MXA-z94p3','MXA-g107p4','MXA-z109bp4','MXA-g99rp2','MXA-z96p3','MXA-g102p3','MXA-g99rp4','MXA-z109bp2','MXA-z103p3','MXA-g93p4','MXA-g97p3','MXA-g111p3','MXA-voa-dst','MXA-voa-eng15'];
 const TYPE_NAME = {
   fill:'填充', short:'簡答', multi:'多選', singleChoice:'單選',
   sentenceNumber:'句子編號', longAnswer:'長句填空', tableFill:'表格填空'
@@ -1424,9 +1426,10 @@ function renderPassage(p){
   return `<div class="passage">${evLegend(marks)}${intro}${figureHtml(p)}${body}</div>`;
 }
 
-/* 卡片介紹的店名圖（自編練習用）：像 115 學測那張街區圖，只列出各攤位的名稱，不標位置、不洩漏內容 */
+/* 自編練習的附圖：有 svg 就畫示意圖（只表現主題、不含答案線索）；沒有就列出攤位名稱（像 115 學測那張街區圖，不標位置、不洩漏內容） */
 function figureHtml(p){
   const f = p.figure; if(!f) return '';
+  if(f.svg) return `<div class="mapFig illus"><div class="mapTitle">${esc(f.title)}</div>${f.svg}<div class="mapNote">${esc(f.note || '')}</div></div>`;
   return `<div class="mapFig"><div class="mapTitle">${esc(f.title)}</div><div class="mapNote">攤位名單示意，不能點選</div><div class="mapGrid">${f.names.map(n => `<span>${esc(n)}</span>`).join('')}</div></div>`;
 }
 /* 徵才廣告的一行：p 段落、li 條列、sub 粗體小標；i 為原卷斜體的字串 */
