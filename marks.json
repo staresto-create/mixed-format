@@ -2087,6 +2087,385 @@
      "text": "I'm a biology student, and I love the idea, but the jury is still out."
     }
    ]
+  },
+  "MXS-pangolin-47": {
+   "ability": "摘要全文文意（關鍵字詞）；形容詞變副詞",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "犰狳欄",
+     "text": "The resemblance between the two animals is therefore no sign of close kinship."
+    }
+   ],
+   "note": "犰狳欄 The resemblance ... is therefore no sign of close kinship。空格在 not 與 related 之間，修飾過去分詞 related，要填副詞。"
+  },
+  "MXS-pangolin-48": {
+   "ability": "摘要全文文意（關鍵字詞）；動詞變名詞",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "穿山甲欄",
+     "text": "When danger approaches, a pangolin rolls itself into a tight ball so that its hard scales protect its soft belly."
+    }
+   ],
+   "note": "穿山甲欄 its hard scales protect its soft belly。空格前有 provide，後面有 from predators，要填名詞。"
+  },
+  "MXS-pangolin-49": {
+   "ability": "整合比較",
+   "official": false,
+   "self": true,
+   "opts": [
+    {
+     "label": "A",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "犰狳欄",
+       "text": "Studies of their DNA show that armadillos belong with sloths and anteaters, not with pangolins."
+      },
+      {
+       "loc": "穿山甲欄",
+       "text": "Today they place them in an order of their own, and their closest living relatives appear to belong to the same large group as cats, dogs, and bears."
+      }
+     ],
+     "tag": "錯（張冠李戴）"
+    },
+    {
+     "label": "B",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "穿山甲欄",
+       "text": "The scales that overlap on their bodies are made of keratin, the same material as human fingernails."
+      },
+      {
+       "loc": "犰狳欄",
+       "text": "It is made of bony plates set in the skin, topped with a thin layer of keratin."
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "穿山甲欄",
+       "text": "The scales that overlap on their bodies are made of keratin, the same material as human fingernails."
+      },
+      {
+       "loc": "犰狳欄",
+       "text": "Their armor is not made of overlapping scales."
+      }
+     ],
+     "tag": "錯（張冠李戴）"
+    },
+    {
+     "label": "D",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "穿山甲欄",
+       "text": "When danger approaches, a pangolin rolls itself into a tight ball so that its hard scales protect its soft belly."
+      },
+      {
+       "loc": "犰狳欄",
+       "text": "Contrary to popular belief, only the three-banded armadillos can roll into a perfect ball."
+      }
+     ],
+     "tag": "錯（以偏概全）"
+    },
+    {
+     "label": "E",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "穿山甲欄",
+       "text": "Because they eat so many ants and termites, they help keep insect populations in check."
+      },
+      {
+       "loc": "犰狳欄",
+       "text": "Most species feed mainly on insects and other small animals, and they use strong claws to dig for their food and, in most species, to make burrows."
+      }
+     ]
+    },
+    {
+     "label": "F",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "穿山甲欄",
+       "text": "Instead, it breaks into ant and termite nests with powerful front claws, and it collects its prey on a sticky tongue that can be longer than its head and body together."
+      },
+      {
+       "loc": "犰狳欄",
+       "text": "Most species feed mainly on insects and other small animals, and they use strong claws to dig for their food and, in most species, to make burrows."
+      }
+     ]
+    }
+   ]
+  },
+  "MXS-pangolin-50": {
+   "ability": "推敲片語詞義",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "犰狳欄",
+     "text": "The others usually make a beeline for the nearest burrow."
+    }
+   ]
+  },
+  "MXS-depot-47": {
+   "ability": "摘要全文文意（關鍵字詞）；形容詞變副詞",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "左欄（傳統美術館）",
+     "text": "In a traditional museum, the galleries are the public face, and almost everything else stays behind closed doors."
+    }
+   ],
+   "note": "左欄 In a traditional museum。空格在句首、後面有逗號，要填修飾整句的副詞；而且要和下一句的 however 形成對比。"
+  },
+  "MXS-depot-48": {
+   "ability": "摘要全文文意（關鍵字詞）；名詞變動詞",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "右欄（Depot）",
+     "text": "With a guide, visitors can even step into a storage room, and they can watch how the restoration of a damaged work is carried out by specialists."
+    }
+   ],
+   "note": "右欄 how the restoration of a damaged work is carried out by specialists。空格前有 watch experts，後面有 damaged works to good condition，要填動詞：restore（原形）或 restoring（現在分詞）都合文法。"
+  },
+  "MXS-depot-49": {
+   "ability": "整合比較",
+   "official": false,
+   "self": true,
+   "opts": [
+    {
+     "label": "A",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "右欄（Depot）",
+       "text": "With a guide, visitors can even step into a storage room, and they can watch how the restoration of a damaged work is carried out by specialists."
+      },
+      {
+       "loc": "左欄（傳統美術館）",
+       "text": "In a traditional museum, the galleries are the public face, and almost everything else stays behind closed doors."
+      }
+     ],
+     "tag": "錯（張冠李戴）"
+    },
+    {
+     "label": "B",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "左欄（傳統美術館）",
+       "text": "Seeing how a fragile drawing is shielded from strong light, or how a damaged painting is treated by specialists, is a privilege that few outsiders enjoy."
+      },
+      {
+       "loc": "右欄（Depot）",
+       "text": "The staff group the works not by period or style but by the climate each one needs to survive, such as a particular temperature or level of humidity, so a painting may hang beside a sculpture made centuries later."
+      }
+     ]
+    },
+    {
+     "label": "C",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "左欄（傳統美術館）",
+       "text": "Only a small share of the collection is on display at any time, and curators choose it to fit a theme or a period."
+      },
+      {
+       "loc": "右欄（Depot）",
+       "text": "Inside, nearly the whole collection is within the public's reach."
+      }
+     ],
+     "tag": "錯（張冠李戴）"
+    },
+    {
+     "label": "D",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "左欄（傳統美術館）",
+       "text": "The remaining works wait in storage, where the staff decide where each one goes."
+      },
+      {
+       "loc": "右欄（Depot）",
+       "text": "The staff group the works not by period or style but by the climate each one needs to survive, such as a particular temperature or level of humidity, so a painting may hang beside a sculpture made centuries later."
+      }
+     ]
+    },
+    {
+     "label": "E",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "左欄（傳統美術館）",
+       "text": "Seeing how a fragile drawing is shielded from strong light, or how a damaged painting is treated by specialists, is a privilege that few outsiders enjoy."
+      },
+      {
+       "loc": "右欄（Depot）",
+       "text": "With a guide, visitors can even step into a storage room, and they can watch how the restoration of a damaged work is carried out by specialists."
+      }
+     ]
+    },
+    {
+     "label": "F",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "右欄（Depot）",
+       "text": "The staff group the works not by period or style but by the climate each one needs to survive, such as a particular temperature or level of humidity, so a painting may hang beside a sculpture made centuries later."
+      },
+      {
+       "loc": "左欄（傳統美術館）",
+       "text": "Only a small share of the collection is on display at any time, and curators choose it to fit a theme or a period."
+      }
+     ],
+     "tag": "錯（與原文相反）"
+    }
+   ]
+  },
+  "MXS-depot-50": {
+   "ability": "推敲片語詞義",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "左欄（傳統美術館）",
+     "text": "In a traditional museum, the galleries are the public face, and almost everything else stays behind closed doors."
+    }
+   ]
+  },
+  "MXS-bulb-47": {
+   "ability": "摘要全文文意（關鍵字詞）；形容詞變副詞",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "貼文 Dana",
+     "text": "That was a deliberate choice, made to keep customers coming back."
+    }
+   ],
+   "note": "Dana：That was a deliberate choice。空格在 was 與 shortened 之間，要填副詞，修飾被動式 was shortened。"
+  },
+  "MXS-bulb-48": {
+   "ability": "摘要全文文意（關鍵字詞）；動名詞變名詞",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "貼文 Professor Lin",
+     "text": "But proving a company's motives is very hard."
+    }
+   ],
+   "note": "Professor Lin：proving a company's motives is very hard。空格前有 get，後面有 that 開頭的子句，要填名詞，意思是「證據」。"
+  },
+  "MXS-bulb-49": {
+   "ability": "整合比較",
+   "official": false,
+   "self": true,
+   "opts": [
+    {
+     "label": "A",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "貼文 Mr. Okafor",
+       "text": "Printers are the worst: some stop working with cheaper third-party ink after a software update."
+      },
+      {
+       "loc": "貼文 Professor Lin",
+       "text": "Prosecutors there have since looked into a printer maker."
+      }
+     ]
+    },
+    {
+     "label": "B",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "貼文 Dana",
+       "text": "By 1925, they had set the lifespan of a household bulb at 1,000 hours, down from 1,500 or 2,000, and they fined members whose bulbs lasted longer than that."
+      },
+      {
+       "loc": "貼文 Professor Lin",
+       "text": "Prosecutors there have since looked into a printer maker."
+      }
+     ],
+     "tag": "錯（無中生有）"
+    },
+    {
+     "label": "C",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "貼文 Mr. Ellis",
+       "text": "A filament bulb can be built to last longer, but the result is a dimmer bulb that gives less light for the same power."
+      },
+      {
+       "loc": "貼文 Sam",
+       "text": "But a bulb that lasts for decades yet costs more and looks dimmer isn't a bargain either."
+      }
+     ]
+    },
+    {
+     "label": "D",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "貼文 Dana",
+       "text": "By 1925, they had set the lifespan of a household bulb at 1,000 hours, down from 1,500 or 2,000, and they fined members whose bulbs lasted longer than that."
+      }
+     ],
+     "tag": "錯（張冠李戴）"
+    },
+    {
+     "label": "E",
+     "ok": false,
+     "basis": [
+      {
+       "loc": "貼文 Sam",
+       "text": "I'd rather see labels saying how long a product is built to last, so that buyers can choose for themselves."
+      }
+     ],
+     "tag": "錯（無中生有）"
+    },
+    {
+     "label": "F",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "貼文 Priya",
+       "text": "The battery holds less charge after two years, and the updates stop and everything slows down."
+      },
+      {
+       "loc": "貼文 Mr. Okafor",
+       "text": "Half of what comes in could be fixed in ten minutes if I could get the part, but the maker won't sell it, or has glued the case shut."
+      }
+     ]
+    }
+   ]
+  },
+  "MXS-bulb-50": {
+   "ability": "推敲片語詞義",
+   "official": false,
+   "self": true,
+   "basis": [
+    {
+     "loc": "貼文 Priya",
+     "text": "I'm told it's all wear and tear, but I notice that it seems to happen just when a new model comes out."
+    }
+   ]
   }
  }
 }

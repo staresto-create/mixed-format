@@ -13778,6 +13778,835 @@
           "照這個原則，字形或拼字有錯，或漏寫 the 但意思仍完整，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
         ]
       }
+    },
+    {
+      "id": "MXS-pangolin-47",
+      "clue": [
+        {
+          "b": 1,
+          "t": "The resemblance between the two animals is therefore no sign of close kinship.",
+          "k": [
+            "close"
+          ]
+        }
+      ],
+      "passageId": "MXS-pangolin",
+      "year": 2026,
+      "number": "47",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "Pangolins and armadillos are not ___47___ related, even though the hard scales of one and the bony plates of the other provide ___48___ from predators.",
+      "promptEmphasis": [],
+      "answers": [
+        "closely"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "犰狳欄 The resemblance ... is therefore no sign of close kinship。空格在 not 與 related 之間，修飾過去分詞 related，要填副詞。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。犰狳欄 The resemblance ... is therefore no sign of close kinship。空格在 not 與 related 之間，修飾過去分詞 related，要填副詞。",
+          "為什麼別的字不行：文章裡其他副詞（almost、usually、therefore、instead、much）放進 are not ___ related 語意或搭配都不通；沒有 distantly、directly、really 這類字。"
+        ],
+        "cue": [
+          "答案是 closely。字形變化：close（形容詞，犰狳欄 close kinship）→ closely（副詞）。",
+          "依據句在犰狳欄：The resemblance between the two animals is therefore no sign of close kinship."
+        ],
+        "scoring": [
+          "參考答案是 closely，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 close（詞性錯誤）、closly（拼錯），得 1 分；寫 distantly、really 等文章裡沒有的字，或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "close（形容詞，犰狳欄 close kinship）→ closely（副詞）",
+            "t": "文章裡是 close（形容詞，犰狳欄 close kinship），這個空格要用 closely（副詞），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-pangolin-48",
+      "clue": [
+        {
+          "b": 0,
+          "t": "When danger approaches, a pangolin rolls itself into a tight ball so that its hard scales protect its soft belly.",
+          "k": [
+            "protect"
+          ]
+        }
+      ],
+      "passageId": "MXS-pangolin",
+      "year": 2026,
+      "number": "48",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "Pangolins and armadillos are not ___47___ related, even though the hard scales of one and the bony plates of the other provide ___48___ from predators.",
+      "promptEmphasis": [],
+      "answers": [
+        "protection"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "穿山甲欄 its hard scales protect its soft belly。空格前有 provide，後面有 from predators，要填名詞。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。穿山甲欄 its hard scales protect its soft belly。空格前有 provide，後面有 from predators，要填名詞。",
+          "為什麼別的字不行：文章裡的名詞（armor、scales、plates、keratin、claws）放進 provide ___ from predators 語意或搭配都不通（provide armor from 不自然）；沒有 defense、shelter、safety 這類字。"
+        ],
+        "cue": [
+          "答案是 protection。字形變化：protect（動詞，穿山甲欄 its hard scales protect its soft belly）→ protection（名詞）。",
+          "依據句在穿山甲欄：When danger approaches, a pangolin rolls itself into a tight ball so that its hard scales protect its soft belly."
+        ],
+        "scoring": [
+          "參考答案是 protection，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 protect、protective（詞性錯誤）、protecion（拼錯），得 1 分；寫 defense、safety 等文章裡沒有的字，或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "protect（動詞，穿山甲欄 its hard scales protect its soft belly）→ protection（名詞）",
+            "t": "文章裡是 protect（動詞，穿山甲欄 its hard scales protect its soft belly），這個空格要用 protection（名詞），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-pangolin-49",
+      "clue": [
+        {
+          "b": 0,
+          "t": "The scales that overlap on their bodies are made of keratin, the same material as human fingernails.",
+          "k": [
+            "keratin"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 1,
+          "t": "It is made of bony plates set in the skin, topped with a thin layer of keratin.",
+          "k": [
+            "keratin"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 0,
+          "t": "Because they eat so many ants and termites, they help keep insect populations in check.",
+          "k": [
+            "ants and termites"
+          ],
+          "o": "E"
+        },
+        {
+          "b": 1,
+          "t": "Most species feed mainly on insects and other small animals, and they use strong claws to dig for their food and, in most species, to make burrows.",
+          "k": [
+            "insects"
+          ],
+          "o": "E"
+        },
+        {
+          "b": 0,
+          "t": "Instead, it breaks into ant and termite nests with powerful front claws, and it collects its prey on a sticky tongue that can be longer than its head and body together.",
+          "k": [
+            "claws"
+          ],
+          "o": "F"
+        },
+        {
+          "b": 1,
+          "t": "Most species feed mainly on insects and other small animals, and they use strong claws to dig for their food and, in most species, to make burrows.",
+          "k": [
+            "claws"
+          ],
+          "o": "F"
+        }
+      ],
+      "passageId": "MXS-pangolin",
+      "year": 2026,
+      "number": "49",
+      "answerType": "multi",
+      "points": 4,
+      "instruction": "多選題",
+      "prompt": "From (A) to (F) below, choose the ONES that are true for both pangolins and armadillos.",
+      "promptEmphasis": [],
+      "answers": null,
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": null,
+      "options": [
+        {
+          "label": "A",
+          "text": "Their nearest living relatives are sloths and anteaters."
+        },
+        {
+          "label": "B",
+          "text": "Keratin is part of their body armor."
+        },
+        {
+          "label": "C",
+          "text": "Their armor is made of overlapping scales."
+        },
+        {
+          "label": "D",
+          "text": "All of them can roll up into a complete ball."
+        },
+        {
+          "label": "E",
+          "text": "Insects are an important part of their diet."
+        },
+        {
+          "label": "F",
+          "text": "They use their claws to get at their food."
+        }
+      ],
+      "optionCount": 6,
+      "answerKey": [
+        "B",
+        "E",
+        "F"
+      ],
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "題目問的是「兩欄都成立」，所以每個選項都要放回兩欄各檢查一次，只讀一欄就勾，最容易失分。",
+          "錯誤選項多半只適用其中一欄，或是文章根本沒有說。"
+        ],
+        "cue": [
+          "(B) 對：穿山甲欄：scales ... made of keratin；犰狳欄：bony plates ... topped with a thin layer of keratin。兩者外殼都含有角蛋白。",
+          "(E) 對：穿山甲欄：they eat so many ants and termites；犰狳欄：Most species feed mainly on insects。昆蟲都是重要的食物。",
+          "(F) 對：穿山甲欄：breaks into ant and termite nests with powerful front claws；犰狳欄：they use strong claws to dig for their food。"
+        ],
+        "distractors": [
+          {
+            "h": "(A) 牠們現存最近的親戚，是樹懶和食蟻獸。",
+            "t": "錯（張冠李戴）。只適用犰狳（犰狳欄 armadillos belong with sloths and anteaters）。穿山甲現存最近的親戚，和貓、狗、熊同屬一個大類群。"
+          },
+          {
+            "h": "(C) 牠們的外殼是由層層相疊的鱗片構成的。",
+            "t": "錯（張冠李戴）。只適用穿山甲（The scales that overlap on their bodies）。犰狳欄說 Their armor is not made of overlapping scales，是長在皮膚裡的骨板。"
+          },
+          {
+            "h": "(D) 牠們全都能把身體捲成完整的球。",
+            "t": "錯（以偏概全）。穿山甲會捲成球，但犰狳只有三帶犰狳能捲成完美的球（only the three-banded armadillos），其他種類通常衝向洞穴。"
+          }
+        ],
+        "scoring": [
+          "這一題要選出所有符合條件的選項，所以劃記 B、E、F。先劃哪一個都不影響判定。",
+          "多選題怎麼計分，比照大考中心試卷首頁「作答注意事項」：每題 n 個選項，各選項獨立判定；所有選項均答對者，得該題全部之分數；答錯 k 個選項者，得該題 (n−2k)／n 之分數；得分低於零分或所有選項均未作答者，以零分計算。",
+          "這一題有 6 個選項、4 分：全對得 4 分；錯 1 個約得 2.67 分；錯 2 個約得 1.33 分；錯 3 個以上是 0 分。少劃一個和多劃一個，扣的分一樣。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-pangolin-50",
+      "clue": [
+        {
+          "b": 1,
+          "t": "The others usually make a beeline for the nearest burrow.",
+          "k": [
+            "make a beeline for"
+          ]
+        }
+      ],
+      "passageId": "MXS-pangolin",
+      "year": 2026,
+      "number": "50",
+      "answerType": "short",
+      "points": 2,
+      "instruction": "簡答題",
+      "prompt": "Which phrase in the two columns means “to go straight and quickly toward something”? Write it exactly as it appears in the passage.",
+      "promptEmphasis": [],
+      "answers": [
+        "make a beeline for"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "犰狳欄：The others usually make a beeline for the nearest burrow。上文說只有三帶犰狳能捲成球，所以其他種類遇到危險，是直接跑向最近的洞，可推出 make a beeline for 是「筆直而迅速地前進」。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "題目給的是一個意思，要回文章裡找出表達這個意思的片語，照原文寫，不用改字形。",
+          "常見的錯誤，是只抄片語的一半，或連前後的字一起抄。"
+        ],
+        "cue": [
+          "犰狳欄：The others usually make a beeline for the nearest burrow。上文說只有三帶犰狳能捲成球，所以其他種類遇到危險，是直接跑向最近的洞，可推出 make a beeline for 是「筆直而迅速地前進」。"
+        ],
+        "scoring": [
+          "參考答案是 make a beeline for，只有這一種寫法。",
+          "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，字形或拼字有錯，或漏寫 for 但意思仍完整，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-depot-47",
+      "clue": [
+        {
+          "b": 0,
+          "t": "In a traditional museum, the galleries are the public face, and almost everything else stays behind closed doors.",
+          "k": [
+            "traditional"
+          ]
+        }
+      ],
+      "passageId": "MXS-depot",
+      "year": 2026,
+      "number": "47",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "___47___, visitors have seen only a small part of what a museum owns. At the Depot, however, they can see almost all of it and even watch experts ___48___ damaged works to good condition.",
+      "promptEmphasis": [],
+      "answers": [
+        "Traditionally"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "左欄 In a traditional museum。空格在句首、後面有逗號，要填修飾整句的副詞；而且要和下一句的 however 形成對比。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。左欄 In a traditional museum。空格在句首、後面有逗號，要填修飾整句的副詞；而且要和下一句的 however 形成對比。",
+          "為什麼別的字不行：文章裡其他可放在句首的副詞（also、nearly、even、almost）放進去，文法或語意都不通，也無法和下一句的 however 形成對比。"
+        ],
+        "cue": [
+          "答案是 Traditionally。字形變化：traditional（形容詞，左欄 In a traditional museum）→ Traditionally（副詞）。",
+          "依據句在左欄（傳統美術館）：In a traditional museum, the galleries are the public face, and almost everything else stays behind closed doors."
+        ],
+        "scoring": [
+          "參考答案是 Traditionally，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 traditional（詞性錯誤）、Traditonally（拼錯），得 1 分；寫 Usually、Often 等文章裡沒有的字，或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "traditional（形容詞，左欄 In a traditional museum）→ Traditionally（副詞）",
+            "t": "文章裡是 traditional（形容詞，左欄 In a traditional museum），這個空格要用 Traditionally（副詞），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-depot-48",
+      "clue": [
+        {
+          "b": 1,
+          "t": "With a guide, visitors can even step into a storage room, and they can watch how the restoration of a damaged work is carried out by specialists.",
+          "k": [
+            "restoration"
+          ]
+        }
+      ],
+      "passageId": "MXS-depot",
+      "year": 2026,
+      "number": "48",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "___47___, visitors have seen only a small part of what a museum owns. At the Depot, however, they can see almost all of it and even watch experts ___48___ damaged works to good condition.",
+      "promptEmphasis": [],
+      "answers": [
+        "restore",
+        "restoring"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "右欄 how the restoration of a damaged work is carried out by specialists。空格前有 watch experts，後面有 damaged works to good condition，要填動詞：restore（原形）或 restoring（現在分詞）都合文法。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。右欄 how the restoration of a damaged work is carried out by specialists。空格前有 watch experts，後面有 damaged works to good condition，要填動詞：restore（原形）或 restoring（現在分詞）都合文法。",
+          "為什麼別的字不行：文章裡沒有 repair、return、care、study、clean 這類字；treat（左欄 is treated）放進去，後面的 to good condition 就不通。"
+        ],
+        "cue": [
+          "答案是 restore。字形變化：restoration（名詞，右欄 the restoration of a damaged work）→ restore（動詞）。另外 restoring 也算對（文法也通順）。",
+          "依據句在右欄（Depot）：With a guide, visitors can even step into a storage room, and they can watch how the restoration of a damaged work is carried out by specialists."
+        ],
+        "scoring": [
+          "參考答案是 restore；restoring 也算對（文法也通順）。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 restoration、restored（字形錯誤）、restor（拼錯），得 1 分；寫 repair、return 等文章裡沒有的字，或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "restoration（名詞，右欄 the restoration of a damaged work）→ restore（動詞）",
+            "t": "文章裡是 restoration（名詞，右欄 the restoration of a damaged work），這個空格要用 restore（動詞），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-depot-49",
+      "clue": [
+        {
+          "b": 0,
+          "t": "Seeing how a fragile drawing is shielded from strong light, or how a damaged painting is treated by specialists, is a privilege that few outsiders enjoy.",
+          "k": [
+            "shielded"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 1,
+          "t": "The staff group the works not by period or style but by the climate each one needs to survive, such as a particular temperature or level of humidity, so a painting may hang beside a sculpture made centuries later.",
+          "k": [
+            "climate"
+          ],
+          "o": "B"
+        },
+        {
+          "b": 0,
+          "t": "The remaining works wait in storage, where the staff decide where each one goes.",
+          "k": [
+            "staff"
+          ],
+          "o": "D"
+        },
+        {
+          "b": 1,
+          "t": "The staff group the works not by period or style but by the climate each one needs to survive, such as a particular temperature or level of humidity, so a painting may hang beside a sculpture made centuries later.",
+          "k": [
+            "staff group"
+          ],
+          "o": "D"
+        },
+        {
+          "b": 0,
+          "t": "Seeing how a fragile drawing is shielded from strong light, or how a damaged painting is treated by specialists, is a privilege that few outsiders enjoy.",
+          "k": [
+            "specialists"
+          ],
+          "o": "E"
+        },
+        {
+          "b": 1,
+          "t": "With a guide, visitors can even step into a storage room, and they can watch how the restoration of a damaged work is carried out by specialists.",
+          "k": [
+            "specialists"
+          ],
+          "o": "E"
+        }
+      ],
+      "passageId": "MXS-depot",
+      "year": 2026,
+      "number": "49",
+      "answerType": "multi",
+      "points": 4,
+      "instruction": "多選題",
+      "prompt": "From (A) to (F) below, choose the ONES that are true for both the museum in the left column and the Depot.",
+      "promptEmphasis": [],
+      "answers": null,
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": null,
+      "options": [
+        {
+          "label": "A",
+          "text": "Visitors can be guided into the rooms where works are stored."
+        },
+        {
+          "label": "B",
+          "text": "The conditions in which works are kept matter to the people who look after them."
+        },
+        {
+          "label": "C",
+          "text": "Curators choose which works the public will see by theme or period."
+        },
+        {
+          "label": "D",
+          "text": "The staff decide how the stored works are arranged."
+        },
+        {
+          "label": "E",
+          "text": "Specialists look after damaged works."
+        },
+        {
+          "label": "F",
+          "text": "The works are grouped by period or style."
+        }
+      ],
+      "optionCount": 6,
+      "answerKey": [
+        "B",
+        "D",
+        "E"
+      ],
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "題目問的是「兩欄都成立」，所以每個選項都要放回兩欄各檢查一次，只讀一欄就勾，最容易失分。",
+          "錯誤選項多半只適用其中一欄，或是文章根本沒有說。"
+        ],
+        "cue": [
+          "(B) 對：左欄：脆弱的畫要避開強光（a fragile drawing is shielded from strong light）；右欄：依每件作品需要的氣候（溫度、濕度）分組。兩邊都看得出保存條件很重要。",
+          "(D) 對：左欄：the staff decide where each one goes；右欄：The staff group the works ... by the climate each one needs。兩邊都由工作人員決定怎麼放。",
+          "(E) 對：左欄：a damaged painting is treated by specialists；右欄：the restoration of a damaged work is carried out by specialists。兩邊的受損作品都由專業人員處理。"
+        ],
+        "distractors": [
+          {
+            "h": "(A) 訪客可以由導覽員帶進存放作品的房間。",
+            "t": "錯（張冠李戴）。只適用 Depot（右欄 With a guide, visitors can even step into a storage room）。傳統美術館的庫房是 behind closed doors。"
+          },
+          {
+            "h": "(C) 策展人依主題或時期，挑選大眾能看到的作品。",
+            "t": "錯（張冠李戴）。只適用左欄（curators choose it to fit a theme or a period）。Depot 幾乎整批典藏都看得到。"
+          },
+          {
+            "h": "(F) 作品依時期或風格分類。",
+            "t": "錯（與原文相反）。右欄說 not by period or style；左欄只說展出的作品依主題或時期挑選，沒說作品這樣分類。"
+          }
+        ],
+        "scoring": [
+          "這一題要選出所有符合條件的選項，所以劃記 B、D、E。先劃哪一個都不影響判定。",
+          "多選題怎麼計分，比照大考中心試卷首頁「作答注意事項」：每題 n 個選項，各選項獨立判定；所有選項均答對者，得該題全部之分數；答錯 k 個選項者，得該題 (n−2k)／n 之分數；得分低於零分或所有選項均未作答者，以零分計算。",
+          "這一題有 6 個選項、4 分：全對得 4 分；錯 1 個約得 2.67 分；錯 2 個約得 1.33 分；錯 3 個以上是 0 分。少劃一個和多劃一個，扣的分一樣。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-depot-50",
+      "clue": [
+        {
+          "b": 0,
+          "t": "In a traditional museum, the galleries are the public face, and almost everything else stays behind closed doors.",
+          "k": [
+            "behind closed doors"
+          ]
+        }
+      ],
+      "passageId": "MXS-depot",
+      "year": 2026,
+      "number": "50",
+      "answerType": "short",
+      "points": 2,
+      "instruction": "簡答題",
+      "prompt": "Which phrase in the two columns means “in private, away from the public”? Write it exactly as it appears in the passage.",
+      "promptEmphasis": [],
+      "answers": [
+        "behind closed doors"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "左欄：the galleries are the public face, and almost everything else stays behind closed doors。上文說展間是對外的門面，所以其餘部分是「不對外、私下」的，可推出 behind closed doors 的意思。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "題目給的是一個意思，要回文章裡找出表達這個意思的片語，照原文寫，不用改字形。",
+          "常見的錯誤，是只抄片語的一半，或連前後的字一起抄。"
+        ],
+        "cue": [
+          "左欄：the galleries are the public face, and almost everything else stays behind closed doors。上文說展間是對外的門面，所以其餘部分是「不對外、私下」的，可推出 behind closed doors 的意思。"
+        ],
+        "scoring": [
+          "參考答案是 behind closed doors，只有這一種寫法。",
+          "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，字形或拼字有錯，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-bulb-47",
+      "clue": [
+        {
+          "b": 0,
+          "t": "That was a deliberate choice, made to keep customers coming back.",
+          "k": [
+            "deliberate"
+          ]
+        }
+      ],
+      "passageId": "MXS-bulb",
+      "year": 2026,
+      "number": "47",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方貼文重點。請從貼文中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "Dana says the life of household bulbs was ___47___ shortened by their makers, but Mr. Ellis calls it partly a trade-off. Without a company's internal papers, Professor Lin adds, it is difficult to get ___48___ that it did so to sell more.",
+      "promptEmphasis": [],
+      "answers": [
+        "deliberately"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "Dana：That was a deliberate choice。空格在 was 與 shortened 之間，要填副詞，修飾被動式 was shortened。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。Dana：That was a deliberate choice。空格在 was 與 shortened 之間，要填副詞，修飾被動式 was shortened。",
+          "為什麼別的字不行：文章裡沒有 intentionally、purposely、knowingly 這類字；almost 放進去意思變成「差一點縮短」，與 Dana 的說法相反；partly 與 Dana 的立場不合。"
+        ],
+        "cue": [
+          "答案是 deliberately。字形變化：deliberate（形容詞，Dana 的貼文）→ deliberately（副詞）。",
+          "依據句在貼文 Dana：That was a deliberate choice, made to keep customers coming back."
+        ],
+        "scoring": [
+          "參考答案是 deliberately，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 deliberate（詞性錯誤）、delibrately（拼錯），得 1 分；寫 intentionally、knowingly 等文章裡沒有的字，或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "deliberate（形容詞，Dana 的貼文）→ deliberately（副詞）",
+            "t": "文章裡是 deliberate（形容詞，Dana 的貼文），這個空格要用 deliberately（副詞），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-bulb-48",
+      "clue": [
+        {
+          "b": 4,
+          "t": "But proving a company's motives is very hard.",
+          "k": [
+            "proving"
+          ]
+        }
+      ],
+      "passageId": "MXS-bulb",
+      "year": 2026,
+      "number": "48",
+      "answerType": "fill",
+      "points": 2,
+      "instruction": "下列簡短敘述摘記上方貼文重點。請從貼文中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。",
+      "prompt": "Dana says the life of household bulbs was ___47___ shortened by their makers, but Mr. Ellis calls it partly a trade-off. Without a company's internal papers, Professor Lin adds, it is difficult to get ___48___ that it did so to sell more.",
+      "promptEmphasis": [],
+      "answers": [
+        "proof"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "Professor Lin：proving a company's motives is very hard。空格前有 get，後面有 that 開頭的子句，要填名詞，意思是「證據」。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "先看空格前後怎麼接，再回文章找字。Professor Lin：proving a company's motives is very hard。空格前有 get，後面有 that 開頭的子句，要填名詞，意思是「證據」。",
+          "為什麼別的字不行：貼文裡沒有 evidence、sign、findings 這類名詞；notice、answer、replies 放進 get ___ that 語意不通。"
+        ],
+        "cue": [
+          "答案是 proof。字形變化：proving（動名詞，Professor Lin 的貼文）→ proof（名詞）。",
+          "依據句在貼文 Professor Lin：But proving a company's motives is very hard."
+        ],
+        "scoring": [
+          "參考答案是 proof，只有這一種寫法。",
+          "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，寫 prove、proving（字形錯誤），得 1 分；寫 evidence、reason 等文章裡沒有的字，或多抄前後的字（本題庫建議），得 0 分。",
+          "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
+        ],
+        "patterns": [
+          {
+            "h": "proving（動名詞，Professor Lin 的貼文）→ proof（名詞）",
+            "t": "文章裡是 proving（動名詞，Professor Lin 的貼文），這個空格要用 proof（名詞），所以要改字形。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "MXS-bulb-49",
+      "clue": [
+        {
+          "b": 3,
+          "t": "Printers are the worst: some stop working with cheaper third-party ink after a software update.",
+          "k": [
+            "Printers"
+          ],
+          "o": "A"
+        },
+        {
+          "b": 4,
+          "t": "Prosecutors there have since looked into a printer maker.",
+          "k": [
+            "printer"
+          ],
+          "o": "A"
+        },
+        {
+          "b": 1,
+          "t": "A filament bulb can be built to last longer, but the result is a dimmer bulb that gives less light for the same power.",
+          "k": [
+            "dimmer"
+          ],
+          "o": "C"
+        },
+        {
+          "b": 5,
+          "t": "But a bulb that lasts for decades yet costs more and looks dimmer isn't a bargain either.",
+          "k": [
+            "dimmer"
+          ],
+          "o": "C"
+        },
+        {
+          "b": 2,
+          "t": "The battery holds less charge after two years, and the updates stop and everything slows down.",
+          "k": [
+            "battery"
+          ],
+          "o": "F"
+        },
+        {
+          "b": 3,
+          "t": "Half of what comes in could be fixed in ten minutes if I could get the part, but the maker won't sell it, or has glued the case shut.",
+          "k": [
+            "glued"
+          ],
+          "o": "F"
+        }
+      ],
+      "passageId": "MXS-bulb",
+      "year": 2026,
+      "number": "49",
+      "answerType": "multi",
+      "points": 4,
+      "instruction": "多選題",
+      "prompt": "From (A) to (F) below, choose the ONES that are true according to the forum.",
+      "promptEmphasis": [],
+      "answers": null,
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": null,
+      "options": [
+        {
+          "label": "A",
+          "text": "Both Mr. Okafor and Professor Lin use printers as an example."
+        },
+        {
+          "label": "B",
+          "text": "Both Dana and Professor Lin say that a court has already ruled against a bulb maker."
+        },
+        {
+          "label": "C",
+          "text": "Both Mr. Ellis and Sam say that a longer-lasting bulb has a disadvantage."
+        },
+        {
+          "label": "D",
+          "text": "Mr. Ellis says that bulb makers set the lifespan of a household bulb at 1,000 hours."
+        },
+        {
+          "label": "E",
+          "text": "Sam asks the government to ban products that fail too soon."
+        },
+        {
+          "label": "F",
+          "text": "Both Priya and Mr. Okafor complain about problems with products people already own."
+        }
+      ],
+      "optionCount": 6,
+      "answerKey": [
+        "A",
+        "C",
+        "F"
+      ],
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "這一題要把每個選項點名的人，一個一個對回他們的貼文，兩個人都要符合才算對。",
+          "最容易勾錯的是把甲說的話算到乙身上，或是文章根本沒提到的事，例如法院判決、禁止銷售。"
+        ],
+        "cue": [
+          "(A) 對：Mr. Okafor：Printers are the worst；Professor Lin：Prosecutors there have since looked into a printer maker。兩人都以印表機為例。",
+          "(C) 對：Mr. Ellis：耐用的燈泡更暗，同樣的電力發出的光較少；Sam：耐用的燈泡比較貴、看起來比較暗。兩人都說耐用有缺點。",
+          "(F) 對：Priya 抱怨手機電池與更新；Mr. Okafor 抱怨零件買不到、外殼黏死。兩人都是抱怨已經買了的產品。"
+        ],
+        "distractors": [
+          {
+            "h": "(B) Dana 和 Professor Lin 都說，法院已經判決某家燈泡廠商敗訴。",
+            "t": "錯（無中生有）。Dana 沒有提到法院；Professor Lin 說的是檢察官調查，也沒有法院判決。"
+          },
+          {
+            "h": "(D) Mr. Ellis 說，燈泡製造商把一般家用燈泡的壽命定為 1,000 小時。",
+            "t": "錯（張冠李戴）。1,000 小時是 Dana 說的（they had set the lifespan of a household bulb at 1,000 hours），不是 Mr. Ellis。"
+          },
+          {
+            "h": "(E) Sam 要求政府禁止太快壞掉的產品。",
+            "t": "錯（無中生有）。Sam 想要的是標示耐用年限的標籤，沒有提到政府，也沒有要禁止。"
+          }
+        ],
+        "scoring": [
+          "這一題要選出所有符合條件的選項，所以劃記 A、C、F。先劃哪一個都不影響判定。",
+          "多選題怎麼計分，比照大考中心試卷首頁「作答注意事項」：每題 n 個選項，各選項獨立判定；所有選項均答對者，得該題全部之分數；答錯 k 個選項者，得該題 (n−2k)／n 之分數；得分低於零分或所有選項均未作答者，以零分計算。",
+          "這一題有 6 個選項、4 分：全對得 4 分；錯 1 個約得 2.67 分；錯 2 個約得 1.33 分；錯 3 個以上是 0 分。少劃一個和多劃一個，扣的分一樣。"
+        ]
+      }
+    },
+    {
+      "id": "MXS-bulb-50",
+      "clue": [
+        {
+          "b": 2,
+          "t": "I'm told it's all wear and tear, but I notice that it seems to happen just when a new model comes out.",
+          "k": [
+            "wear and tear"
+          ]
+        }
+      ],
+      "passageId": "MXS-bulb",
+      "year": 2026,
+      "number": "50",
+      "answerType": "short",
+      "points": 2,
+      "instruction": "簡答題",
+      "prompt": "Which phrase in the forum means “the gradual damage that comes from ordinary use over time”? Write it exactly as it appears in the forum.",
+      "promptEmphasis": [],
+      "answers": [
+        "wear and tear"
+      ],
+      "answerSource": "adapted",
+      "swapGroup": null,
+      "answerNote": "Priya：I'm told it's all wear and tear。別人告訴她，電池與更新的問題都是「平常使用造成的逐漸損耗」，可推出 wear and tear 的意思。",
+      "options": null,
+      "optionCount": null,
+      "answerKey": null,
+      "officialExplanation": null,
+      "explanation": {
+        "think": [
+          "題目給的是一個意思，要回文章裡找出表達這個意思的片語，照原文寫，不用改字形。",
+          "常見的錯誤，是只抄片語的一半，或連前後的字一起抄。"
+        ],
+        "cue": [
+          "Priya：I'm told it's all wear and tear。別人告訴她，電池與更新的問題都是「平常使用造成的逐漸損耗」，可推出 wear and tear 的意思。"
+        ],
+        "scoring": [
+          "參考答案是 wear and tear，只有這一種寫法。",
+          "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
+          "照這個原則，字形或拼字有錯，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+        ]
+      }
     }
   ]
 }

@@ -3208,6 +3208,353 @@
           "n": "P-22 成為野生動物被開發切割、遺傳多樣性縮減的象徵。"
         }
       ]
+    },
+    {
+      "id": "MXS-pangolin",
+      "theme": "科學與自然",
+      "theme2": "",
+      "themeSub": "",
+      "tw": false,
+      "year": 2026,
+      "examLabel": "自編練習",
+      "sessionName": "自編練習（十）",
+      "title": "穿山甲與犰狳：長得像，卻不是近親",
+      "topic": "穿山甲與犰狳：外殼相似，但親緣關係和外殼構造不同",
+      "layout": "two-column",
+      "points": 10,
+      "itemCount": 4,
+      "notCounted": true,
+      "intro": "At first glance, a pangolin and an armadillo look almost the same, and each is known for its hard armor. Yet they belong to separate branches of the mammal family tree, and their armor is built in different ways.",
+      "introEmphasis": [],
+      "blocks": [
+        {
+          "label": "Pangolins",
+          "speaker": null,
+          "text": "The natural habitat of pangolins includes the tropical forests and grasslands of Asia and Africa. The scales that overlap on their bodies are made of keratin, the same material as human fingernails. A pangolin has no teeth at all. Instead, it breaks into ant and termite nests with powerful front claws, and it collects its prey on a sticky tongue that can be longer than its head and body together. Most pangolins are timid animals that search for food at night, and few people ever see one in the wild. Because they eat so many ants and termites, they help keep insect populations in check. When danger approaches, a pangolin rolls itself into a tight ball so that its hard scales protect its soft belly. Scientists once classified pangolins with armadillos and anteaters. Today they place them in an order of their own, and their closest living relatives appear to belong to the same large group as cats, dogs, and bears."
+        },
+        {
+          "label": "Armadillos",
+          "speaker": null,
+          "text": "Armadillos, by contrast, live only in the Americas, and most of them are found in Central and South America, since they prefer warm climates. Their armor is not made of overlapping scales. It is made of bony plates set in the skin, topped with a thin layer of keratin. Armadillos do have teeth, though they are small and simple. Most species feed mainly on insects and other small animals, and they use strong claws to dig for their food and, in most species, to make burrows. Contrary to popular belief, only the three-banded armadillos can roll into a perfect ball. The others usually make a beeline for the nearest burrow. Studies of their DNA show that armadillos belong with sloths and anteaters, not with pangolins. The resemblance between the two animals is therefore no sign of close kinship. Rather, it shows how animals from different branches can end up with matching features when they make a living in much the same way."
+        }
+      ],
+      "demoNote": "這一組是本題庫自己編的題目，不是大考中心的試題。選文、題目、參考答案和解析都由本題庫撰寫，版面、題型、配分和評分方式照 113 學測雙欄對照那一組，共四題、10 分，不算進本題庫的八場、33 格、80 分。文章裡的動物資料，來源在交卷後附上。",
+      "zhTranslation": {
+        "intro": "乍看之下，穿山甲和犰狳長得幾乎一模一樣，兩者也都以堅硬的外殼聞名。然而，牠們屬於哺乳類家族樹上不同的分支，外殼的構造方式也不一樣。",
+        "blocks": [
+          {
+            "h": "左欄",
+            "t": "穿山甲的天然棲地包括亞洲和非洲的熱帶森林與草原。牠們身上層層相疊的鱗片是由角蛋白構成的，和人類的指甲是同一種物質。穿山甲完全沒有牙齒，而是用強壯的前爪挖開螞蟻和白蟻的巢穴，再用黏黏的舌頭捕食獵物，那條舌頭甚至可以比頭和身體加起來還長。大多數穿山甲個性膽小，夜裡才出來找食物，很少有人在野外見過。由於吃掉大量螞蟻和白蟻，牠們有助於控制昆蟲的數量。危險靠近時，穿山甲會把自己捲成一顆緊實的球，讓堅硬的鱗片保護柔軟的肚子。科學家曾把穿山甲和犰狳、食蟻獸歸為同一類，現在則把牠們另立一目，而牠們現存最近的親戚，似乎和貓、狗、熊同屬一個大類群。"
+          },
+          {
+            "h": "右欄",
+            "t": "相對地，犰狳只住在美洲，多半分布在中美洲和南美洲，因為牠們喜歡溫暖的氣候。牠們的外殼不是層層相疊的鱗片，而是長在皮膚裡的骨板，表面再覆蓋一層薄薄的角蛋白。犰狳確實有牙齒，但又小又簡單。大多數種類主要吃昆蟲和其他小動物，用強壯的爪子挖掘食物，多數也用爪子挖洞穴。和一般人的想法相反，只有三帶犰狳能捲成完美的球，其他種類遇到危險，通常是直接衝向最近的洞穴。DNA 研究顯示，犰狳的近親是樹懶和食蟻獸，不是穿山甲。因此，這兩種動物長得像，並不代表有近親關係。這其實說明，來自不同分支的動物，如果生活方式差不多，也可能長出相似的特徵。"
+          }
+        ],
+        "q": [
+          {
+            "h": "第 47、48 題",
+            "t": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。\n穿山甲和犰狳的親緣關係並不（47）＿＿，雖然一種動物堅硬的鱗片和另一種動物的骨板，都能提供（48）＿＿，抵擋掠食者。"
+          },
+          {
+            "h": "第 49 題",
+            "t": "從 (A) 到 (F) 中，選出同時適用於穿山甲與犰狳的選項。\n(A) 牠們現存最近的親戚，是樹懶和食蟻獸。\n(B) 角蛋白是牠們身體外殼的一部分。\n(C) 牠們的外殼是由層層相疊的鱗片構成的。\n(D) 牠們全都能把身體捲成完整的球。\n(E) 昆蟲是牠們飲食中重要的一部分。\n(F) 牠們都用爪子取得食物。"
+          },
+          {
+            "h": "第 50 題",
+            "t": "兩欄之中，哪個片語的意思是「筆直而迅速地朝某處前進」？"
+          }
+        ]
+      },
+      "source": null,
+      "internalNote": "2026-12-05 建檔。第三批自編選文與題組，附示意圖；審查後定稿。",
+      "figure": {
+        "title": "Pangolin and armadillo",
+        "svg": "<svg viewBox=\"0 0 360 150\" role=\"img\" aria-label=\"示意圖：左邊是一隻穿山甲，右邊是一隻犰狳\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:520px;height:auto;display:block;margin:0 auto\" font-family=\"Georgia,serif\" font-size=\"11\"><rect x=\"8\" y=\"10\" width=\"164\" height=\"118\" rx=\"6\" fill=\"none\" stroke=\"var(--ink-soft)\" stroke-dasharray=\"3 3\"/><rect x=\"188\" y=\"10\" width=\"164\" height=\"118\" rx=\"6\" fill=\"none\" stroke=\"var(--ink-soft)\" stroke-dasharray=\"3 3\"/><ellipse cx=\"90\" cy=\"82\" rx=\"52\" ry=\"30\" fill=\"var(--gold)\" opacity=\".35\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><clipPath id=\"pg\"><ellipse cx=\"90\" cy=\"82\" rx=\"52\" ry=\"30\"/></clipPath><g clip-path=\"url(#pg)\"><path d=\"M54 58q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M72 58q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M90 58q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M108 58q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M126 58q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M63 70q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M81 70q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M99 70q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M117 70q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M54 82q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M72 82q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M90 82q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M108 82q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M126 82q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M63 94q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M81 94q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M99 94q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M117 94q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M54 106q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M72 106q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M90 106q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M108 106q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/><path d=\"M126 106q9 -9 18 0q-9 14 -18 0z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1\"/></g><path d=\"M142 84q18 4 22 -8q-6 -10 -22 -4z\" fill=\"var(--gold)\" stroke=\"var(--ink)\" stroke-width=\"1.4\"/><circle cx=\"156\" cy=\"76\" r=\"1.6\" fill=\"var(--ink)\"/><path d=\"M38 88q-16 8 -22 22\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M70 108v10M100 108v10\" stroke=\"var(--ink)\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"270\" cy=\"82\" rx=\"52\" ry=\"30\" fill=\"var(--sage)\" opacity=\".35\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><clipPath id=\"ad\"><ellipse cx=\"270\" cy=\"82\" rx=\"52\" ry=\"30\"/></clipPath><g clip-path=\"url(#ad)\"><path d=\"M236 50q8 32 0 64\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.3\"/><path d=\"M252 50q8 32 0 64\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.3\"/><path d=\"M268 50q8 32 0 64\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.3\"/><path d=\"M284 50q8 32 0 64\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.3\"/><path d=\"M300 50q8 32 0 64\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.3\"/><path d=\"M218 68q52 -10 104 0M218 88q52 -8 104 0\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"1.2\"/></g><path d=\"M322 84q18 2 22 -8q-8 -10 -22 -4z\" fill=\"var(--sage)\" stroke=\"var(--ink)\" stroke-width=\"1.4\"/><circle cx=\"336\" cy=\"76\" r=\"1.6\" fill=\"var(--ink)\"/><path d=\"M218 88q-16 6 -24 20\" fill=\"none\" stroke=\"var(--ink)\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M250 108v10M282 108v10\" stroke=\"var(--ink)\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"90\" y=\"146\" text-anchor=\"middle\" fill=\"var(--ink)\" font-style=\"italic\">Pangolin</text><text x=\"270\" y=\"146\" text-anchor=\"middle\" fill=\"var(--ink)\" font-style=\"italic\">Armadillo</text></svg>",
+        "note": "示意圖，不影響作答"
+      },
+      "sources": [
+        {
+          "t": "Animal Diversity Web（密西根大學）：Pholidota",
+          "u": "https://animaldiversity.org/accounts/pholidota/",
+          "n": "穿山甲沒有牙齒，舌頭極長；鱗片提供防禦，遇到威脅會捲成球。"
+        },
+        {
+          "t": "UCMP（加州大學柏克萊）：Pholidota",
+          "u": "https://ucmp.berkeley.edu/mammal/eutheria/pholidota.html",
+          "n": "穿山甲不再被視為犰狳和食蟻獸的近親；後兩者與樹懶同屬異節總目。"
+        },
+        {
+          "t": "Britannica Kids：Pangolin",
+          "u": "https://kids.britannica.com/students/article/pangolin/332440",
+          "n": "鱗片由角蛋白構成；最近的親戚是食肉目（貓、狗、熊等）。"
+        },
+        {
+          "t": "IFAW：Pangolins",
+          "u": "https://www.ifaw.org/au/animals/pangolins",
+          "n": "鱗片是角蛋白，與指甲同一種物質；與食肉目的關係較近。"
+        },
+        {
+          "t": "PBS Nature：Armadillo Fact Sheet",
+          "u": "https://www.pbs.org/wnet/nature/blog/armadillo-fact-sheet",
+          "n": "外殼是真皮骨板，外覆角蛋白構成的鱗質；只有三帶犰狳能捲成球；遇到危險通常先跑或挖洞。"
+        },
+        {
+          "t": "Animal Diversity Web：Dasypodidae",
+          "u": "https://animaldiversity.org/accounts/dasypodidae/",
+          "n": "犰狳與樹懶、食蟻獸同屬異節總目。"
+        },
+        {
+          "t": "Smithsonian 國家動物園：La Plata Three-banded Armadillo",
+          "u": "https://www.nationalzoo.si.edu/animals/la-plata-three-banded-armadillo",
+          "n": "三帶犰狳是唯一能完全捲成球的犰狳。"
+        },
+        {
+          "t": "EBSCO Research Starters：Armadillo",
+          "u": "https://ebsco.com/research-starters/zoology/armadillo",
+          "n": "犰狳主要分布在美洲；絕大多數種類在拉丁美洲。"
+        }
+      ]
+    },
+    {
+      "id": "MXS-depot",
+      "theme": "文學與藝術",
+      "theme2": "",
+      "themeSub": "",
+      "tw": false,
+      "year": 2026,
+      "examLabel": "自編練習",
+      "sessionName": "自編練習（十一）",
+      "title": "傳統美術館與鹿特丹的 Depot",
+      "topic": "傳統美術館與荷蘭鹿特丹的 Depot：典藏庫房要不要讓大眾進去",
+      "layout": "two-column",
+      "points": 10,
+      "itemCount": 4,
+      "notCounted": true,
+      "intro": "Most art museums can show only a small part of what they own. The rest is stored in rooms that visitors never see. In 2021, a new building in Rotterdam, the Netherlands, tried a different idea. Below are two descriptions, one of a traditional museum and one of this building, called the Depot.",
+      "introEmphasis": [],
+      "blocks": [
+        {
+          "label": "The Traditional Museum",
+          "speaker": null,
+          "text": "In a traditional museum, the galleries are the public face, and almost everything else stays behind closed doors. Only a small share of the collection is on display at any time, and curators choose it to fit a theme or a period. The remaining works wait in storage, where the staff decide where each one goes. Seeing how a fragile drawing is shielded from strong light, or how a damaged painting is treated by specialists, is a privilege that few outsiders enjoy. As a result, a work that is not chosen can stay in storage for years, and the public may never learn that it exists."
+        },
+        {
+          "label": "The Depot",
+          "speaker": null,
+          "text": "The Depot takes the opposite approach. It stands in a park beside the museum that owns the works. The bowl-shaped building was designed by the firm MVRDV to take up little ground, and it is covered in 1,664 mirrored panels that reflect the park and the sky around it. Inside, nearly the whole collection is within the public's reach. The staff group the works not by period or style but by the climate each one needs to survive, such as a particular temperature or level of humidity, so a painting may hang beside a sculpture made centuries later. With a guide, visitors can even step into a storage room, and they can watch how the restoration of a damaged work is carried out by specialists. An express elevator carries them to the roof, where seventy-five birch trees and twenty pines grow above the city, with views of Rotterdam in every direction. The trees and grasses up there also help the building hold rainwater and keep the city cooler in summer."
+        }
+      ],
+      "demoNote": "這一組是本題庫自己編的題目，不是大考中心的試題。選文、題目、參考答案和解析都由本題庫撰寫，版面、題型、配分和評分方式照 113 學測雙欄對照那一組，共四題、10 分，不算進本題庫的八場、33 格、80 分。Depot 的資料，來源在交卷後附上。",
+      "zhTranslation": {
+        "intro": "大多數美術館只能展出自己收藏的一小部分，其餘作品存放在訪客從來看不到的房間裡。2021 年，荷蘭鹿特丹有一棟新建築，嘗試了不同的想法。以下是兩段描述，一段介紹傳統美術館，另一段介紹這棟名叫 Depot 的建築。",
+        "blocks": [
+          {
+            "h": "左欄",
+            "t": "在傳統美術館裡，展間是對外的門面，其餘幾乎所有東西，都藏在不對外開放的地方。任何時候，只有一小部分典藏在展出，由策展人依主題或時期挑選。其餘作品在庫房裡等待，由工作人員決定每件放在哪裡。能親眼看到一幅脆弱的素描怎麼避開強光、一幅受損的畫怎麼由專業人員處理，是很少有外人能享有的特權。結果，沒被挑中的作品，可能在庫房裡一放就是好幾年，大眾甚至可能完全不知道它們的存在。"
+          },
+          {
+            "h": "右欄",
+            "t": "Depot 採取相反的做法。它位在一座公園裡，就在擁有這些作品的美術館旁邊。這棟碗形建築由 MVRDV 事務所設計，目的是減少占地，外面覆蓋著 1,664 片鏡面板，映出周圍的公園和天空。裡面幾乎整批典藏，大眾都看得到。工作人員不依時期或風格分類，而是依每件作品存放時所需要的氣候，例如特定的溫度或濕度，所以一幅畫旁邊，可能掛著晚了幾百年才製作的雕塑。有導覽員帶領時，訪客甚至可以走進庫房，也可以看專業人員如何進行受損作品的修復。快速電梯會把他們送到屋頂，那裡長著七十五棵樺樹和二十棵松樹，高居城市之上，四面八方都能望見鹿特丹的景色。屋頂上的樹和草，也有助於這棟建築留住雨水，並讓城市夏天涼快一些。"
+          }
+        ],
+        "q": [
+          {
+            "h": "第 47、48 題",
+            "t": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。\n（47）＿＿，訪客只看過美術館收藏的一小部分。不過在 Depot，他們幾乎全都看得到，甚至能看專家把受損的作品（48）＿＿到良好的狀態。"
+          },
+          {
+            "h": "第 49 題",
+            "t": "從 (A) 到 (F) 中，選出同時適用於左欄的傳統美術館與 Depot 的選項。\n(A) 訪客可以由導覽員帶進存放作品的房間。\n(B) 保存作品的條件，對照顧作品的人來說很重要。\n(C) 策展人依主題或時期，挑選大眾能看到的作品。\n(D) 工作人員決定庫存作品如何安排。\n(E) 專業人員負責照顧受損的作品。\n(F) 作品依時期或風格分類。"
+          },
+          {
+            "h": "第 50 題",
+            "t": "兩欄之中，哪個片語的意思是「私下、不對大眾公開」？"
+          }
+        ]
+      },
+      "source": null,
+      "internalNote": "2026-12-05 建檔。第三批自編選文與題組，附示意圖；審查後定稿。",
+      "figure": {
+        "title": "A different kind of museum",
+        "svg": "<svg viewBox=\"0 0 360 150\" role=\"img\" aria-label=\"示意圖：公園裡的一棟碗形建築，屋頂上有一排樹\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:520px;height:auto;display:block;margin:0 auto\" font-family=\"Georgia,serif\" font-size=\"11\"><path d=\"M40 126h280\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/><path d=\"M64 62h232l-30 62h-172z\" fill=\"var(--blue)\" opacity=\".35\" stroke=\"var(--ink)\" stroke-width=\"1.8\"/><path d=\"M84 62l-9.2 62\" stroke=\"var(--ink)\" stroke-width=\".8\" opacity=\".5\"/><path d=\"M104 62l-8.533333333333333 62\" stroke=\"var(--ink)\" stroke-width=\".8\" opacity=\".5\"/><path d=\"M124 62l-7.866666666666667 62\" stroke=\"var(--ink)\" stroke-width=\".8\" opacity=\".5\"/><path d=\"M144 62l-7.2 62\" stroke=\"var(--ink)\" stroke-width=\".8\" opacity=\".5\"/><path d=\"M164 62l-6.533333333333333 62\" stroke=\"var(--ink)\" stroke-width=\".8\" opacity=\".5\"/><path d=\"M184 62l-5.866666666666666 62\" stroke=\"var(--ink)\" stroke-width=\".8\" opacity=\".5\"/><path d=\"M204 62l-5.2 62\" stroke=\"var(--ink)\" stroke-width=\".8\" opacity=\".5\"/><path d=\"M224 62l-4.533333333333333 62\" stroke=\"var(--ink)\" stroke-width=\".8\" opacity=\".5\"/><path d=\"M244 62l-3.8666666666666667 62\" stroke=\"var(--ink)\" stroke-width=\".8\" opacity=\".5\"/><path d=\"M264 62l-3.2 62\" stroke=\"var(--ink)\" stroke-width=\".8\" opacity=\".5\"/><path d=\"M284 62l-2.533333333333333 62\" stroke=\"var(--ink)\" stroke-width=\".8\" opacity=\".5\"/><path d=\"M72 80h216M82 98h196M96 114h168\" stroke=\"var(--ink)\" stroke-width=\".8\" opacity=\".5\"/><path d=\"M100 62v-10\" stroke=\"var(--ink)\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"42\" r=\"12\" fill=\"var(--sage)\" stroke=\"var(--ink)\" stroke-width=\"1.2\"/><path d=\"M132 62v-10\" stroke=\"var(--ink)\" stroke-width=\"2\"/><circle cx=\"132\" cy=\"42\" r=\"12\" fill=\"var(--sage)\" stroke=\"var(--ink)\" stroke-width=\"1.2\"/><path d=\"M164 62v-10\" stroke=\"var(--ink)\" stroke-width=\"2\"/><circle cx=\"164\" cy=\"42\" r=\"12\" fill=\"var(--sage)\" stroke=\"var(--ink)\" stroke-width=\"1.2\"/><path d=\"M196 62v-10\" stroke=\"var(--ink)\" stroke-width=\"2\"/><circle cx=\"196\" cy=\"42\" r=\"12\" fill=\"var(--sage)\" stroke=\"var(--ink)\" stroke-width=\"1.2\"/><path d=\"M228 62v-10\" stroke=\"var(--ink)\" stroke-width=\"2\"/><circle cx=\"228\" cy=\"42\" r=\"12\" fill=\"var(--sage)\" stroke=\"var(--ink)\" stroke-width=\"1.2\"/><path d=\"M260 62v-10\" stroke=\"var(--ink)\" stroke-width=\"2\"/><circle cx=\"260\" cy=\"42\" r=\"12\" fill=\"var(--sage)\" stroke=\"var(--ink)\" stroke-width=\"1.2\"/><path d=\"M30 126q10 -14 20 0M310 126q10 -14 20 0\" fill=\"none\" stroke=\"var(--sage)\" stroke-width=\"2\"/><text x=\"180\" y=\"144\" text-anchor=\"middle\" fill=\"var(--ink)\" font-style=\"italic\">An art storage building in a park</text></svg>",
+        "note": "示意圖，不影響作答"
+      },
+      "sources": [
+        {
+          "t": "Museum Boijmans Van Beuningen：About the Depot",
+          "u": "https://boijmans.nl/en/depot/about-depot",
+          "n": "2021 年啟用；整批典藏依氣候需求（不依年代或流派）排列；導覽員可帶訪客進入庫房；高 39.5 公尺、地面層加六層樓。"
+        },
+        {
+          "t": "Museum Boijmans Van Beuningen：Working building",
+          "u": "https://www.boijmans.nl/en/working-building",
+          "n": "Depot 保存並照顧整批典藏；內有四間修復工作室，訪客可看到工作人員進行保存與修復。"
+        },
+        {
+          "t": "Dezeen：MVRDV enshrouds world's \"first publicly accessible art depot\" with mirrors",
+          "u": "https://www.dezeen.com/2020/09/25/mvrdv-enshrouds-worlds-first-publicly-accessible-art-depot-with-mirrors/",
+          "n": "碗形建築，外覆 1,664 片反光玻璃板，位在 Museumpark；碗形是為了縮小占地。"
+        },
+        {
+          "t": "Dezeen：MVRDV's Depot Boijmans Van Beuningen opens",
+          "u": "https://www.dezeen.com/2021/11/08/depot-boijmans-van-beuningen-rotterdam-mvrdv",
+          "n": "儲藏區分成五個依溫度與濕度需求劃分的氣候區。"
+        },
+        {
+          "t": "New Atlas：MVRDV's Depot Boijmans Van Beuningen completed",
+          "u": "https://newatlas.com/architecture/mvrdv-depot-boijmans-van-beuningen-completed",
+          "n": "屋頂有 75 棵樺樹、20 棵松樹與多種草類。"
+        },
+        {
+          "t": "Archilovers：Depot Boijmans Van Beuningen | MVRDV",
+          "u": "https://www.archilovers.com/projects/171272/public-art-depot-mbvb.html",
+          "n": "屋頂的樹、草與松樹有助於留住雨水、降低城市熱度；2021 年 11 月對大眾開放。"
+        },
+        {
+          "t": "ArchDaily：Depot Boijmans Van Beuningen / MVRDV",
+          "u": "https://www.archdaily.com/948370/depot-boijmans-van-beuningen-mvrdv",
+          "n": "快速電梯從地面層直達屋頂森林。"
+        },
+        {
+          "t": "Wallpaper：Depot Boijmans Van Beuningen is art storage with a twist",
+          "u": "https://wallpaper.com/architecture/mvrdv-depot-boijmans-van-beuningen-rotterdam-the-netherlands",
+          "n": "建築有 99% 對大眾開放，整批典藏都看得到。"
+        }
+      ]
+    },
+    {
+      "id": "MXS-bulb",
+      "theme": "商業、經濟與職場",
+      "theme2": "科技與媒體",
+      "themeSub": "",
+      "tw": false,
+      "year": 2026,
+      "examLabel": "自編練習",
+      "sessionName": "自編練習（十二）",
+      "title": "論壇討論：日用品是不是故意設計成會壞？",
+      "topic": "從最長壽的燈泡談起：產品是不是被故意設計成會壞？六則論壇貼文",
+      "layout": "posts",
+      "points": 10,
+      "itemCount": 4,
+      "notCounted": true,
+      "intro": "A video of the world's longest-burning bulb, which has stayed lit at the fire department in Livermore, California, almost without a break since 1901, set off a discussion on a consumer forum: are everyday products built to fail? Here are some of the replies.",
+      "introEmphasis": [],
+      "blocks": [
+        {
+          "label": null,
+          "speaker": "Dana",
+          "text": "My answer is yes. In 1924, the big bulb makers met in Geneva and formed a cartel. By 1925, they had set the lifespan of a household bulb at 1,000 hours, down from 1,500 or 2,000, and they fined members whose bulbs lasted longer than that. That was a deliberate choice, made to keep customers coming back."
+        },
+        {
+          "label": null,
+          "speaker": "Mr. Ellis",
+          "text": "I make lamps for a living, and the story is more complicated than that. The Livermore bulb has a thick carbon filament, and today it is a dim four-watt lamp, about as bright as a nightlight. A filament bulb can be built to last longer, but the result is a dimmer bulb that gives less light for the same power. Part of the shorter life was a trade-off, not a plot."
+        },
+        {
+          "label": null,
+          "speaker": "Priya",
+          "text": "Fine, but nobody talks about bulbs anymore. My phone is the problem. The battery holds less charge after two years, and the updates stop and everything slows down. I'm told it's all wear and tear, but I notice that it seems to happen just when a new model comes out."
+        },
+        {
+          "label": null,
+          "speaker": "Mr. Okafor",
+          "text": "I run a repair shop. Half of what comes in could be fixed in ten minutes if I could get the part, but the maker won't sell it, or has glued the case shut. Printers are the worst: some stop working with cheaper third-party ink after a software update. I'd call that built-in obsolescence, although nobody writes it down."
+        },
+        {
+          "label": null,
+          "speaker": "Professor Lin",
+          "text": "In 2015, France made it an offense to shorten a product's life so as to sell more. Prosecutors there have since looked into a printer maker. But proving a company's motives is very hard. Without its internal papers, it is difficult for a court to tell a flaw from a plan."
+        },
+        {
+          "label": null,
+          "speaker": "Sam",
+          "text": "Both sides have a point. Companies do want more sales. But a bulb that lasts for decades yet costs more and looks dimmer isn't a bargain either. I'd rather see labels saying how long a product is built to last, so that buyers can choose for themselves."
+        }
+      ],
+      "demoNote": "這一組是本題庫自己編的題目，不是大考中心的試題。選文、題目、參考答案和解析都由本題庫撰寫，版面、題型、配分和評分方式照 112、114 學測論壇貼文那兩組（第 49 題是多選題，沒有貼文代號），共四題、10 分，不算進本題庫的八場、33 格、80 分。論壇的人名是虛構的；燈泡、卡特爾與法國法律的事實，來源在交卷後附上。",
+      "zhTranslation": {
+        "intro": "一段影片介紹全世界亮得最久的燈泡，這顆燈泡在加州利弗莫爾（Livermore）的消防局裡，從 1901 年起幾乎不曾熄滅。影片在消費者論壇上引發了討論：日常用品是不是被設計成會壞的？以下是一些回覆。",
+        "blocks": [
+          {
+            "h": "Dana",
+            "t": "我的答案是肯定的。1924 年，大型燈泡製造商在日內瓦開會，組成卡特爾。到了 1925 年，他們把一般家用燈泡的壽命定為 1,000 小時，原本是 1,500 或 2,000 小時，而且會對燈泡壽命超過這個標準的會員罰款。那是一個蓄意的選擇，目的是讓顧客一再回來購買。"
+          },
+          {
+            "h": "Mr. Ellis",
+            "t": "我靠做燈具維生，事情比這複雜。Livermore 燈泡的碳絲很粗，而它現在只是一顆很暗的四瓦燈泡，亮度大約和小夜燈差不多。燈絲燈泡可以做得更耐用，但結果是燈泡更暗，同樣的電力發出的光也比較少。壽命比較短，有一部分是取捨，並不是陰謀。"
+          },
+          {
+            "h": "Priya",
+            "t": "好吧，不過現在沒人在談燈泡了。我的問題是手機。電池用了兩年之後，蓄電量就變少，更新也停了，一切都變慢。別人告訴我這都是正常的損耗，可是我注意到，這些事好像都發生在新機型推出的時候。"
+          },
+          {
+            "h": "Mr. Okafor",
+            "t": "我開一家維修店。送來的東西，有一半只要拿得到零件，十分鐘就能修好，可是廠商不賣零件，或是把外殼黏死。印表機最糟：有些在軟體更新之後，用比較便宜的副廠墨水就不能運作。我會說這是計畫性汰舊，只是沒有哪家廠商會白紙黑字寫下來。"
+          },
+          {
+            "h": "Professor Lin",
+            "t": "2015 年，法國把「為了多賣而縮短產品壽命」定為違法。那裡的檢察官後來調查了一家印表機廠商。但要證明一家公司的動機非常困難。沒有公司的內部文件，法院很難分辨那是瑕疵，還是刻意安排。"
+          },
+          {
+            "h": "Sam",
+            "t": "兩邊都有道理。公司當然想多賣一點。可是一顆能用幾十年、卻比較貴、看起來又比較暗的燈泡，也不划算。我比較想看到標示產品設計壽命多久的標籤，讓買的人可以自己選。"
+          }
+        ],
+        "q": [
+          {
+            "h": "第 47、48 題",
+            "t": "下列簡短敘述摘記上方貼文重點。請從貼文中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞。\nDana 說一般家用燈泡的壽命，是被製造商（47）＿＿縮短的，但 Mr. Ellis 說這有一部分是取捨。Professor Lin 則補充，沒有公司的內部文件，就很難取得公司是為了多賣才這麼做的（48）＿＿。"
+          },
+          {
+            "h": "第 49 題",
+            "t": "從 (A) 到 (F) 中，選出符合論壇內容的選項。\n(A) Mr. Okafor 和 Professor Lin 都以印表機為例。\n(B) Dana 和 Professor Lin 都說，法院已經判決某家燈泡廠商敗訴。\n(C) Mr. Ellis 和 Sam 都說，比較耐用的燈泡有缺點。\n(D) Mr. Ellis 說，燈泡製造商把一般家用燈泡的壽命定為 1,000 小時。\n(E) Sam 要求政府禁止太快壞掉的產品。\n(F) Priya 和 Mr. Okafor 都抱怨人們已經買了的產品出問題。"
+          },
+          {
+            "h": "第 50 題",
+            "t": "論壇中哪個片語，意思是「因為平常使用，隨時間逐漸造成的損壞」？"
+          }
+        ]
+      },
+      "source": null,
+      "internalNote": "2026-12-05 建檔。第三批自編選文與題組，附示意圖；審查後定稿。",
+      "figure": {
+        "title": "The world's longest-burning bulb",
+        "svg": "<svg viewBox=\"0 0 360 150\" role=\"img\" aria-label=\"示意圖：一顆發光的老燈泡\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:520px;height:auto;display:block;margin:0 auto\" font-family=\"Georgia,serif\" font-size=\"11\"><path d=\"M180 22c-26 0 -42 18 -42 40c0 16 8 24 14 34v14h56v-14c6 -10 14 -18 14 -34c0 -22 -16 -40 -42 -40z\" fill=\"var(--gold)\" opacity=\".35\" stroke=\"var(--ink)\" stroke-width=\"1.8\"/><path d=\"M166 110v-30q6 -12 14 0q8 12 14 0v30\" fill=\"none\" stroke=\"var(--crimson)\" stroke-width=\"1.8\"/><rect x=\"160\" y=\"110\" width=\"40\" height=\"8\" fill=\"var(--ink-soft)\" stroke=\"var(--ink)\" stroke-width=\"1.2\"/><rect x=\"164\" y=\"118\" width=\"32\" height=\"8\" fill=\"var(--ink-soft)\" stroke=\"var(--ink)\" stroke-width=\"1.2\"/><path d=\"M120 40L108 32\" stroke=\"var(--gold)\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M112 64L98 64\" stroke=\"var(--gold)\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M124 88L112 96\" stroke=\"var(--gold)\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M240 40L252 32\" stroke=\"var(--gold)\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M248 64L262 64\" stroke=\"var(--gold)\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M236 88L248 96\" stroke=\"var(--gold)\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"290\" y=\"50\" fill=\"var(--ink)\" font-size=\"22\" font-family=\"Georgia,serif\">?</text><text x=\"64\" y=\"104\" fill=\"var(--ink)\" font-size=\"18\" font-family=\"Georgia,serif\">?</text><text x=\"180\" y=\"146\" text-anchor=\"middle\" fill=\"var(--ink)\" font-style=\"italic\">Built to fail?</text></svg>",
+        "note": "示意圖，不影響作答"
+      },
+      "sources": [
+        {
+          "t": "Guinness World Records：Longest burning light bulb",
+          "u": "https://guinnessworldrecords.com/world-records/longest-burning-light-bulb",
+          "n": "加州 Livermore 消防隊的 Centennial Light，自 1901 年裝設後持續點亮。"
+        },
+        {
+          "t": "Snopes：Light bulb",
+          "u": "https://www.snopes.com/science/lightbulb.asp",
+          "n": "四瓦的碳絲燈泡，搬遷與停電時有短暫中斷。"
+        },
+        {
+          "t": "IEEE Spectrum：The Great Lightbulb Conspiracy",
+          "u": "https://spectrum.ieee.org/the-great-lightbulb-conspiracy",
+          "n": "1925 年初，家用燈泡壽命定為 1,000 小時，原本常見的是 1,500 到 2,000 小時。"
+        },
+        {
+          "t": "Wikipedia：Phoebus cartel",
+          "u": "https://en.wikipedia.org/wiki/Phoebus_cartel",
+          "n": "1924 年底在日內瓦成立；壽命較長的燈泡，同瓦數下亮度較低、發熱較多；也提到對立的說法。"
+        },
+        {
+          "t": "Popular Science：The world's oldest lightbulb has been shining for 125 years",
+          "u": "https://popsci.com/technology/worlds-oldest-lightbulb-explanation",
+          "n": "燈絲越熱，光越亮，但蒸發也越快；Phoebus cartel 確實存在。"
+        },
+        {
+          "t": "IndustryWeek：Apple, Epson Face French Legal Pressure over Planned Obsolescence",
+          "u": "https://www.industryweek.com/information-technology/apple-epson-face-french-legal-pressure-over-planned-obsolescence",
+          "n": "法國檢察官對印表機廠商 Epson 展開調查；2015 年的法律禁止蓄意縮短產品壽命；律師提醒，計畫性汰舊在法庭上很難證明。"
+        }
+      ]
     }
   ]
 }
