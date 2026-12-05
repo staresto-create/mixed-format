@@ -1398,7 +1398,7 @@
       "instruction": "簡答",
       "prompt": "What is the “disturbance” for jackdaws mentioned in the passage?",
       "promptEmphasis": [],
-      "answers": ["a predator", "a fox"],
+      "answers": ["a predator", "a fox", "a predator (such as a fox)", "predators", "foxes"],
       "answerSource": "official",
       "swapGroup": null,
       "answerNote": null,
@@ -1420,11 +1420,11 @@
           "前言的 disturbances 在原卷用粗體標出來，是這一題的指路記號。這個字在選文兩段裡都沒有再出現，要從意思判斷選文裡哪一個詞相當於「干擾」。"
         ],
         "scoring": [
-          "大考中心《113 學年度學科能力測驗英文考科非選擇題評分原則》在這一題列出兩個滿分參考答案：a predator 和 a fox。這一題的滿分答案不只一種寫法，寫其中一個就可以了。",
+          "大考中心《113 學年度學科能力測驗英文考科非選擇題評分原則》在這一題列出兩個滿分參考答案：a predator 和 a fox；《選才電子報》的評分原則說明另外寫明，a predator (such as a fox) 也是參考答案，用複數 predators、foxes 也算對。這一題的滿分答案不只一種寫法，寫其中一個就可以了。",
           "兩個答案分屬原文的兩層：a predator 是選文說的天敵，a fox 是括號裡舉的例子（such as a fox）。官方兩個都收錄。",
           "評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
           "官方列出的兩個答案都有不定冠詞 a。答 predator、fox 而漏掉冠詞的，得 1 分。這一類錯誤，110 年試辦考試的評分原則寫得最清楚，原文是「答案不完整（未做字形變化）或拼字、體例（大小寫、定冠詞等）錯誤，得 1 分」。那一條舉的例子是定冠詞，這一題漏掉的 a 是不定冠詞，同樣屬於那一條說的「體例」。",
-          "答 wind or rain 的，那是烏龜蟻遇到的干擾，不是這一題問的對象。"
+          "答 wind or rain 的，那是烏龜蟻遇到的干擾，不是這一題問的對象。","《選才電子報》的說明提到，這一題簡要回答就可以，不須寫成完整句子，也不須多加說明；有考生直接抄寫整個句子 However, if a predator (such as a fox) is present, the pattern of their flight will change immediately，因而被扣分。"
         ],
         "patterns": [
           {
@@ -11873,7 +11873,7 @@
         "scoring": [
           "參考答案是 refuse to die，只有這一種寫法。",
           "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
-          "照這個原則，寫 refuses to die，是選對了片語但字形錯，得 1 分；寫 simply refuse to die，因 simply 不屬於題目所問的片語，多抄前後的字，本題庫建議算 0 分（三場統一）；只寫 refuse 或 die，或寫 are built to last、survived storms 等，得 0 分。"
+          "照這個原則，寫 refuses to die，是選對了片語但字形錯，得 1 分；寫 simply refuse to die，多了不屬於片語的 simply，但片語完整，得 1 分（本題庫建議，大考中心只說多抄會扣分，沒寫扣幾分）；只寫 refuse 或 die，或寫 are built to last、survived storms 等，得 0 分；整句照抄或另加說明，也得 0 分（同樣是本題庫建議）。"
         ],
         "patterns": [
           {
@@ -12149,7 +12149,7 @@
       "answerType": "short",
       "points": 2,
       "instruction": "簡答題",
-      "prompt": "Which two-word phrase in the forum is used to suggest that the two sides should each give up something to reach an agreement? Write it exactly as it appears in the forum.",
+      "prompt": "Which phrase in the forum is used to suggest that the two sides should each give up something to reach an agreement? Write it exactly as it appears in the forum.",
       "promptEmphasis": [],
       "answers": [
         "meet halfway"
@@ -12163,17 +12163,17 @@
       "officialExplanation": null,
       "explanation": {
         "think": [
-          "題目的說明是 give up something to reach an agreement，有人想到 No offense（Tom 的第一句），因為它也是兩個字的片語。No offense 是「我無意冒犯」，是客套話，不是各讓一步。",
+          "題目的說明是 give up something to reach an agreement，有人想到 No offense（Tom 的第一句）。No offense 是「我無意冒犯」，是客套話，不是各讓一步。",
           "也有人寫 shared hive。那是 Ana 提出的做法（共用蜂箱），不是「各讓一步」這個說法本身。"
         ],
         "cue": [
-          "題目限定兩個單字，意思是雙方各自放棄一些東西，好達成共識。Ana 的第一句：Maybe we can meet halfway?",
+          "題目問的是雙方各自放棄一些東西，好達成共識。Ana 的第一句：Maybe we can meet halfway?",
           "meet halfway 的字面是「在半路上碰面」，用來說雙方各讓一步。她接著提出共用蜂箱的折衷辦法，上下文也支持這個意思。"
         ],
         "scoring": [
           "參考答案是 meet halfway，只有這一種寫法。",
           "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
-          "照這個原則，寫 meet half way、meets halfway，是選對了片語但字形或拼寫有錯，得 1 分；空白、答錯或多抄前後的字，得 0 分（三場統一，多抄前後的字是本題庫建議）。標點符號（如句尾問號）不計。"
+          "照這個原則，寫 meet half way、meets halfway，是選對了片語但字形或拼寫有錯，得 1 分；只多抄一兩個字、但片語完整，得 1 分（本題庫建議，大考中心只說多抄會扣分，沒寫扣幾分）；空白、答錯，或整句照抄、另加說明，得 0 分（整句照抄同樣是本題庫建議）。標點符號（如句尾問號）不計。"
         ],
         "patterns": [
           {
@@ -12432,7 +12432,7 @@
       "answerType": "short",
       "points": 2,
       "instruction": "簡答題",
-      "prompt": "Which three-word phrase in the Pacific salmon column means “in spite of great difficulty or a very small chance of success”?",
+      "prompt": "Which phrase in the Pacific salmon column means “in spite of great difficulty or a very small chance of success”?",
       "promptEmphasis": [],
       "answers": [
         "against all odds"
@@ -12455,7 +12455,7 @@
         "scoring": [
           "參考答案是 against all odds，只有這一種寫法。",
           "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
-          "照這個原則，字形或拼字有錯，或漏寫 all 但意思仍完整，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+          "照這個原則，字形或拼字有錯，或漏寫 all 但意思仍完整，得 1 分；只多抄一兩個字、但要找的片語完整寫在裡面，得 1 分（本題庫建議，大考中心只說多抄會扣分，沒寫扣幾分）；只寫片語中有意義的一部分或寫其他片語，得 0 分；整句照抄或另加說明，也得 0 分（同樣是本題庫建議）。"
         ]
       }
     },
@@ -12694,7 +12694,7 @@
       "answerType": "short",
       "points": 2,
       "instruction": "簡答題",
-      "prompt": "Which four-word phrase in the traditional wayfinding column means “through people talking to one another”?",
+      "prompt": "Which phrase in the traditional wayfinding column means “through people talking to one another”?",
       "promptEmphasis": [],
       "answers": [
         "by word of mouth"
@@ -12717,7 +12717,7 @@
         "scoring": [
           "參考答案是 by word of mouth，只有這一種寫法。",
           "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
-          "照這個原則，字形或拼字有錯，或漏寫 by 但意思仍完整，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+          "照這個原則，字形或拼字有錯，或漏寫 by 但意思仍完整，得 1 分；只多抄一兩個字、但要找的片語完整寫在裡面，得 1 分（本題庫建議，大考中心只說多抄會扣分，沒寫扣幾分）；只寫片語中有意義的一部分或寫其他片語，得 0 分；整句照抄或另加說明，也得 0 分（同樣是本題庫建議）。"
         ]
       }
     },
@@ -12923,7 +12923,7 @@
       "answerType": "short",
       "points": 2,
       "instruction": "簡答題",
-      "prompt": "Which four-word phrase in the descriptions means “in a place that few people visit”?",
+      "prompt": "Which phrase in the descriptions means “in a place that few people visit”?",
       "promptEmphasis": [],
       "answers": [
         "off the beaten track"
@@ -12946,7 +12946,7 @@
         "scoring": [
           "參考答案是 off the beaten track，只有這一種寫法。",
           "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
-          "照這個原則，字形或拼字有錯，或漏寫 the 但意思仍完整，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+          "照這個原則，字形或拼字有錯，或漏寫 the 但意思仍完整，得 1 分；只多抄一兩個字、但要找的片語完整寫在裡面，得 1 分（本題庫建議，大考中心只說多抄會扣分，沒寫扣幾分）；只寫片語中有意義的一部分或寫其他片語，得 0 分；整句照抄或另加說明，也得 0 分（同樣是本題庫建議）。"
         ]
       }
     },
@@ -13199,7 +13199,7 @@
       "answerType": "short",
       "points": 2,
       "instruction": "簡答題",
-      "prompt": "Which five-word phrase in the descriptions means “a very small amount compared with what is needed”?",
+      "prompt": "Which phrase in the descriptions means “a very small amount compared with what is needed”?",
       "promptEmphasis": [],
       "answers": [
         "a drop in the bucket"
@@ -13222,7 +13222,7 @@
         "scoring": [
           "參考答案是 a drop in the bucket，只有這一種寫法。",
           "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
-          "照這個原則，字形或拼字有錯，或漏寫 a 但意思仍完整，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+          "照這個原則，字形或拼字有錯，或漏寫 a 但意思仍完整，得 1 分；只多抄一兩個字、但要找的片語完整寫在裡面，得 1 分（本題庫建議，大考中心只說多抄會扣分，沒寫扣幾分）；只寫片語中有意義的一部分或寫其他片語，得 0 分；整句照抄或另加說明，也得 0 分（同樣是本題庫建議）。"
         ]
       }
     },
@@ -13476,7 +13476,7 @@
       "answerType": "short",
       "points": 2,
       "instruction": "簡答題",
-      "prompt": "Which two-word phrase does Jun use to say that a fee would make the trail too expensive for some people?",
+      "prompt": "Which phrase does Jun use to say that a fee would make the trail too expensive for some people?",
       "promptEmphasis": [],
       "answers": [
         "price out"
@@ -13499,7 +13499,7 @@
         "scoring": [
           "參考答案是 price out，只有這一種寫法。",
           "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
-          "照這個原則，字形或拼字有錯，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+          "照這個原則，字形或拼字有錯，得 1 分；只多抄一兩個字、但要找的片語完整寫在裡面，得 1 分（本題庫建議，大考中心只說多抄會扣分，沒寫扣幾分）；只寫片語中有意義的一部分或寫其他片語，得 0 分；整句照抄或另加說明，也得 0 分（同樣是本題庫建議）。"
         ]
       }
     },
@@ -13752,7 +13752,7 @@
       "answerType": "short",
       "points": 2,
       "instruction": "簡答題",
-      "prompt": "Which five-word phrase does Leo use to say that no one can be sure yet?",
+      "prompt": "Which phrase does Leo use to say that no one can be sure yet?",
       "promptEmphasis": [],
       "answers": [
         "the jury is still out"
@@ -13775,7 +13775,7 @@
         "scoring": [
           "參考答案是 the jury is still out，只有這一種寫法。",
           "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
-          "照這個原則，字形或拼字有錯，或漏寫 the 但意思仍完整，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+          "照這個原則，字形或拼字有錯，或漏寫 the 但意思仍完整，得 1 分；只多抄一兩個字、但要找的片語完整寫在裡面，得 1 分（本題庫建議，大考中心只說多抄會扣分，沒寫扣幾分）；只寫片語中有意義的一部分或寫其他片語，得 0 分；整句照抄或另加說明，也得 0 分（同樣是本題庫建議）。"
         ]
       }
     },
@@ -14051,7 +14051,7 @@
         "scoring": [
           "參考答案是 make a beeline for，只有這一種寫法。",
           "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
-          "照這個原則，字形或拼字有錯，或漏寫 for 但意思仍完整，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+          "照這個原則，字形或拼字有錯，或漏寫 for 但意思仍完整，得 1 分；只多抄一兩個字、但要找的片語完整寫在裡面，得 1 分（本題庫建議，大考中心只說多抄會扣分，沒寫扣幾分）；只寫片語中有意義的一部分或寫其他片語，得 0 分；整句照抄或另加說明，也得 0 分（同樣是本題庫建議）。"
         ]
       }
     },
@@ -14328,7 +14328,7 @@
         "scoring": [
           "參考答案是 behind closed doors，只有這一種寫法。",
           "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
-          "照這個原則，字形或拼字有錯，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+          "照這個原則，字形或拼字有錯，得 1 分；只多抄一兩個字、但要找的片語完整寫在裡面，得 1 分（本題庫建議，大考中心只說多抄會扣分，沒寫扣幾分）；只寫片語中有意義的一部分或寫其他片語，得 0 分；整句照抄或另加說明，也得 0 分（同樣是本題庫建議）。"
         ]
       }
     },
@@ -14604,7 +14604,7 @@
         "scoring": [
           "參考答案是 wear and tear，只有這一種寫法。",
           "這一題照文章寫出這個片語，不需要改字形。比照大考中心學測英文考科非選擇題評分原則：完全正確得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
-          "照這個原則，字形或拼字有錯，得 1 分；只寫片語中有意義的一部分、多抄前後的字或寫其他片語，得 0 分（多抄前後的字是本題庫建議）。"
+          "照這個原則，字形或拼字有錯，得 1 分；只多抄一兩個字、但要找的片語完整寫在裡面，得 1 分（本題庫建議，大考中心只說多抄會扣分，沒寫扣幾分）；只寫片語中有意義的一部分或寫其他片語，得 0 分；整句照抄或另加說明，也得 0 分（同樣是本題庫建議）。"
         ]
       }
     }
