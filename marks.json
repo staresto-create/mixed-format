@@ -1256,7 +1256,7 @@
      "basis": [
       {
        "loc": "貼文 Greg",
-       "text": "If the council allows rooftop hives, I'd want strict rules, such as a minimum distance between hives and neighbors' windows and regular safety inspections."
+       "text": "If the council allows rooftop hives, I'd want strict rules, such as a safe distance between hives and neighbors' windows and regular safety inspections."
       },
       {
        "loc": "貼文 Tom",
@@ -1274,7 +1274,7 @@
       },
       {
        "loc": "貼文 Greg",
-       "text": "If the council allows rooftop hives, I'd want strict rules, such as a minimum distance between hives and neighbors' windows and regular safety inspections."
+       "text": "If the council allows rooftop hives, I'd want strict rules, such as a safe distance between hives and neighbors' windows and regular safety inspections."
       },
       {
        "loc": "貼文 Ana",
@@ -1314,7 +1314,7 @@
      "basis": [
       {
        "loc": "貼文 Tom",
-       "text": "Many beginners buy hives without knowing how to look after them, and neglected colonies often get sick and spread disease to nearby hives."
+       "text": "Many beginners buy hives without knowing how to look after them, and neglected colonies often get sick and spread disease to bees in nearby hives."
       }
      ]
     },
@@ -1680,7 +1680,7 @@
      "basis": [
       {
        "loc": "(E) Night Sky Walk",
-       "text": "Visitors learn to find the main constellations and hear how farmers once used stars to decide when to plant."
+       "text": "Visitors learn to find the main constellations and hear how the villagers' ancestors used the stars to decide when to plant."
       }
      ],
      "tag": "錯"
@@ -1719,7 +1719,7 @@
      "text": "A month-long test in their school dormitory showed that it reduces water use by about one fifth."
     }
    ],
-   "note": "Drip Alert：it reduces water use by about one fifth。空格前是 In a month-long test, one，後有 the amount of water used，測試已經做完，要用過去式。"
+   "note": "Drip Alert：it reduces water use by about one fifth。空格前是 In a month-long test, one，後有 the amount of water used，測試已經做完，要用過去式。後半句的 gives 是在說另一件作品現在的功能，和這一格的時態無關，不要照著寫成 reduces。"
   },
   "MXS-inventors-48": {
    "ability": "摘要全文文意（關鍵字詞）；動詞變名詞",
@@ -1758,7 +1758,7 @@
      "basis": [
       {
        "loc": "(C) Pocket Sun",
-       "text": "It does not work indoors, and it is not meant to charge laptops."
+       "text": "It does not work indoors, and its power output is too low to charge laptops."
       }
      ],
      "tag": "錯（與原文相反）"
@@ -1912,7 +1912,7 @@
       },
       {
        "loc": "貼文 Tom",
-       "text": "Venice's trial raised about 2.4 million euros, but some observers say the crowds stayed just as large."
+       "text": "Venice's trial generated about 2.4 million euros, but some observers say the crowds stayed just as large."
       }
      ],
      "tag": "錯（張冠李戴）"
@@ -2005,20 +2005,6 @@
     },
     {
      "label": "B",
-     "ok": true,
-     "basis": [
-      {
-       "loc": "貼文 Beth",
-       "text": "Animals that are isolated in a small area end up breeding with their relatives, and each generation is less healthy than the last."
-      },
-      {
-       "loc": "貼文 Mr. Garcia",
-       "text": "A bridge keeps animals off the road, and that protects drivers too."
-      }
-     ]
-    },
-    {
-     "label": "C",
      "ok": false,
      "basis": [
       {
@@ -2031,6 +2017,20 @@
       }
      ],
      "tag": "錯（無中生有）"
+    },
+    {
+     "label": "C",
+     "ok": true,
+     "basis": [
+      {
+       "loc": "貼文 Beth",
+       "text": "Animals that are isolated in a small area end up breeding with their relatives, and each generation is less healthy than the last."
+      },
+      {
+       "loc": "貼文 Mr. Garcia",
+       "text": "A bridge keeps animals off the road, and that protects drivers too."
+      }
+     ]
     },
     {
      "label": "D",

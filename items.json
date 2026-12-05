@@ -11900,7 +11900,7 @@
       "answerType": "fill",
       "points": 2,
       "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞（word）。",
-      "prompt": "Rooftop beekeeping has both supporters and opponents. Supporters point to the ___47___ that bees provide for the plants in local gardens and parks. Some residents, on the other hand, raise safety concerns and worry about a ___48___ in the number of wild bee species.",
+      "prompt": "Rooftop beekeeping has both supporters and opponents. Supporters point to the ___47___ that bees provide for the plants in local gardens and parks. Some people, on the other hand, raise safety concerns and worry about a ___48___ in the number of wild bee species.",
       "promptEmphasis": [],
       "answers": [
         "pollination"
@@ -11957,7 +11957,7 @@
       "answerType": "fill",
       "points": 2,
       "instruction": "下列簡短敘述摘記上方文章重點。請從文章中找出兩個單詞，分別填入下列句子空格中，並視句型結構需要做適當的字形變化，使句子語意完整、語法正確，並符合全文文意。每格限填一個單詞（word）。",
-      "prompt": "Rooftop beekeeping has both supporters and opponents. Supporters point to the ___47___ that bees provide for the plants in local gardens and parks. Some residents, on the other hand, raise safety concerns and worry about a ___48___ in the number of wild bee species.",
+      "prompt": "Rooftop beekeeping has both supporters and opponents. Supporters point to the ___47___ that bees provide for the plants in local gardens and parks. Some people, on the other hand, raise safety concerns and worry about a ___48___ in the number of wild bee species.",
       "promptEmphasis": [],
       "answers": [
         "decline"
@@ -11975,7 +11975,7 @@
           "貼文裡的 species、number、hives、flowers、disease 等名詞，放進去意思都不通。"
         ],
         "cue": [
-          "先切塊：Some residents, on the other hand, [ raise safety concerns ] and [ worry about [ a ___(48)___ in the number of wild bee species ] ]。",
+          "先切塊：Some people, on the other hand, [ raise safety concerns ] and [ worry about [ a ___(48)___ in the number of wild bee species ] ]。",
           "a 是冠詞，後面接空格，再接 in the number of……，要填單數名詞，意思是「……數量的減少」。",
           "擔心野蜂減少的說法，在 Dr. Patel 的第二句：the number of wild bee species has declined in areas with many hives。declined 是動詞，改成名詞就是 decline。"
         ],
@@ -11991,7 +11991,7 @@
           },
           {
             "h": "on the other hand",
-            "t": "另一方面。前一句說支持者，這一句說有疑慮的居民，用它標示兩邊立場相反。"
+            "t": "另一方面。前一句說支持者，這一句說有疑慮的人，用它標示兩邊立場相反。"
           }
         ]
       }
@@ -12009,7 +12009,7 @@
         },
         {
           "b": 1,
-          "t": "If the council allows rooftop hives, I'd want strict rules, such as a minimum distance between hives and neighbors' windows and regular safety inspections.",
+          "t": "If the council allows rooftop hives, I'd want strict rules, such as a safe distance between hives and neighbors' windows and regular safety inspections.",
           "k": [
             "safety inspections"
           ],
@@ -12806,7 +12806,7 @@
       "explanation": {
         "think": [
           "先看空格前後怎麼接，再回文章找字。導言 help visitors understand how people have long lived alongside the forest。空格前有 a better，後有 of，要填名詞。",
-          "為什麼別的字不行：文章裡的名詞（survey、generations、constellations）放進 a better ___ of how nature and human life are connected 都不通；沒有 knowledge、awareness 等字。"
+          "為什麼別的字不行：文章裡的名詞（survey、generations、constellations）放進 a better ___ of how nature and human life are connected 都不通；沒有 knowledge、awareness 等字；experience（No prior experience is required）放進去，a better experience of how… 也不是自然的搭配，語意不符。"
         ],
         "cue": [
           "答案是 understanding。字形變化：understand（動詞）→ understanding（名詞）。",
@@ -12892,7 +12892,7 @@
           },
           {
             "h": "(E) Night Sky Walk",
-            "t": "錯。看星座、聽農人以前怎麼靠星星決定播種時間，沒有聲音、做好帶回家的東西或調查。"
+            "t": "錯。看星座、聽村民的祖先以前怎麼靠星星決定播種時間，沒有聲音、做好帶回家的東西或調查。"
           },
           {
             "h": "(F) Forest Quiet",
@@ -12974,14 +12974,14 @@
       ],
       "answerSource": "adapted",
       "swapGroup": null,
-      "answerNote": "Drip Alert：it reduces water use by about one fifth。空格前是 In a month-long test, one，後有 the amount of water used，測試已經做完，要用過去式。",
+      "answerNote": "Drip Alert：it reduces water use by about one fifth。空格前是 In a month-long test, one，後有 the amount of water used，測試已經做完，要用過去式。後半句的 gives 是在說另一件作品現在的功能，和這一格的時態無關，不要照著寫成 reduces。",
       "options": null,
       "optionCount": null,
       "answerKey": null,
       "officialExplanation": null,
       "explanation": {
         "think": [
-          "先看空格前後怎麼接，再回文章找字。Drip Alert：it reduces water use by about one fifth。空格前是 In a month-long test, one，後有 the amount of water used，測試已經做完，要用過去式。",
+          "先看空格前後怎麼接，再回文章找字。Drip Alert：it reduces water use by about one fifth。空格前是 In a month-long test, one，後有 the amount of water used，測試已經做完，要用過去式。後半句的 gives 是在說另一件作品現在的功能，和這一格的時態無關，不要照著寫成 reduces。",
           "為什麼別的字不行：文章裡沒有 cut、saved 這類字，也沒有 save 的任何變化。"
         ],
         "cue": [
@@ -13043,7 +13043,7 @@
         "scoring": [
           "參考答案是 protection，只有這一種寫法。",
           "這一題要選對字，也要做對字形變化，兩件都對才拿滿分。比照大考中心學測英文考科非選擇題評分原則：完全正確（包括選字及字形變化），得 2 分；字形錯誤或者拼字錯誤，得 1 分；空白、答案錯誤或與答案無關者，得 0 分。",
-          "照這個原則，寫 protect、protects、protecting，得 1 分；寫 support、safety 等文章裡沒有的字，或多抄前後的字（本題庫建議），得 0 分。",
+          "照這個原則，寫 protect、protects、protecting，得 1 分；寫 support 等文章裡沒有的字，或 safety（better safety from serious falls 不是自然的搭配），或多抄前後的字（本題庫建議），得 0 分。",
           "題目規定每格限填一個單詞。多抄前後的字，本題庫建議算 0 分（自編練習統一）；大考中心公布的評分原則裡沒有這一條。"
         ],
         "patterns": [
@@ -13311,7 +13311,7 @@
       "explanation": {
         "think": [
           "先看空格前後怎麼接，再回文章找字。Ray：I strongly oppose a fee。空格後 worry 是複數動詞、前面是 supporters，要填複數名詞 opponents。",
-          "為什麼別的字不行：文章裡的複數名詞 locals（在地人 Mei 是有條件支持者，不能代表反對的一方）、hikers、students、visitors，以及 Tom 貼文裡的 observers，放進 ___ worry that it would hurt local businesses 都與文意不符（提出這個擔心的是反對者）。"
+          "為什麼別的字不行：文章裡的複數名詞 locals（在地人 Mei 是有條件支持者，不能代表反對的一方）、hikers、students、visitors，以及 Tom 貼文裡的 observers，放進 ___ worry that it would hurt local businesses 都與文意不符（提出這個擔心的是反對者）。Tom 說 I doubt，變成 doubters 也不合：他質疑的是收費能不能減少人潮，不是擔心收費傷害生意。"
         ],
         "cue": [
           "答案是 opponents。字形變化：oppose（動詞）→ opponents（名詞）。另外 opposers 也算對（文法也通順）。",
@@ -13434,7 +13434,7 @@
           "最容易勾錯的是「兩個人都提到同一件事，就以為立場相同」，例如引用同一個案例，結論卻可能相反。"
         ],
         "cue": [
-          "(A) 對：Dr. Cheng：A fee protects what people come to see；Mei：I would support a fee if locals could use the trail for free。",
+          "(A) 對：Dr. Cheng：A fee protects what people come to see；Mei：I would support a fee if locals could use the trail for free（有條件，但 would support 表示她願意支持收費）。",
           "(C) 對：Jun：please make the trail free for students；Mei：if locals could use the trail for free。",
           "(E) 對：Tom：先試預約制，之後再談收費；Lia：the town should not make a permanent decision straight away。"
         ],
@@ -13616,7 +13616,7 @@
           "k": [
             "isolated"
           ],
-          "o": "B"
+          "o": "C"
         },
         {
           "b": 1,
@@ -13624,7 +13624,7 @@
           "k": [
             "protects drivers"
           ],
-          "o": "B"
+          "o": "C"
         },
         {
           "b": 3,
@@ -13678,11 +13678,11 @@
         },
         {
           "label": "B",
-          "text": "Both Beth and Mr. Garcia support building crossings, but for different reasons."
+          "text": "Both Leo and Ms. Dunn want the state to stop building wildlife bridges for good."
         },
         {
           "label": "C",
-          "text": "Both Leo and Ms. Dunn want the state to stop building wildlife bridges for good."
+          "text": "Both Beth and Mr. Garcia support building crossings, but for different reasons."
         },
         {
           "label": "D",
@@ -13699,7 +13699,7 @@
       ],
       "optionCount": 6,
       "answerKey": [
-        "B",
+        "C",
         "D",
         "F"
       ],
@@ -13710,7 +13710,7 @@
           "最容易勾錯的是「兩個人都提到同一件事，就以為立場相同」，例如引用同一個案例，結論卻可能相反。"
         ],
         "cue": [
-          "(B) 對：Beth 的理由是避免近親繁殖；Mr. Garcia 的理由是保護駕駛。",
+          "(C) 對：Beth 的理由是避免近親繁殖；Mr. Garcia 的理由是保護駕駛。",
           "(D) 對：Dr. Kim：measure how many animals actually use each type；Leo：wait for a few years of data。",
           "(F) 對：Mr. Garcia 每天開車、撞過鹿；Dr. Kim 以設計道路為業。"
         ],
@@ -13720,7 +13720,7 @@
             "t": "錯（張冠李戴）。Dr. Kim 喜歡這個點子，只是想先比較設計。"
           },
           {
-            "h": "(C) Leo 和 Ms. Dunn 都希望州政府從此不再蓋動物天橋。",
+            "h": "(B) Leo 和 Ms. Dunn 都希望州政府從此不再蓋動物天橋。",
             "t": "錯（無中生有）。Leo 說的是先等幾年的資料，Ms. Dunn 說的是先把錢花在自己的道路和學校上；兩人都沒有說 for good（永遠、從此）不再蓋。"
           },
           {
@@ -13729,7 +13729,7 @@
           }
         ],
         "scoring": [
-          "這一題要選出所有符合條件的選項，所以劃記 B、D、F。先劃哪一個都不影響判定。",
+          "這一題要選出所有符合條件的選項，所以劃記 C、D、F。先劃哪一個都不影響判定。",
           "多選題怎麼計分，比照大考中心試卷首頁「作答注意事項」：每題 n 個選項，各選項獨立判定；所有選項均答對者，得該題全部之分數；答錯 k 個選項者，得該題 (n−2k)／n 之分數；得分低於零分或所有選項均未作答者，以零分計算。",
           "這一題有 6 個選項、4 分：全對得 4 分；錯 1 個約得 2.67 分；錯 2 個約得 1.33 分；錯 3 個以上是 0 分。少劃一個和多劃一個，扣的分一樣。"
         ]
