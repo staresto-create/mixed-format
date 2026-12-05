@@ -2007,10 +2007,10 @@ function routeHash(){
 }
 window.addEventListener('hashchange', routeHash);
 
-/* #adapt：總站卡片直接連進改編練習（先選好改編練習，再捲到選擇範圍） */
+/* #adapt、#self：總站卡片直接連進改編練習、自編練習（先選好那一類，再捲到選擇範圍） */
 function applyAdaptHash(){
-  if(location.hash !== '#adapt') return;
-  const k = '改編練習';
+  const k = ({'#adapt':'改編練習','#self':'自編練習'})[location.hash];
+  if(!k) return;
   if(!selectedKinds.has(k)){
     selectedKinds.add(k);
     document.querySelectorAll('#kindGrid .chip').forEach(c => { if(c.textContent.indexOf(k) === 0){ c.classList.add('active'); c.setAttribute('aria-pressed','true'); } });
